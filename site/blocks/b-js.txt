@@ -1,0 +1,206 @@
+/* ==========================================================================
+   SOCCER PERFORMANCE LAB / DESIGN B "PAPER" (JS BLOCK)
+   Plain ES5, no dependencies. Safe to paste into Onepage's JS pane.
+   ========================================================================== */
+(function () {
+  'use strict';
+  var root = document.getElementById('splx-top');
+  if (!root) return;
+  root.classList.remove('no-js');
+  var reduce = window.matchMedia && window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+  var raf = window.requestAnimationFrame || function (f) { return setTimeout(f, 16); };
+  function track(name, label) {
+    try { window.dataLayer = window.dataLayer || []; window.dataLayer.push({ event: name, spl_label: label }); } catch (e) {}
+  }
+
+  /* ---------- headline word reveal ---------- */
+  function wrapWords(node, counter) {
+    var kids = Array.prototype.slice.call(node.childNodes);
+    for (var i = 0; i < kids.length; i++) {
+      var k = kids[i];
+      if (k.nodeType === 3) {
+        var parts = k.nodeValue.split(/(\s+)/), frag = document.createDocumentFragment();
+        for (var p = 0; p < parts.length; p++) {
+          if (!parts[p]) continue;
+          if (/^\s+$/.test(parts[p])) { frag.appendChild(document.createTextNode(' ')); continue; }
+          var w = document.createElement('span'); w.className = 'x-w';
+          var inner = document.createElement('span'); inner.textContent = parts[p];
+          inner.style.setProperty('--i', counter.n++);
+          w.appendChild(inner); frag.appendChild(w);
+        }
+        node.replaceChild(frag, k);
+      } else if (k.nodeType === 1) { wrapWords(k, counter); }
+    }
+  }
+  var splits = root.querySelectorAll('.x-split');
+  if (!reduce) for (var s = 0; s < splits.length; s++) wrapWords(splits[s], { n: 0 });
+
+  /* ---------- nav hide on scroll down, dock after hero, soft parallax ---------- */
+  var nav = document.getElementById('xNav'), dock = document.getElementById('xDock');
+  var hero = document.getElementById('hero'), stage = document.getElementById('xStage');
+  var lastY = 0, ticking = false;
+  function onScroll() {
+    if (ticking) return; ticking = true;
+    raf(function () {
+      var y = window.pageYOffset || document.documentElement.scrollTop || 0;
+      if (nav) nav.classList.toggle('is-hidden', y > 500 && y > lastY + 2);
+      if (y < lastY - 2 && nav) nav.classList.remove('is-hidden');
+      if (dock && hero) dock.classList.toggle('is-on', y > hero.offsetHeight * 0.75);
+      if (stage && !reduce && window.innerWidth > 900 && y < window.innerHeight) {
+        stage.style.webkitTransform = stage.style.transform = 'translate3d(0,' + (y * 0.06).toFixed(1) + 'px,0)';
+      }
+      lastY = y; ticking = false;
+    });
+  }
+  window.addEventListener('scroll', onScroll, { passive: true });
+  onScroll();
+
+  /* ---------- anchor scroll ---------- */
+  var anchors = root.querySelectorAll('a[href^="#"]');
+  for (var a = 0; a < anchors.length; a++) {
+    anchors[a].addEventListener('click', function (e) {
+      var id = this.getAttribute('href');
+      if (!id || id === '#') return;
+      var target = document.querySelector(id);
+      if (!target) return;
+      e.preventDefault();
+      var top = id === '#splx-top' ? 0 : target.getBoundingClientRect().top + (window.pageYOffset || 0) - 20;
+      try { window.scrollTo({ top: top, behavior: reduce ? 'auto' : 'smooth' }); } catch (err) { window.scrollTo(0, top); }
+    });
+  }
+
+  /* ---------- hero video: starts after load, lighter file on phones and slow connections ---------- */
+  var video = document.getElementById('xHeroVideo');
+  if (video && !reduce) {
+    var conn = navigator.connection || {};
+    if (!conn.saveData) {
+      var slow = conn.effectiveType && conn.effectiveType !== '4g';
+      var src = (slow || window.innerWidth < 520) ? (video.getAttribute('data-src-sm') || video.getAttribute('data-src')) : video.getAttribute('data-src');
+      var startVideo = function () {
+        if (!src || video.src) return;
+        video.src = src; video.load();
+        video.addEventListener('playing', function () { video.classList.add('is-ready'); }, { once: true });
+        var p = video.play(); if (p && typeof p.catch === 'function') p.catch(function () {});
+      };
+      if (document.readyState === 'complete') startVideo(); else window.addEventListener('load', startVideo);
+    }
+  }
+
+  /* ---------- count up ---------- */
+  function fmt(n, dec) {
+    var t = dec ? n.toFixed(dec) : Math.round(n).toString();
+    return dec ? t : t.replace(/\B(?=(\d{3})+(?!\d))/g, ',');
+  }
+  function countUp(el) {
+    if (el.getAttribute('data-done')) return;
+    el.setAttribute('data-done', '1');
+    var target = parseFloat(el.getAttribute('data-count')) || 0;
+    var dec = parseInt(el.getAttribute('data-decimals') || '0', 10);
+    if (reduce) { el.textContent = fmt(target, dec); return; }
+    var dur = 1600, start = null;
+    function step(ts) {
+      if (!start) start = ts;
+      var p = Math.min((ts - start) / dur, 1), eased = 1 - Math.pow(1 - p, 4);
+      el.textContent = fmt(eased * target, dec);
+      if (p < 1) raf(step);
+    }
+    raf(step);
+  }
+
+  /* ---------- reveal on scroll ---------- */
+  var revealEls = root.querySelectorAll('.rv, .rv-img, .x-split, .x-bars');
+  function show(el) {
+    el.classList.add('in');
+    var nums = el.querySelectorAll('[data-count]');
+    for (var n = 0; n < nums.length; n++) countUp(nums[n]);
+  }
+  if ('IntersectionObserver' in window) {
+    var io = new IntersectionObserver(function (entries) {
+      for (var i = 0; i < entries.length; i++) {
+        if (!entries[i].isIntersecting) continue;
+        show(entries[i].target); io.unobserve(entries[i].target);
+      }
+    }, { threshold: 0.12, rootMargin: '0px 0px -40px 0px' });
+    for (var r = 0; r < revealEls.length; r++) io.observe(revealEls[r]);
+
+    /* method: the sticky picture follows the phase in view */
+    var steps = root.querySelectorAll('.x-step'), swap = document.getElementById('xSwap'), count = document.getElementById('xSwapCount');
+    if (steps.length && swap) {
+      var imgs = swap.querySelectorAll('img');
+      var so = new IntersectionObserver(function (entries) {
+        for (var i = 0; i < entries.length; i++) {
+          if (!entries[i].isIntersecting) continue;
+          var idx = parseInt(entries[i].target.getAttribute('data-step'), 10);
+          for (var j = 0; j < steps.length; j++) steps[j].classList.toggle('is-on', j === idx);
+          for (var m = 0; m < imgs.length; m++) imgs[m].classList.toggle('is-on', m === idx);
+          if (count) count.textContent = '0' + (idx + 1) + ' / 0' + steps.length;
+        }
+      }, { rootMargin: '-45% 0px -45% 0px', threshold: 0 });
+      for (var q = 0; q < steps.length; q++) so.observe(steps[q]);
+    }
+  } else {
+    for (var r2 = 0; r2 < revealEls.length; r2++) show(revealEls[r2]);
+  }
+
+  /* ---------- FAQ ---------- */
+  var faq = document.getElementById('xFaq');
+  if (faq) {
+    var items = faq.querySelectorAll('.x-faq-item');
+    var setOpen = function (item, open) {
+      var ans = item.querySelector('.x-faq-a');
+      item.classList.toggle('is-open', open);
+      item.querySelector('.x-faq-q').setAttribute('aria-expanded', open ? 'true' : 'false');
+      ans.style.maxHeight = open ? ans.scrollHeight + 'px' : '0px';
+    };
+    for (var f = 0; f < items.length; f++) {
+      (function (item) {
+        item.querySelector('.x-faq-q').addEventListener('click', function () {
+          var isOpen = item.classList.contains('is-open');
+          for (var j = 0; j < items.length; j++) setOpen(items[j], false);
+          if (!isOpen) setOpen(item, true);
+        });
+      })(items[f]);
+    }
+    setOpen(items[0], true);
+    window.addEventListener('resize', function () {
+      for (var j = 0; j < items.length; j++) if (items[j].classList.contains('is-open')) { var an = items[j].querySelector('.x-faq-a'); an.style.maxHeight = an.scrollHeight + 'px'; }
+    });
+  }
+
+  /* ---------- coach videos ---------- */
+  var lb = document.getElementById('xLb'), lbFrame = document.getElementById('xLbFrame');
+  function closeLb() {
+    if (!lb || lb.hidden) return;
+    lbFrame.innerHTML = ''; lb.hidden = true; document.documentElement.style.overflow = '';
+    if (video && video.src) { var pp = video.play(); if (pp && pp.catch) pp.catch(function () {}); }
+  }
+  if (lb) {
+    var vbtns = root.querySelectorAll('.x-vbtn');
+    for (var vb = 0; vb < vbtns.length; vb++) {
+      vbtns[vb].addEventListener('click', function () {
+        var v = document.createElement('video');
+        v.src = this.getAttribute('data-video'); v.poster = this.getAttribute('data-poster') || '';
+        v.controls = true; v.autoplay = true; v.setAttribute('playsinline', ''); v.preload = 'auto';
+        lbFrame.innerHTML = ''; lbFrame.appendChild(v); lb.hidden = false;
+        document.documentElement.style.overflow = 'hidden';
+        if (video) video.pause();
+        track('spl_coach_video', this.getAttribute('aria-label') || '');
+      });
+    }
+    lb.addEventListener('click', function (e) { if (e.target === lb || e.target.className === 'x-lb-close') closeLb(); });
+    document.addEventListener('keydown', function (e) { if (e.key === 'Escape') closeLb(); });
+  }
+
+  /* ---------- ads: hand utm and click ids to Bond, report CTA clicks to GTM ---------- */
+  try {
+    var qs = new URLSearchParams(window.location.search), pass = [];
+    qs.forEach(function (val, key) { if (/^utm_/i.test(key) || key === 'fbclid' || key === 'gclid') pass.push(encodeURIComponent(key) + '=' + encodeURIComponent(val)); });
+    var bond = root.querySelectorAll('a[href*="bondsports.co"]');
+    for (var bl = 0; bl < bond.length; bl++) {
+      (function (el) {
+        if (pass.length) el.href += (el.href.indexOf('?') === -1 ? '?' : '&') + pass.join('&');
+        el.addEventListener('click', function () { track('spl_book_click', el.getAttribute('data-cta') || el.textContent.replace(/\s+/g, ' ').trim()); });
+      })(bond[bl]);
+    }
+  } catch (e) {}
+})();

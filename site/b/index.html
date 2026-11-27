@@ -1,0 +1,980 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Soccer Performance Lab | Youth Soccer Training in Glenwood Landing, NY</title>
+<meta name="description" content="Youth soccer training for ages 5 to 18 on Long Island's North Shore. 5 players per coach, 700 to 1,000 touches per session, pro level coaches. Book a free trial session.">
+<meta name="robots" content="noindex">
+<meta name="theme-color" content="#0A0A0A">
+<link rel="preload" as="image" href="https://wilk1990.github.io/spl-free-session/site/video/hero-poster.jpg">
+<style>html,body{margin:0;padding:0}</style>
+<style>
+/* ==========================================================================
+   SOCCER PERFORMANCE LAB / DESIGN B "PAPER" (CSS BLOCK)
+   Calm, light, editorial. Orange only where a decision happens.
+   Scoped under .splx so it never collides with Onepage styles.
+   ========================================================================== */
+@font-face{font-family:"SPLX Wide";src:url("https://wilk1990.github.io/spl-free-session/site/fonts/archivo-x-800.woff2") format("woff2");font-weight:800;font-display:swap}
+@font-face{font-family:"SPLX Wide";src:url("https://wilk1990.github.io/spl-free-session/site/fonts/archivo-x-600.woff2") format("woff2");font-weight:600;font-display:swap}
+@font-face{font-family:"SPLX Sans";src:url("https://wilk1990.github.io/spl-free-session/site/fonts/archivo-500.woff2") format("woff2");font-weight:500;font-display:swap}
+@font-face{font-family:"SPLX Sans";src:url("https://wilk1990.github.io/spl-free-session/site/fonts/archivo-700.woff2") format("woff2");font-weight:700;font-display:swap}
+@font-face{font-family:"SPLX Text";src:url("https://wilk1990.github.io/spl-free-session/site/fonts/lato-400.woff2") format("woff2");font-weight:400;font-display:swap}
+@font-face{font-family:"SPLX Text";src:url("https://wilk1990.github.io/spl-free-session/site/fonts/lato-700.woff2") format("woff2");font-weight:700;font-display:swap}
+
+.splx{
+  --paper:#F4F1EA;--paper-2:#EAE6DC;--card:#FFFFFF;
+  --ink:#0C0C0C;--ink-2:#3D3A35;--ink-3:#7B766E;--line:rgba(12,12,12,.12);
+  --night:#0C0C0C;--night-2:#161616;--night-line:rgba(255,255,255,.13);--fog:#B5B0A8;
+  --orange:#E96403;--orange-2:#FF7A1A;--orange-ink:#B84D02;--mint:#9EE9E5;
+  --r:24px;--r-sm:14px;--wrap:1240px;--gut:28px;
+  --wide:"SPLX Wide","Arial Black",Arial,sans-serif;
+  --sans:"SPLX Sans","Helvetica Neue",Arial,sans-serif;
+  --text:"SPLX Text","Helvetica Neue",Arial,sans-serif;
+  --ease:cubic-bezier(.2,.7,.1,1);
+  background:var(--paper);color:var(--ink);font-family:var(--text);font-size:17px;line-height:1.6;
+  -webkit-font-smoothing:antialiased;-moz-osx-font-smoothing:grayscale;-webkit-text-size-adjust:100%;-webkit-tap-highlight-color:transparent;
+  text-align:left;position:relative;overflow:hidden;
+}
+.splx *,.splx *::before,.splx *::after{box-sizing:border-box;margin:0;padding:0}
+.splx img,.splx video{display:block;max-width:100%}
+.splx a{color:inherit;text-decoration:none}
+.splx button{font:inherit;color:inherit;background:none;border:0;cursor:pointer}
+.splx ul{list-style:none}
+.splx ::selection{background:var(--orange);color:#fff}
+.splx.splx-breakout{width:100vw;margin-left:calc(50% - 50vw)}
+body:has(.splx-breakout){background:#F4F1EA}
+.con-kit-frame:has(.splx-breakout){padding-top:0!important;padding-bottom:0!important}
+
+.splx .x-wrap{width:100%;max-width:var(--wrap);margin:0 auto;padding:0 var(--gut)}
+.splx .x-sec{padding:128px 0;position:relative}
+.splx .x-kicker{display:inline-flex;align-items:center;gap:10px;font-family:var(--sans);font-weight:700;font-size:12px;letter-spacing:.16em;text-transform:uppercase;color:var(--ink-3)}
+.splx .x-kicker::before{content:"";width:7px;height:7px;border-radius:50%;background:var(--orange)}
+.splx .x-h2{font-family:var(--wide);font-weight:800;font-size:clamp(32px,4.6vw,62px);line-height:1.02;letter-spacing:-.025em;margin-top:18px;max-width:17ch}
+.splx .x-h2 em{font-style:normal;color:var(--orange)}
+.splx .x-lead{font-size:clamp(17px,1.5vw,19.5px);color:var(--ink-2);max-width:56ch;margin-top:22px}
+.splx .x-head{margin-bottom:60px}
+.splx .x-head.split{display:grid;grid-template-columns:1.1fr .9fr;gap:48px;align-items:end}
+.splx .x-head.split .x-lead{margin-top:0;justify-self:end}
+.splx .on-night{color:#fff}
+.splx .on-night .x-kicker{color:var(--fog)}
+.splx .on-night .x-lead{color:var(--fog)}
+
+/* buttons */
+.splx .x-btn{display:inline-flex;align-items:center;justify-content:center;gap:12px;height:58px;padding:0 10px 0 28px;border-radius:999px;font-family:var(--sans);font-weight:700;font-size:15.5px;letter-spacing:.005em;white-space:nowrap;-webkit-transition:background .35s var(--ease),color .35s var(--ease),-webkit-transform .35s var(--ease),box-shadow .35s var(--ease);transition:background .35s var(--ease),color .35s var(--ease),transform .35s var(--ease),box-shadow .35s var(--ease)}
+.splx .x-btn i{width:40px;height:40px;border-radius:50%;display:grid;place-items:center;-webkit-transition:-webkit-transform .45s var(--ease),background .35s;transition:transform .45s var(--ease),background .35s;flex-shrink:0}
+.splx .x-btn i svg{width:16px;height:16px}
+.splx .x-btn:hover i{-webkit-transform:rotate(-45deg);transform:rotate(-45deg)}
+.splx .x-btn.go{background:var(--orange);color:#fff;box-shadow:0 14px 34px -14px rgba(233,100,3,.75)}
+.splx .x-btn.go i{background:#fff;color:var(--orange)}
+.splx .x-btn.go:hover{background:var(--orange-ink);-webkit-transform:translateY(-2px);transform:translateY(-2px)}
+.splx .x-btn.ink{background:var(--ink);color:#fff}
+.splx .x-btn.ink i{background:#fff;color:var(--ink)}
+.splx .x-btn.ink:hover{background:#2a2825}
+.splx .x-btn.line{box-shadow:inset 0 0 0 1.5px var(--line);padding:0 26px}
+.splx .x-btn.line:hover{box-shadow:inset 0 0 0 1.5px var(--ink)}
+.splx .x-btn.white{background:#fff;color:var(--ink)}
+.splx .x-btn.white i{background:var(--ink);color:#fff}
+.splx .x-btn.sm{height:46px;padding:0 22px;font-size:14px}
+.splx .x-btn:focus-visible,.splx button:focus-visible,.splx a:focus-visible{outline:3px solid var(--orange);outline-offset:3px}
+.splx .x-link{font-family:var(--sans);font-weight:700;font-size:15px;border-bottom:1.5px solid currentColor;padding-bottom:2px}
+
+/* nav: floating pill */
+.splx .x-nav{position:fixed;top:14px;left:0;right:0;z-index:8000;display:flex;justify-content:center;padding:0 14px;pointer-events:none;-webkit-transition:-webkit-transform .5s var(--ease);transition:transform .5s var(--ease)}
+.splx .x-nav.is-hidden{-webkit-transform:translateY(-130%);transform:translateY(-130%)}
+.splx .x-nav-in{pointer-events:auto;display:flex;align-items:center;gap:30px;height:60px;padding:0 8px 0 22px;border-radius:999px;background:rgba(12,12,12,.86);-webkit-backdrop-filter:blur(16px) saturate(1.3);backdrop-filter:blur(16px) saturate(1.3);box-shadow:0 14px 40px -18px rgba(0,0,0,.55);width:100%;max-width:1100px;justify-content:space-between}
+.splx .x-logo img{height:30px;width:auto}
+.splx .x-nav-links{display:flex;gap:28px}
+.splx .x-nav-links a{font-family:var(--sans);font-weight:500;font-size:14.5px;color:#D9D5CE;-webkit-transition:color .2s;transition:color .2s}
+.splx .x-nav-links a:hover{color:#fff}
+.splx .x-nav .x-btn{height:44px;padding:0 20px;font-size:14px;box-shadow:none}
+
+/* hero */
+.splx .x-hero{position:relative;padding:104px 0 36px;min-height:100vh;min-height:100svh;display:flex;align-items:center}
+.splx .x-hero-grid{display:grid;grid-template-columns:1.12fr .88fr;gap:56px;align-items:center}
+.splx .x-rating{display:inline-flex;align-items:center;gap:10px;padding:8px 14px 8px 10px;border-radius:999px;background:var(--card);box-shadow:inset 0 0 0 1px var(--line);font-family:var(--sans);font-weight:500;font-size:13.5px;color:var(--ink-2)}
+.splx .x-rating b{font-weight:700;color:var(--ink)}
+.splx .x-stars{display:inline-flex;gap:1px;color:var(--orange)}
+.splx .x-stars svg{width:14px;height:14px}
+.splx .x-h1{font-family:var(--wide);font-weight:800;font-size:clamp(44px,6.3vw,92px);line-height:.98;letter-spacing:-.035em;margin-top:26px}
+.splx .x-h1 em{font-style:normal;color:var(--orange)}
+.splx .x-hero .x-lead{max-width:44ch}
+.splx .x-hero-cta{display:flex;align-items:center;gap:22px;flex-wrap:wrap;margin-top:36px}
+.splx .x-facts{display:flex;flex-wrap:wrap;gap:10px;margin-top:34px}
+.splx .x-facts li{padding:8px 14px;border-radius:999px;box-shadow:inset 0 0 0 1px var(--line);font-family:var(--sans);font-weight:500;font-size:13.5px;color:var(--ink-2)}
+.splx .x-stage{position:relative;justify-self:end;width:100%;max-width:440px;aspect-ratio:9/16;max-height:calc(100vh - 150px);max-height:calc(100svh - 150px);border-radius:var(--r);overflow:hidden;background:#111;box-shadow:0 60px 100px -50px rgba(12,12,12,.55)}
+.splx .x-stage img,.splx .x-stage video{position:absolute;top:0;left:0;width:100%;height:100%;-o-object-fit:cover;object-fit:cover}
+.splx .x-stage video{opacity:0;-webkit-transition:opacity .9s;transition:opacity .9s}
+.splx .x-stage video.is-ready{opacity:1}
+.splx .x-stage-tag{position:absolute;left:14px;bottom:14px;z-index:2;display:inline-flex;align-items:center;gap:9px;padding:9px 14px;border-radius:999px;background:rgba(12,12,12,.62);-webkit-backdrop-filter:blur(10px);backdrop-filter:blur(10px);font-family:var(--sans);font-weight:500;font-size:12.5px;color:#fff}
+.splx .x-stage-tag::before{content:"";width:7px;height:7px;border-radius:50%;background:var(--orange);-webkit-animation:xPulse 1.8s infinite;animation:xPulse 1.8s infinite}
+@-webkit-keyframes xPulse{50%{opacity:.25}}@keyframes xPulse{50%{opacity:.25}}
+.splx .x-hero-shade{display:none}
+
+/* proof strip */
+.splx .x-proof{border-top:1px solid var(--line);border-bottom:1px solid var(--line)}
+.splx .x-proof-grid{display:grid;grid-template-columns:repeat(4,1fr)}
+.splx .x-proof-item{padding:34px 28px;border-right:1px solid var(--line)}
+.splx .x-proof-item:first-child{padding-left:0}
+.splx .x-proof-item:last-child{border-right:0}
+.splx .x-num{font-family:var(--wide);font-weight:800;font-size:clamp(30px,3.4vw,46px);line-height:1;letter-spacing:-.03em}
+.splx .x-num small{font-size:.5em;letter-spacing:0;color:var(--orange);margin-left:4px}
+.splx .x-proof-item p{font-size:14.5px;color:var(--ink-3);margin-top:10px;line-height:1.45}
+
+/* programs */
+.splx .x-prog-feature{display:grid;grid-template-columns:.9fr 1.1fr;background:var(--night);color:#fff;border-radius:var(--r);overflow:hidden;margin-bottom:20px}
+.splx .x-prog-feature .pf-img{position:relative;min-height:380px;overflow:hidden}
+.splx .x-prog-feature .pf-img img{position:absolute;top:0;left:0;width:100%;height:100%;-o-object-fit:cover;object-fit:cover}
+.splx .x-prog-feature .pf-body{padding:48px 48px 44px;display:flex;flex-direction:column;align-items:flex-start}
+.splx .x-badge{display:inline-flex;align-items:center;height:28px;padding:0 12px;border-radius:999px;font-family:var(--sans);font-weight:700;font-size:11.5px;letter-spacing:.1em;text-transform:uppercase;background:var(--mint);color:var(--ink)}
+.splx .x-badge.o{background:var(--orange);color:#fff}
+.splx .x-badge.p{background:var(--paper-2);color:var(--ink)}
+.splx .x-prog-feature h3{font-family:var(--wide);font-weight:800;font-size:clamp(28px,3vw,40px);line-height:1.04;letter-spacing:-.025em;margin-top:18px}
+.splx .x-prog-feature p{color:var(--fog);margin-top:14px;max-width:48ch;font-size:16.5px}
+.splx .x-meta{display:flex;flex-wrap:wrap;gap:8px;margin-top:20px}
+.splx .x-meta span{padding:7px 12px;border-radius:999px;font-family:var(--sans);font-weight:500;font-size:13px;box-shadow:inset 0 0 0 1px var(--line);color:var(--ink-2)}
+.splx .x-prog-feature .x-meta span{box-shadow:inset 0 0 0 1px var(--night-line);color:#E4E0D9}
+.splx .pf-foot{margin-top:auto;padding-top:30px;display:flex;align-items:center;gap:26px;flex-wrap:wrap;width:100%}
+.splx .x-price{display:flex;align-items:baseline;gap:10px;font-family:var(--wide);font-weight:800;font-size:40px;letter-spacing:-.03em;line-height:1}
+.splx .x-price small{font-family:var(--sans);font-weight:500;font-size:13.5px;letter-spacing:0;color:var(--ink-3);line-height:1.35}
+.splx .x-prog-feature .x-price small{color:var(--fog)}
+.splx .x-price s{font-size:.5em;color:var(--fog);font-weight:600}
+.splx .x-code{font-family:var(--sans);font-weight:700;letter-spacing:.08em;color:var(--mint)}
+.splx .x-prog-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:20px}
+.splx .x-prog{background:var(--card);border-radius:var(--r);overflow:hidden;display:flex;flex-direction:column;box-shadow:inset 0 0 0 1px var(--line);-webkit-transition:-webkit-transform .5s var(--ease),box-shadow .5s var(--ease);transition:transform .5s var(--ease),box-shadow .5s var(--ease)}
+.splx .x-prog:hover{-webkit-transform:translateY(-6px);transform:translateY(-6px);box-shadow:inset 0 0 0 1px var(--line),0 40px 60px -40px rgba(12,12,12,.35)}
+.splx .x-prog .p-img{position:relative;aspect-ratio:16/10;overflow:hidden;margin:10px 10px 0;border-radius:var(--r-sm)}
+.splx .x-prog .p-img img{width:100%;height:100%;-o-object-fit:cover;object-fit:cover;-webkit-transition:-webkit-transform 1.1s var(--ease);transition:transform 1.1s var(--ease)}
+.splx .x-prog:hover .p-img img{-webkit-transform:scale(1.05);transform:scale(1.05)}
+.splx .x-prog .x-badge{position:absolute;left:12px;top:12px}
+.splx .x-prog .p-body{padding:24px 24px 24px;display:flex;flex-direction:column;flex:1}
+.splx .x-prog h3{font-family:var(--wide);font-weight:800;font-size:23px;line-height:1.1;letter-spacing:-.02em}
+.splx .x-prog p{font-size:15.5px;color:var(--ink-2);margin-top:12px}
+.splx .x-prog .x-meta{margin-top:16px}
+.splx .x-prog .p-foot{margin-top:auto;padding-top:22px}
+.splx .x-prog .x-price{font-size:34px;padding-top:20px;border-top:1px solid var(--line)}
+.splx .x-prog .x-btn{width:100%;margin-top:18px;justify-content:space-between}
+
+/* why: bars */
+.splx .x-why{background:var(--card);border-top:1px solid var(--line);border-bottom:1px solid var(--line)}
+.splx .x-bars{display:grid;gap:0;border-top:1px solid var(--line)}
+.splx .x-bar{display:grid;grid-template-columns:250px 1fr 1.1fr;gap:36px;align-items:center;padding:34px 0;border-bottom:1px solid var(--line)}
+.splx .x-bar h3{font-family:var(--sans);font-weight:700;font-size:18px;line-height:1.25}
+.splx .x-bar h3 span{display:block;font-weight:500;font-size:13px;color:var(--ink-3);letter-spacing:.08em;text-transform:uppercase;margin-bottom:6px}
+.splx .x-bar-viz{display:flex;align-items:center;gap:16px}
+.splx .x-bar-track{flex:1;height:14px;border-radius:999px;background:var(--paper-2);overflow:hidden}
+.splx .x-bar-fill{height:100%;width:0;border-radius:999px;background:var(--ink-3);-webkit-transition:width 1.6s var(--ease);transition:width 1.6s var(--ease)}
+.splx .x-bars.in .x-bar-fill{width:var(--w)}
+.splx .x-bar-n{font-family:var(--wide);font-weight:800;font-size:30px;letter-spacing:-.03em;min-width:118px;text-align:right;color:var(--ink-3)}
+.splx .x-bar p{font-size:15.5px;color:var(--ink-2)}
+.splx .x-bar.is-spl h3,.splx .x-bar.is-spl .x-bar-n{color:var(--orange)}
+.splx .x-bar.is-spl .x-bar-fill{background:var(--orange)}
+.splx .x-bar.is-spl p{color:var(--ink)}
+.splx .x-note{font-size:13px;color:var(--ink-3);margin-top:18px}
+
+/* method: sticky media */
+.splx .x-method{background:var(--night);color:#fff;border-radius:40px 40px 0 0;margin-top:-40px;z-index:1}
+.splx #why{padding-bottom:168px}
+.splx .x-method-grid{display:grid;grid-template-columns:.9fr 1.1fr;gap:72px;align-items:start}
+.splx .x-sticky{position:-webkit-sticky;position:sticky;top:96px}
+.splx .x-swap{position:relative;aspect-ratio:4/5;border-radius:var(--r);overflow:hidden;background:var(--night-2)}
+.splx .x-swap img{position:absolute;top:0;left:0;width:100%;height:100%;-o-object-fit:cover;object-fit:cover;opacity:0;-webkit-transform:scale(1.06);transform:scale(1.06);-webkit-transition:opacity .8s var(--ease),-webkit-transform 1.4s var(--ease);transition:opacity .8s var(--ease),transform 1.4s var(--ease)}
+.splx .x-swap img.is-on{opacity:1;-webkit-transform:none;transform:none}
+.splx .x-swap-count{position:absolute;left:16px;top:16px;z-index:2;padding:7px 12px;border-radius:999px;background:rgba(12,12,12,.6);-webkit-backdrop-filter:blur(8px);backdrop-filter:blur(8px);font-family:var(--sans);font-weight:700;font-size:12px;letter-spacing:.1em}
+.splx .x-step{padding:44px 0;border-top:1px solid var(--night-line);opacity:.38;-webkit-transition:opacity .5s;transition:opacity .5s}
+.splx .x-step:last-of-type{border-bottom:1px solid var(--night-line)}
+.splx .x-step.is-on{opacity:1}
+.splx .x-step-n{font-family:var(--sans);font-weight:700;font-size:13px;letter-spacing:.14em;color:var(--orange)}
+.splx .x-step h3{font-family:var(--wide);font-weight:800;font-size:clamp(24px,2.6vw,34px);line-height:1.08;letter-spacing:-.02em;margin-top:12px}
+.splx .x-step p{color:var(--fog);margin-top:14px;max-width:50ch}
+.splx .x-step img{display:none}
+.splx .x-kpis{display:flex;flex-wrap:wrap;gap:10px;margin-top:40px}
+.splx .x-kpis span{padding:10px 16px;border-radius:999px;box-shadow:inset 0 0 0 1px var(--night-line);font-family:var(--sans);font-weight:500;font-size:14px;color:#E4E0D9}
+.splx .x-kpis-lab{font-family:var(--sans);font-weight:700;font-size:12px;letter-spacing:.16em;text-transform:uppercase;color:var(--fog);margin-top:44px}
+.splx .x-kpis-lab+.x-kpis{margin-top:14px}
+
+/* coaches */
+.splx .x-coaches{background:var(--night);color:#fff;padding-top:40px}
+.splx .x-coach-grid{display:grid;grid-template-columns:repeat(4,1fr);gap:18px}
+.splx .x-coach{display:flex;flex-direction:column}
+.splx .x-coach-photo{position:relative;display:block;width:100%;aspect-ratio:4/5;border-radius:var(--r);overflow:hidden;background:var(--night-2);text-align:left}
+.splx .x-coach-photo img{width:100%;height:100%;-o-object-fit:cover;object-fit:cover;-o-object-position:center top;object-position:center top;-webkit-transition:-webkit-transform 1.1s var(--ease);transition:transform 1.1s var(--ease)}
+.splx .x-coach-photo:hover img{-webkit-transform:scale(1.05);transform:scale(1.05)}
+.splx .x-coach-photo::after{content:"";position:absolute;left:0;right:0;bottom:0;height:45%;background:linear-gradient(180deg,transparent,rgba(12,12,12,.6))}
+.splx .x-play{position:absolute;left:12px;bottom:12px;z-index:2;display:inline-flex;align-items:center;gap:10px;padding:6px 16px 6px 6px;border-radius:999px;background:rgba(255,255,255,.95);color:var(--ink);font-family:var(--sans);font-weight:700;font-size:13px;-webkit-transition:-webkit-transform .35s var(--ease);transition:transform .35s var(--ease)}
+.splx .x-play svg{width:32px;height:32px;padding:9px;border-radius:50%;background:var(--orange);color:#fff}
+.splx .x-coach-photo:hover .x-play{-webkit-transform:translateY(-3px);transform:translateY(-3px)}
+.splx .x-coach h3{font-family:var(--wide);font-weight:800;font-size:21px;letter-spacing:-.02em;margin-top:20px}
+.splx .x-coach .role{font-family:var(--sans);font-weight:500;font-size:13.5px;color:var(--orange-2);margin-top:5px;line-height:1.35}
+.splx .x-coach ul{margin-top:16px;border-top:1px solid var(--night-line)}
+.splx .x-coach li{padding:10px 0;border-bottom:1px solid var(--night-line);font-size:14.5px;color:#D9D5CE;line-height:1.4}
+.splx .x-coach blockquote{margin-top:16px;font-size:14.5px;line-height:1.5;color:var(--fog);font-style:italic}
+.splx .x-team{display:grid;grid-template-columns:1.25fr .75fr;gap:18px;margin-top:64px}
+.splx .x-team-img{border-radius:var(--r);overflow:hidden;aspect-ratio:16/9}
+.splx .x-team-img img{width:100%;height:100%;-o-object-fit:cover;object-fit:cover}
+.splx .x-team-card{border-radius:var(--r);background:var(--night-2);padding:40px;display:flex;flex-direction:column;justify-content:center}
+.splx .x-team-card h3{font-family:var(--wide);font-weight:800;font-size:clamp(24px,2.4vw,32px);line-height:1.08;letter-spacing:-.02em}
+.splx .x-team-card p{color:var(--fog);margin-top:14px;font-size:16px}
+.splx .x-team-card ul{margin-top:20px;display:grid;gap:10px}
+.splx .x-team-card li{position:relative;padding-left:26px;font-family:var(--sans);font-weight:500;font-size:15px}
+.splx .x-team-card li::before{content:"";position:absolute;left:2px;top:6px;width:12px;height:7px;border:2px solid var(--mint);border-top:0;border-right:0;-webkit-transform:rotate(-45deg);transform:rotate(-45deg)}
+
+/* roadmap */
+.splx .x-road{display:grid;grid-template-columns:repeat(3,1fr);gap:20px}
+.splx .x-road-card{background:var(--card);border-radius:var(--r);padding:34px 32px 36px;box-shadow:inset 0 0 0 1px var(--line);position:relative}
+.splx .x-road-day{font-family:var(--sans);font-weight:700;font-size:12px;letter-spacing:.16em;text-transform:uppercase;color:var(--ink-3);display:flex;align-items:center;gap:12px}
+.splx .x-road-day::after{content:"";flex:1;height:1px;background:var(--line)}
+.splx .x-road-big{font-family:var(--wide);font-weight:800;font-size:clamp(34px,3.6vw,48px);letter-spacing:-.03em;line-height:1;margin-top:28px}
+.splx .x-road-card:nth-child(3) .x-road-big{color:var(--orange)}
+.splx .x-road-card h3{font-family:var(--sans);font-weight:700;font-size:18px;margin-top:14px}
+.splx .x-road-card p{font-size:15.5px;color:var(--ink-2);margin-top:10px}
+
+/* reviews */
+.splx .x-reviews{background:var(--card);border-top:1px solid var(--line);border-bottom:1px solid var(--line)}
+.splx .x-rev-grid{display:grid;grid-template-columns:1.15fr .85fr;gap:20px}
+.splx .x-rev-main{background:var(--paper);border-radius:var(--r);padding:52px 48px;display:flex;flex-direction:column}
+.splx .x-rev-main p{font-family:var(--wide);font-weight:600;font-size:clamp(21px,2.3vw,30px);line-height:1.28;letter-spacing:-.02em}
+.splx .x-rev-who{margin-top:auto;padding-top:34px;display:flex;align-items:center;gap:14px;font-family:var(--sans);font-size:14.5px;color:var(--ink-3)}
+.splx .x-rev-who b{color:var(--ink);font-weight:700}
+.splx .x-ava{width:42px;height:42px;border-radius:50%;background:var(--ink);color:#fff;display:grid;place-items:center;font-family:var(--sans);font-weight:700;font-size:14px;flex-shrink:0}
+.splx .x-rev-side{display:grid;gap:20px}
+.splx .x-rev{background:var(--paper);border-radius:var(--r);padding:28px 28px 26px}
+.splx .x-rev p{font-size:16px;color:var(--ink);line-height:1.55}
+.splx .x-rev .x-rev-who{padding-top:18px}
+.splx .x-rev .x-ava{width:34px;height:34px;font-size:12px}
+.splx .x-score{display:flex;align-items:center;gap:16px;justify-self:end}
+.splx .x-score .x-num{font-size:56px}
+.splx .x-score div{font-family:var(--sans);font-weight:500;font-size:14px;color:var(--ink-3)}
+
+/* facility */
+.splx .x-fac-grid{display:grid;grid-template-columns:1.2fr .8fr .8fr;grid-template-rows:260px 260px;gap:14px}
+.splx .x-fac-grid figure{border-radius:var(--r);overflow:hidden;position:relative}
+.splx .x-fac-grid figure:first-child{grid-row:1/3}
+.splx .x-fac-grid img{width:100%;height:100%;-o-object-fit:cover;object-fit:cover;-webkit-transition:-webkit-transform 1.2s var(--ease);transition:transform 1.2s var(--ease)}
+.splx .x-fac-grid figure:hover img{-webkit-transform:scale(1.04);transform:scale(1.04)}
+.splx .x-fac-grid figcaption{position:absolute;left:12px;bottom:12px;padding:7px 12px;border-radius:999px;background:rgba(12,12,12,.62);-webkit-backdrop-filter:blur(8px);backdrop-filter:blur(8px);color:#fff;font-family:var(--sans);font-weight:500;font-size:12.5px}
+.splx .x-points{display:grid;grid-template-columns:repeat(3,1fr);gap:0;margin-top:48px;border-top:1px solid var(--line)}
+.splx .x-point{padding:28px 28px 0 0}
+.splx .x-point+.x-point{padding-left:28px;border-left:1px solid var(--line)}
+.splx .x-point h3{font-family:var(--sans);font-weight:700;font-size:18px}
+.splx .x-point p{font-size:15.5px;color:var(--ink-2);margin-top:8px}
+.splx .x-where{margin-top:40px;font-size:15px;color:var(--ink-3)}
+.splx .x-where b{color:var(--ink);font-weight:700}
+
+/* faq */
+.splx .x-faq-grid{display:grid;grid-template-columns:.8fr 1.2fr;gap:64px;align-items:start}
+.splx .x-faq-side{position:-webkit-sticky;position:sticky;top:104px}
+.splx .x-faq-item{border-top:1px solid var(--line)}
+.splx .x-faq-item:last-child{border-bottom:1px solid var(--line)}
+.splx .x-faq-q{width:100%;display:flex;align-items:center;justify-content:space-between;gap:24px;padding:26px 0;text-align:left;font-family:var(--sans);font-weight:700;font-size:18.5px;line-height:1.3}
+.splx .x-faq-q i{position:relative;width:34px;height:34px;border-radius:50%;box-shadow:inset 0 0 0 1.5px var(--line);flex-shrink:0;-webkit-transition:background .3s,-webkit-transform .45s var(--ease);transition:background .3s,transform .45s var(--ease)}
+.splx .x-faq-q i::before,.splx .x-faq-q i::after{content:"";position:absolute;left:10px;top:16px;width:14px;height:2px;background:currentColor;border-radius:2px}
+.splx .x-faq-q i::after{-webkit-transform:rotate(90deg);transform:rotate(90deg)}
+.splx .x-faq-item.is-open .x-faq-q i{background:var(--ink);color:#fff;-webkit-transform:rotate(45deg);transform:rotate(45deg)}
+.splx .x-faq-a{max-height:0;overflow:hidden;-webkit-transition:max-height .5s var(--ease);transition:max-height .5s var(--ease)}
+.splx .x-faq-a p{padding:0 60px 28px 0;color:var(--ink-2);font-size:16.5px}
+.splx .x-faq-a b{color:var(--ink)}
+
+/* final cta */
+.splx .x-final{padding:0 14px 14px}
+.splx .x-final-in{position:relative;border-radius:36px;overflow:hidden;background:var(--orange);color:#fff;padding:110px 28px;text-align:center}
+.splx .x-final-in::before{content:"";position:absolute;width:900px;height:900px;left:50%;top:50%;margin:-450px 0 0 -450px;border-radius:50%;box-shadow:0 0 0 1px rgba(255,255,255,.3),0 0 0 150px var(--orange),0 0 0 151px rgba(255,255,255,.22),0 0 0 320px var(--orange),0 0 0 321px rgba(255,255,255,.14);pointer-events:none;-webkit-animation:xBreath 9s ease-in-out infinite;animation:xBreath 9s ease-in-out infinite}
+@-webkit-keyframes xBreath{50%{-webkit-transform:scale(1.08)}}@keyframes xBreath{50%{transform:scale(1.08)}}
+.splx .x-final-in>*{position:relative}
+.splx .x-final .x-kicker{color:#FFE2CC}
+.splx .x-final .x-kicker::before{background:#fff}
+.splx .x-final h2{font-family:var(--wide);font-weight:800;font-size:clamp(36px,6vw,84px);line-height:.98;letter-spacing:-.035em;margin:20px auto 0;max-width:14ch}
+.splx .x-final p{margin:24px auto 0;max-width:50ch;font-size:18.5px;color:#FFF1E6}
+.splx .x-final .x-hero-cta{justify-content:center}
+.splx .x-final .x-link{color:#fff}
+.splx .x-final .x-facts{justify-content:center}
+.splx .x-final .x-facts li{box-shadow:inset 0 0 0 1px rgba(255,255,255,.4);color:#fff}
+
+/* footer */
+.splx .x-foot{background:var(--night);color:#fff;padding:72px 0 110px}
+.splx .x-foot-grid{display:grid;grid-template-columns:1.5fr 1fr 1fr 1.2fr;gap:40px}
+.splx .x-foot p,.splx .x-foot a{font-size:15px;color:var(--fog)}
+.splx .x-foot a:hover{color:#fff}
+.splx .x-foot h4{font-family:var(--sans);font-weight:700;font-size:12px;letter-spacing:.16em;text-transform:uppercase;color:#fff;margin-bottom:16px}
+.splx .x-foot li{margin-bottom:10px}
+.splx .x-foot .x-logo img{height:34px;margin-bottom:18px}
+.splx .x-foot-bot{margin-top:52px;padding-top:24px;border-top:1px solid var(--night-line);display:flex;justify-content:space-between;gap:16px;flex-wrap:wrap;font-size:13.5px;color:var(--fog)}
+.splx .x-foot-bot a{font-size:13.5px;margin-left:22px}
+
+/* sticky mobile cta */
+.splx .x-dock{position:fixed;left:12px;right:12px;bottom:calc(12px + env(safe-area-inset-bottom));z-index:7900;display:none;align-items:center;justify-content:space-between;gap:12px;padding:8px 8px 8px 20px;border-radius:999px;background:rgba(12,12,12,.92);-webkit-backdrop-filter:blur(14px);backdrop-filter:blur(14px);color:#fff;box-shadow:0 18px 40px -16px rgba(0,0,0,.6);-webkit-transform:translateY(160%);transform:translateY(160%);-webkit-transition:-webkit-transform .5s var(--ease);transition:transform .5s var(--ease)}
+.splx .x-dock.is-on{-webkit-transform:none;transform:none}
+.splx .x-dock b{display:block;font-family:var(--sans);font-weight:700;font-size:14px;line-height:1.2}
+.splx .x-dock span{display:block;font-size:12px;color:var(--fog)}
+.splx .x-dock .x-btn{height:46px;padding:0 20px;font-size:14px;box-shadow:none}
+
+/* lightbox */
+.splx .x-lb{position:fixed;top:0;left:0;right:0;bottom:0;z-index:9500;background:rgba(8,8,8,.92);-webkit-backdrop-filter:blur(10px);backdrop-filter:blur(10px);display:flex;align-items:center;justify-content:center;padding:20px}
+.splx .x-lb[hidden]{display:none}
+.splx .x-lb-frame{height:min(88vh,860px);height:min(88svh,860px);aspect-ratio:9/16;max-width:100%;border-radius:20px;overflow:hidden;background:#000}
+.splx .x-lb-frame video{width:100%;height:100%;background:#000}
+.splx .x-lb-close{position:absolute;top:14px;right:16px;width:48px;height:48px;border-radius:50%;background:rgba(255,255,255,.14);color:#fff;font-size:28px;line-height:1;display:grid;place-items:center}
+
+/* motion */
+.splx .rv{opacity:0;-webkit-transform:translateY(28px);transform:translateY(28px);-webkit-transition:opacity .9s var(--ease),-webkit-transform .9s var(--ease);transition:opacity .9s var(--ease),transform .9s var(--ease);-webkit-transition-delay:var(--d,0s);transition-delay:var(--d,0s)}
+.splx .rv.in{opacity:1;-webkit-transform:none;transform:none}
+.splx .rv-img{position:relative;overflow:hidden;background:var(--paper-2)}
+.splx .on-night .rv-img{background:var(--night-2)}
+.splx .rv-img::after{content:"";position:absolute;top:0;left:0;right:0;bottom:-1px;z-index:3;background:inherit;-webkit-transform-origin:50% 100%;transform-origin:50% 100%;-webkit-transition:-webkit-transform 1.2s var(--ease);transition:transform 1.2s var(--ease);-webkit-transition-delay:var(--d,0s);transition-delay:var(--d,0s)}
+.splx .rv-img.in::after{-webkit-transform:scaleY(0);transform:scaleY(0)}
+.splx .rv-img img{-webkit-transform:scale(1.12);transform:scale(1.12);-webkit-transition:-webkit-transform 1.8s var(--ease);transition:transform 1.8s var(--ease);-webkit-transition-delay:var(--d,0s);transition-delay:var(--d,0s)}
+.splx .rv-img.in img{-webkit-transform:none;transform:none}
+.splx .x-fac-grid figure.in:hover img{-webkit-transform:scale(1.04);transform:scale(1.04);-webkit-transition-delay:0s;transition-delay:0s}
+.splx .x-w{display:inline-block;overflow:hidden;vertical-align:top;padding-bottom:.12em;margin-bottom:-.12em}
+.splx .x-w>span{display:inline-block;-webkit-transform:translateY(105%);transform:translateY(105%);-webkit-transition:-webkit-transform .9s var(--ease);transition:transform .9s var(--ease);-webkit-transition-delay:calc(var(--i,0)*55ms);transition-delay:calc(var(--i,0)*55ms)}
+.splx .in .x-w>span,.splx .x-split.in .x-w>span{-webkit-transform:none;transform:none}
+.splx.no-js .rv,.splx.no-js .rv-img img{opacity:1;-webkit-transform:none;transform:none}
+.splx.no-js .rv-img::after{display:none}
+.splx.no-js .x-bar-fill{width:var(--w)}
+.splx.no-js .x-step{opacity:1}
+
+/* responsive */
+@media(max-width:1080px){
+  .splx .x-coach-grid{grid-template-columns:repeat(2,1fr);gap:36px 18px}
+  .splx .x-bar{grid-template-columns:200px 1fr;}
+  .splx .x-bar p{grid-column:1/-1}
+  .splx .x-nav-links{display:none}
+}
+@media(max-width:900px){
+  .splx{--gut:20px;font-size:16.5px}
+  .splx .x-sec{padding:84px 0}
+  .splx .x-head{margin-bottom:40px}
+  .splx .x-head.split{grid-template-columns:1fr;gap:0}
+  .splx .x-head.split .x-lead{margin-top:20px;justify-self:start}
+  .splx .x-nav{top:10px}
+  .splx .x-nav-in{height:54px;padding:0 6px 0 18px}
+  .splx .x-nav .x-btn{height:42px;padding:0 16px;font-size:13.5px}
+  .splx .x-logo img{height:26px}
+  /* hero becomes a full bleed video stage */
+  .splx .x-hero{padding:0;min-height:100vh;min-height:100svh;align-items:flex-end;background:#0C0C0C;color:#fff}
+  .splx .x-hero-grid{display:block}
+  .splx .x-stage{position:absolute;top:0;left:0;right:0;bottom:0;max-width:none;max-height:none;aspect-ratio:auto;border-radius:0;box-shadow:none}
+  .splx .x-stage-tag{display:none}
+  .splx .x-hero-shade{display:block;position:absolute;top:0;left:0;right:0;bottom:0;background:linear-gradient(180deg,rgba(12,12,12,.55) 0%,rgba(12,12,12,.12) 22%,rgba(12,12,12,.66) 50%,rgba(12,12,12,.96) 100%)}
+  .splx .x-hero .x-wrap{position:static;padding-bottom:34px;padding-top:90px}
+  .splx .x-hero-copy{position:relative;z-index:2}
+  .splx .x-hero-shade{z-index:1}
+  .splx .x-rating{background:rgba(12,12,12,.55);-webkit-backdrop-filter:blur(10px);backdrop-filter:blur(10px);box-shadow:inset 0 0 0 1px rgba(255,255,255,.18);color:#E4E0D9}
+  .splx .x-rating b{color:#fff}
+  .splx .x-h1{font-size:clamp(40px,11.6vw,60px);margin-top:18px}
+  .splx .x-hero .x-lead{color:#E4E0D9;margin-top:16px}
+  .splx .x-hero-cta{margin-top:24px;gap:16px}
+  .splx .x-hero-cta .x-btn{width:100%;justify-content:space-between}
+  .splx .x-hero-cta .x-link{display:none}
+  .splx .x-facts{margin-top:18px;gap:8px}
+  .splx .x-hero .x-facts li{box-shadow:inset 0 0 0 1px rgba(255,255,255,.22);color:#E4E0D9;font-size:12.5px;padding:6px 11px}
+  .splx .x-proof-grid{grid-template-columns:1fr 1fr}
+  .splx .x-proof-item{padding:24px 16px 24px 0;border-right:0;border-bottom:1px solid var(--line)}
+  .splx .x-proof-item:nth-child(odd){border-right:1px solid var(--line)}
+  .splx .x-proof-item:nth-child(even){padding-left:18px}
+  .splx .x-proof-item:nth-child(n+3){border-bottom:0}
+  .splx .x-prog-feature{grid-template-columns:1fr}
+  .splx .x-prog-feature .pf-img{min-height:0;aspect-ratio:16/10}
+  .splx .x-prog-feature .pf-body{padding:28px 24px 28px}
+  .splx .pf-foot .x-btn{width:100%;justify-content:space-between}
+  .splx .x-prog-grid{grid-template-columns:1fr}
+  .splx .x-bar{grid-template-columns:1fr;gap:14px;padding:26px 0}
+  .splx .x-bar-n{min-width:92px;font-size:26px}
+  .splx .x-method{border-radius:28px 28px 0 0}
+  .splx #why{padding-bottom:124px}
+  .splx .x-method-grid{grid-template-columns:1fr;gap:0}
+  .splx .x-sticky{display:none}
+  .splx .x-step{opacity:1;padding:32px 0}
+  .splx .x-step img{display:block;width:100%;height:auto;aspect-ratio:16/11;-o-object-fit:cover;object-fit:cover;border-radius:var(--r-sm);margin-bottom:22px}
+  .splx .x-coach-grid{display:flex;gap:14px;overflow-x:auto;-webkit-overflow-scrolling:touch;scroll-snap-type:x mandatory;margin:0 calc(var(--gut)*-1);padding:0 var(--gut) 8px;scrollbar-width:none}
+  .splx .x-coach-grid::-webkit-scrollbar{display:none}
+  .splx .x-coach{flex:0 0 78%;scroll-snap-align:center}
+  .splx p.x-swipe{display:block}
+  .splx .x-team{grid-template-columns:1fr;margin-top:44px}
+  .splx .x-team-card{padding:28px 24px}
+  .splx .x-road{grid-template-columns:1fr}
+  .splx .x-rev-grid{grid-template-columns:1fr}
+  .splx .x-rev-main{padding:32px 26px}
+  .splx .x-score{justify-self:start;margin-top:22px}
+  .splx .x-fac-grid{grid-template-columns:1fr 1fr;grid-template-rows:auto}
+  .splx .x-fac-grid figure{aspect-ratio:1/1}
+  .splx .x-fac-grid figure:first-child{grid-row:auto;grid-column:1/-1;aspect-ratio:16/11}
+  .splx .x-points{grid-template-columns:1fr}
+  .splx .x-point,.splx .x-point+.x-point{padding:22px 0;border-left:0;border-bottom:1px solid var(--line)}
+  .splx .x-faq-grid{grid-template-columns:1fr;gap:36px}
+  .splx .x-faq-side{position:static}
+  .splx .x-faq-q{font-size:17px;padding:22px 0}
+  .splx .x-faq-a p{padding-right:0}
+  .splx .x-final{padding:0 8px 8px}
+  .splx .x-final-in{border-radius:28px;padding:72px 22px}
+  .splx .x-foot-grid{grid-template-columns:1fr 1fr;gap:34px 20px}
+  .splx .x-foot{padding-bottom:120px}
+  .splx .x-dock{display:flex}
+}
+.splx .x-swipe{display:none;font-family:var(--sans);font-weight:500;font-size:13px;color:var(--fog);margin-top:14px}
+@media(prefers-reduced-motion:reduce){
+  .splx *{-webkit-transition-duration:.01ms!important;transition-duration:.01ms!important;-webkit-animation-duration:.01ms!important;animation-duration:.01ms!important}
+  .splx .rv,.splx .rv-img img,.splx .x-w>span{opacity:1;-webkit-transform:none;transform:none;-webkit-clip-path:none;clip-path:none}
+}
+
+</style></head><body>
+<!-- ==========================================================================
+     SOCCER PERFORMANCE LAB / DESIGN B "PAPER" (HTML BLOCK)
+     ========================================================================== -->
+<div class="splx splx-breakout no-js" id="splx-top">
+
+  <header class="x-nav" id="xNav">
+    <div class="x-nav-in">
+      <a class="x-logo" href="#splx-top" aria-label="Soccer Performance Lab"><img src="https://wilk1990.github.io/spl-free-session/assets/img/logo-nav.png" alt="Soccer Performance Lab" width="560" height="169"></a>
+      <nav class="x-nav-links" aria-label="Main">
+        <a href="#programs">Programs</a><a href="#lab">The Lab</a><a href="#coaches">Coaches</a><a href="#results">Reviews</a><a href="#faq">FAQ</a>
+      </nav>
+      <a href="https://bondsports.co/activity/programs/CO_ED-youth-SOCCER/17220" class="x-btn go" data-cta="nav_free">Book Free Session</a>
+    </div>
+  </header>
+
+  <!-- HERO -->
+  <section class="x-hero" id="hero">
+    <div class="x-wrap x-hero-grid">
+      <div class="x-hero-copy">
+        <div class="x-rating"><span class="x-stars"><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 2l2.9 6.3 6.9.6-5.2 4.6 1.5 6.8L12 17.3 5.9 20.9l1.5-6.8L2.2 8.9l6.9-.6z"/></svg><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 2l2.9 6.3 6.9.6-5.2 4.6 1.5 6.8L12 17.3 5.9 20.9l1.5-6.8L2.2 8.9l6.9-.6z"/></svg><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 2l2.9 6.3 6.9.6-5.2 4.6 1.5 6.8L12 17.3 5.9 20.9l1.5-6.8L2.2 8.9l6.9-.6z"/></svg><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 2l2.9 6.3 6.9.6-5.2 4.6 1.5 6.8L12 17.3 5.9 20.9l1.5-6.8L2.2 8.9l6.9-.6z"/></svg><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 2l2.9 6.3 6.9.6-5.2 4.6 1.5 6.8L12 17.3 5.9 20.9l1.5-6.8L2.2 8.9l6.9-.6z"/></svg></span><span><b>4.9</b> from 40 Google reviews</span></div>
+        <h1 class="x-h1 x-split">Where players become <em>athletes.</em></h1>
+        <p class="x-lead">Youth soccer training for ages 5 to 18 on Long Island's North Shore. 5 players per coach, 700 to 1,000 touches per session, and progress you can actually see.</p>
+        <div class="x-hero-cta">
+          <a href="https://bondsports.co/activity/programs/CO_ED-youth-SOCCER/17220" class="x-btn go" data-cta="hero_free">Book A Free Trial Session <i><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></i></a>
+          <a href="#programs" class="x-link">See programs and prices</a>
+        </div>
+        <ul class="x-facts">
+          <li>Free for new players, ages 8 to 18</li>
+          <li>Thu 6:30 PM · Sat 10 AM</li>
+          <li>Parents welcome to watch</li>
+        </ul>
+      </div>
+      <div class="x-stage" id="xStage">
+        <img src="https://wilk1990.github.io/spl-free-session/site/video/hero-poster.jpg" alt="A young player training at Soccer Performance Lab" fetchpriority="high" decoding="async" width="720" height="1280">
+        <video id="xHeroVideo" muted playsinline loop preload="none" poster="https://wilk1990.github.io/spl-free-session/site/video/hero-poster.jpg" data-src="https://wilk1990.github.io/spl-free-session/site/video/hero.mp4" data-src-sm="https://wilk1990.github.io/spl-free-session/site/video/hero-sm.mp4" aria-hidden="true"></video>
+        <span class="x-stage-tag">Real session footage · Glenwood Landing, NY</span>
+      </div>
+    </div>
+    <div class="x-hero-shade" aria-hidden="true"></div>
+  </section>
+
+  <!-- PROOF -->
+  <section class="x-proof" aria-label="Key facts">
+    <div class="x-wrap x-proof-grid">
+      <div class="x-proof-item rv"><div class="x-num"><span data-count="4.9" data-decimals="1">4.9</span><small>★</small></div><p>Google rating from 40 reviews</p></div>
+      <div class="x-proof-item rv" style="--d:.08s"><div class="x-num"><span data-count="5">5</span><small>: 1</small></div><p>Players per coach. Nobody stands in line.</p></div>
+      <div class="x-proof-item rv" style="--d:.16s"><div class="x-num"><span data-count="1000">1,000</span></div><p>Quality touches per player in one session. 700 at the very least.</p></div>
+      <div class="x-proof-item rv" style="--d:.24s"><div class="x-num"><span data-count="8">8</span><small>sessions</small></div><p>Then every player is tested again, in numbers</p></div>
+    </div>
+  </section>
+
+  <!-- PROGRAMS -->
+  <section class="x-sec" id="programs">
+    <div class="x-wrap">
+      <div class="x-head split">
+        <div><span class="x-kicker">Programs and prices</span><h2 class="x-h2 x-split">Pick the right start for your player.</h2></div>
+        <p class="x-lead rv">Four ways to train at SPL. Prices are right here and booking takes a few taps. New to us? Start with the free trial.</p>
+      </div>
+
+      <article class="x-prog-feature rv">
+        <div class="pf-img"><img src="https://wilk1990.github.io/spl-free-session/assets/img/coach-kids-810.webp" alt="A Soccer Performance Lab coach giving feedback to a group of young players" loading="lazy" decoding="async" width="810" height="1215"></div>
+        <div class="pf-body">
+          <span class="x-badge">Start here · 100% free</span>
+          <h3>Free Trial Session</h3>
+          <p>A full 60 minute session in the lab for players who have never trained with us. Your player gets a baseline benchmark and real coaching. Afterwards a coach recommends the right program. No commitment.</p>
+          <div class="x-meta"><span>60 min</span><span>Ages 8 to 18</span><span>Thu 6:30 PM · Sat 10 AM</span><span>Parents welcome</span></div>
+          <div class="pf-foot">
+            <div class="x-price">$0 <s>$75</s><small>with code <span class="x-code">FREESESSION</span><br>at checkout</small></div>
+            <a href="https://bondsports.co/activity/programs/CO_ED-youth-SOCCER/17220" class="x-btn go" data-cta="program_free">Claim Free Session <i><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></i></a>
+          </div>
+        </div>
+      </article>
+
+      <div class="x-prog-grid">
+        <article class="x-prog rv">
+          <div class="p-img"><img src="https://wilk1990.github.io/spl-free-session/assets/img/arena-girl-900.webp" alt="Players training inside the reaction light arena at Soccer Performance Lab" loading="lazy" decoding="async" width="900" height="600"><span class="x-badge o">Core program</span></div>
+          <div class="p-body">
+            <h3>Soccer IQ Lab Group Training</h3>
+            <p>Our signature program. Small groups sorted by birth year, 5 players per coach, stations, pressure and measurement in every session.</p>
+            <div class="x-meta"><span>60 min</span><span>Ages 8 to 18</span><span>Mon to Fri evenings</span></div>
+            <div class="p-foot">
+              <div class="x-price">$75<small>per session<br>4 pack $275 · 8 pack $500</small></div>
+              <a href="https://bondsports.co/activity/programs/CO_ED-youth-SOCCER/17135" class="x-btn ink" data-cta="program_iq">View Schedule &amp; Book <i><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></i></a>
+            </div>
+          </div>
+        </article>
+        <article class="x-prog rv" style="--d:.08s">
+          <div class="p-img"><img src="https://wilk1990.github.io/spl-free-session/assets/img/coach-goal-900.webp" alt="A coach explaining a drill to a group of young children" loading="lazy" decoding="async" width="900" height="600"><span class="x-badge p">Ages 5 to 8</span></div>
+          <div class="p-body">
+            <h3>Little Ballers</h3>
+            <p>Not babysitting with a ball. Coordination, comfort on the ball and confidence, taught by professional coaches in a safe indoor space.</p>
+            <div class="x-meta"><span>60 min</span><span>Ages 5 to 8</span><span>Sat 9 AM</span></div>
+            <div class="p-foot">
+              <div class="x-price">$70<small>per session<br>4 pack $240</small></div>
+              <a href="https://bondsports.co/activity/programs/CO_ED-youth-SOCCER/17212" class="x-btn ink" data-cta="program_little">View Schedule &amp; Book <i><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></i></a>
+            </div>
+          </div>
+        </article>
+        <article class="x-prog rv" style="--d:.16s">
+          <div class="p-img"><img src="https://wilk1990.github.io/spl-free-session/site/img/lab-floor.webp" alt="Coach Artur Piperkov on the training floor" loading="lazy" decoding="async" width="1600" height="2399" style="object-position:center 18%"><span class="x-badge p">1 on 1</span></div>
+          <div class="p-body">
+            <h3>Private Training</h3>
+            <p>One coach, one player, the full lab. Built for a specific goal: tryout prep, a weak foot, a position change, a showcase in six weeks.</p>
+            <div class="x-meta"><span>60 min</span><span>Ages 8 to 18</span><span>By appointment</span></div>
+            <div class="p-foot">
+              <div class="x-price">$150<small>per 60 minute<br>session</small></div>
+              <a href="https://bondsports.co/online-rentals/organization/659/portal/678?duration=60&amp;productId=181468&amp;view=list" class="x-btn ink" data-cta="program_private">Book A Private Session <i><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></i></a>
+            </div>
+          </div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- WHY -->
+  <section class="x-sec x-why" id="why">
+    <div class="x-wrap">
+      <div class="x-head split">
+        <div><span class="x-kicker">Why Soccer Performance Lab</span><h2 class="x-h2 x-split">Most kids work hard. Few get better <em>on game day.</em></h2></div>
+        <p class="x-lead rv">It is not a lack of effort. Crowded team practices and cone drills were never built to develop speed of play. Your player needs more touches, real pressure, and proof it is working.</p>
+      </div>
+      <div class="x-bars" id="xBars">
+        <div class="x-bar">
+          <h3><span>Team practice</span>18 to 22 kids, one ball</h3>
+          <div class="x-bar-viz"><div class="x-bar-track"><div class="x-bar-fill" style="--w:8%"></div></div><div class="x-bar-n">~<span data-count="80">80</span></div></div>
+          <p>Built around team tactics, not your child's technique. Long lines and no individual data.</p>
+        </div>
+        <div class="x-bar">
+          <h3><span>1 on 1 cone trainer</span>Same cones, same drills</h3>
+          <div class="x-bar-viz"><div class="x-bar-track"><div class="x-bar-fill" style="--w:25%"></div></div><div class="x-bar-n">~<span data-count="250">250</span></div></div>
+          <p>Technique with no opponent and no clock. Looks clean in training, freezes in the game.</p>
+        </div>
+        <div class="x-bar is-spl">
+          <h3><span>Soccer IQ Lab at SPL</span>Touches. Pressure. Proof.</h3>
+          <div class="x-bar-viz"><div class="x-bar-track"><div class="x-bar-fill" style="--w:100%"></div></div><div class="x-bar-n"><span data-count="1000">1,000</span></div></div>
+          <p>5 players per coach, stations that force scanning before the first touch, and live numbers that are tested again every 8 sessions.</p>
+        </div>
+      </div>
+      <p class="x-note">Approximate touches per player in a 60 minute session. At SPL: 700 to 1,000.</p>
+    </div>
+  </section>
+
+  <!-- METHOD -->
+  <section class="x-sec x-method on-night" id="lab">
+    <div class="x-wrap">
+      <div class="x-head split">
+        <div><span class="x-kicker">Inside the Soccer IQ Lab</span><h2 class="x-h2 x-split">Three phases. One hour. <em>Zero wasted reps.</em></h2></div>
+        <p class="x-lead rv">Most training stops at technique. The lab tests that technique under the same pressure your player faces on Saturday, and then measures it.</p>
+      </div>
+      <div class="x-method-grid">
+        <div class="x-sticky"><div class="x-swap" id="xSwap"><img src="https://wilk1990.github.io/spl-free-session/assets/img/arena-girl-900.webp" alt="Players training inside the reaction light arena" loading="lazy" decoding="async" width="900" height="600" class="is-on"><img src="https://wilk1990.github.io/spl-free-session/site/img/lab-cage.webp" alt="A coach triggering a reaction light inside the OmniCage" loading="lazy" decoding="async" width="1600" height="2400"><img src="https://wilk1990.github.io/spl-free-session/assets/img/dome-boy-810.webp" alt="A young player reacting to a light signal on the ROXPro platform" loading="lazy" decoding="async" width="810" height="1013"><span class="x-swap-count" id="xSwapCount">01 / 03</span></div></div>
+        <div class="x-steps" id="xSteps">
+          <div class="x-step is-on" data-step="0">
+            <img src="https://wilk1990.github.io/spl-free-session/assets/img/arena-girl-900.webp" alt="Players training inside the reaction light arena" loading="lazy" decoding="async" width="900" height="600">
+            <div class="x-step-n">PHASE 01</div>
+            <h3>High frequency stations</h3>
+            <p>Passing, first touch, dribbling, finishing and agility in rotating stations. 700 to 1,000 quality touches per player. Both feet, every session.</p>
+          </div>
+          <div class="x-step" data-step="1">
+            <img src="https://wilk1990.github.io/spl-free-session/site/img/lab-cage.webp" alt="A coach triggering a reaction light inside the OmniCage" loading="lazy" decoding="async" width="1600" height="2400">
+            <div class="x-step-n">PHASE 02</div>
+            <h3>Decisions under pressure</h3>
+            <p>Inside the OmniCage and on ROXPro reaction mats, light signals force players to scan before the ball arrives and decide in a split second. This is where speed of play is built.</p>
+          </div>
+          <div class="x-step" data-step="2">
+            <img src="https://wilk1990.github.io/spl-free-session/assets/img/dome-boy-810.webp" alt="A young player reacting to a light signal on the ROXPro platform" loading="lazy" decoding="async" width="810" height="1013">
+            <div class="x-step-n">PHASE 03</div>
+            <h3>Measure, benchmark, test again</h3>
+            <p>Speed, reaction time, scanning and accuracy are tracked live. Coaches correct on the spot. Every 8 sessions we test again, so parents and players see the progress in numbers.</p>
+          </div>
+          <div class="x-kpis-lab">What we measure</div>
+          <div class="x-kpis"><span>Speed</span><span>Agility</span><span>Reaction time</span><span>Scanning</span><span>First touch</span><span>Left and right passing</span><span>Dribbling</span><span>Decision speed</span></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- COACHES -->
+  <section class="x-sec x-coaches on-night" id="coaches">
+    <div class="x-wrap">
+      <div class="x-head split">
+        <div><span class="x-kicker">Your coaches</span><h2 class="x-h2 x-split">Know exactly who is on the floor <em>with your kid.</em></h2></div>
+        <p class="x-lead rv">Four coaches with pro, academy and Division 1 backgrounds. Tap a photo and meet each of them in their own words.</p>
+      </div>
+      <div class="x-coach-grid">
+        <article class="x-coach rv" style="--d:0.00s">
+          <button type="button" class="x-coach-photo x-vbtn" data-video="https://wilk1990.github.io/spl-free-session/site/video/coach-artur.mp4" data-poster="https://wilk1990.github.io/spl-free-session/site/video/coach-artur-poster.jpg" aria-label="Watch Artur's intro video">
+            <img src="https://wilk1990.github.io/spl-free-session/site/img/coach-artur.webp" alt="Artur Piperkov, Founder &amp; Director of Player Development at Soccer Performance Lab" loading="lazy" decoding="async" width="900" height="1125">
+            <span class="x-play"><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M8 5v14l11-7z"/></svg>Meet Artur · 1:17</span>
+          </button>
+          <h3>Artur Piperkov</h3>
+          <p class="role">Founder &amp; Director of Player Development</p>
+          <ul><li>Former professional in the German Bundesliga</li><li>USSF licensed coach</li><li>10+ years with youth, academy and pro players</li><li>Soccer IQ, scanning and mental performance</li></ul>
+          <blockquote>"We develop complete, confident players who make better decisions on and off the field."</blockquote>
+        </article>
+        <article class="x-coach rv" style="--d:0.08s">
+          <button type="button" class="x-coach-photo x-vbtn" data-video="https://wilk1990.github.io/spl-free-session/site/video/coach-jose.mp4" data-poster="https://wilk1990.github.io/spl-free-session/site/video/coach-jose-poster.jpg" aria-label="Watch Jose's intro video">
+            <img src="https://wilk1990.github.io/spl-free-session/site/img/coach-2.webp" alt="Jose Silva, Head of Coaching &amp; Technical Development at Soccer Performance Lab" loading="lazy" decoding="async" width="900" height="1125">
+            <span class="x-play"><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M8 5v14l11-7z"/></svg>Meet Jose · 2:22</span>
+          </button>
+          <h3>Jose Silva</h3>
+          <p class="role">Head of Coaching &amp; Technical Development</p>
+          <ul><li>Division 1 player at Iona University and UMass Lowell</li><li>Came up through the Met Oval youth academy</li><li>4 years of 1 on 1 and small group coaching with Artur</li><li>Helped players make MLS NEXT and high school teams</li></ul>
+          <blockquote>"My coaching is built around a strong first touch, quick reactions, and the confidence to express themselves on the field."</blockquote>
+        </article>
+        <article class="x-coach rv" style="--d:0.16s">
+          <button type="button" class="x-coach-photo x-vbtn" data-video="https://wilk1990.github.io/spl-free-session/site/video/coach-andrew.mp4" data-poster="https://wilk1990.github.io/spl-free-session/site/video/coach-andrew-poster.jpg" aria-label="Watch Andrew's intro video">
+            <img src="https://wilk1990.github.io/spl-free-session/site/img/coach-4.webp" alt="Andrew Bissett, Head Coach Technical &amp; Tactical Development at Soccer Performance Lab" loading="lazy" decoding="async" width="900" height="1125">
+            <span class="x-play"><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M8 5v14l11-7z"/></svg>Meet Andrew · 2:00</span>
+          </button>
+          <h3>Andrew Bissett</h3>
+          <p class="role">Head Coach Technical &amp; Tactical Development</p>
+          <ul><li>USSF A and UEFA B licenses, Goalkeeping Level 2</li><li>MLS NEXT Head Coach at The Island FC</li><li>3 years with the New York Red Bulls</li><li>10+ years coaching players up to age 18</li></ul>
+          <blockquote>"Tangible data, visual feedback such as game clips, and reinforcing positive habits give players a pathway to improve and build confidence."</blockquote>
+        </article>
+        <article class="x-coach rv" style="--d:0.24s">
+          <button type="button" class="x-coach-photo x-vbtn" data-video="https://wilk1990.github.io/spl-free-session/site/video/coach-watson.mp4" data-poster="https://wilk1990.github.io/spl-free-session/site/video/coach-watson-poster.jpg" aria-label="Watch Watson's intro video">
+            <img src="https://wilk1990.github.io/spl-free-session/site/img/coach-3.webp" alt="Watson Berreman, Head Coach Athletic Performance at Soccer Performance Lab" loading="lazy" decoding="async" width="900" height="1125">
+            <span class="x-play"><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M8 5v14l11-7z"/></svg>Meet Watson · 2:09</span>
+          </button>
+          <h3>Watson Berreman</h3>
+          <p class="role">Head Coach Athletic Performance</p>
+          <ul><li>M.S. Applied Physiology and Kinesiology, University of Florida</li><li>NSCA Certified Strength and Conditioning Specialist</li><li>Strength coach at UC Berkeley, Hofstra and Oakland Roots SC</li><li>Strength, power, speed and injury prevention</li></ul>
+          <blockquote>"I help players believe in their abilities as an athlete and help them build a strong foundation to succeed from."</blockquote>
+        </article>
+      </div>
+      <p class="x-swipe">Swipe to meet all four coaches →</p>
+      <div class="x-team">
+        <div class="x-team-img rv-img"><img src="https://wilk1990.github.io/spl-free-session/site/img/team.webp" alt="The Soccer Performance Lab coaching team inside the facility" loading="lazy" decoding="async" width="1600" height="1066"></div>
+        <div class="x-team-card rv">
+          <h3>One team. One plan for your player.</h3>
+          <p>Technical work, game intelligence and athletic development are planned together, not by four people doing their own thing.</p>
+          <ul><li>USSF A and UEFA B licensed coaching</li><li>Certified strength and conditioning</li><li>Supervised groups sorted by age and level</li><li>Parents welcome at every session</li></ul>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ROADMAP -->
+  <section class="x-sec" id="progress">
+    <div class="x-wrap">
+      <div class="x-head split">
+        <div><span class="x-kicker">The first 90 days</span><h2 class="x-h2 x-split">You don't have to wonder if it's working.</h2></div>
+        <p class="x-lead rv">A structured curriculum with ongoing benchmarks. This is what it typically looks like for a player training once or twice a week.</p>
+      </div>
+      <div class="x-road">
+        <div class="x-road-card rv"><div class="x-road-day">Day 1</div><div class="x-road-big">Baseline</div><h3>Free session and first benchmark</h3><p>Your player trains a full session and gets benchmarked. Speed, reaction, scanning, first touch, both feet. You know where they stand and what to work on first.</p></div>
+        <div class="x-road-card rv" style="--d:.08s"><div class="x-road-day">Day 30</div><div class="x-road-big">4,000+</div><h3>Touches and head up habits</h3><p>Four to eight sessions in, your player has logged thousands of quality touches and the scanning habit starts to show.</p></div>
+        <div class="x-road-card rv" style="--d:.16s"><div class="x-road-day">Day 90</div><div class="x-road-big">Tested again</div><h3>A jump you can measure</h3><p>Benchmarks compared against day one. Faster decisions, cleaner first touch, more confidence in tight spaces.</p></div>
+      </div>
+    </div>
+  </section>
+
+  <!-- REVIEWS -->
+  <section class="x-sec x-reviews" id="results">
+    <div class="x-wrap">
+      <div class="x-head split">
+        <div><span class="x-kicker">Parents on Google</span><h2 class="x-h2 x-split">Trusted by soccer families across the North Shore.</h2></div>
+        <a class="x-score rv" href="https://g.page/r/CV1hWQmZhvikEBM/review" target="_blank" rel="noopener"><span class="x-num">4.9</span><div><span class="x-stars"><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 2l2.9 6.3 6.9.6-5.2 4.6 1.5 6.8L12 17.3 5.9 20.9l1.5-6.8L2.2 8.9l6.9-.6z"/></svg><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 2l2.9 6.3 6.9.6-5.2 4.6 1.5 6.8L12 17.3 5.9 20.9l1.5-6.8L2.2 8.9l6.9-.6z"/></svg><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 2l2.9 6.3 6.9.6-5.2 4.6 1.5 6.8L12 17.3 5.9 20.9l1.5-6.8L2.2 8.9l6.9-.6z"/></svg><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 2l2.9 6.3 6.9.6-5.2 4.6 1.5 6.8L12 17.3 5.9 20.9l1.5-6.8L2.2 8.9l6.9-.6z"/></svg><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 2l2.9 6.3 6.9.6-5.2 4.6 1.5 6.8L12 17.3 5.9 20.9l1.5-6.8L2.2 8.9l6.9-.6z"/></svg></span><br>40 Google reviews</div></a>
+      </div>
+      <div class="x-rev-grid">
+        <figure class="x-rev-main rv">
+          <p>"Coach Arthur and Coach Jose have been training my boys for the past 5 years. The growth, development and confidence I have seen in my boys has been fantastic. The sessions are technical, challenging but fun at the same time."</p>
+          <figcaption class="x-rev-who"><span class="x-ava">CK</span><span><b>Chris K.</b><br>Google review</span></figcaption>
+        </figure>
+        <div class="x-rev-side">
+          <figure class="x-rev rv" style="--d:.06s"><p>"My daughter improved both technically and mentally after training here. The confidence she gained has been amazing to see."</p><figcaption class="x-rev-who"><span class="x-ava">ZP</span><span><b>Zsolt P.</b> · Google review</span></figcaption></figure>
+          <figure class="x-rev rv" style="--d:.12s"><p>"My 12 &amp; 13 year old love it here! The trainers are professional and knowledgeable. My kids said they learned a lot and had a great workout."</p><figcaption class="x-rev-who"><span class="x-ava">LG</span><span><b>Lauren G.</b> · Google review</span></figcaption></figure>
+          <figure class="x-rev rv" style="--d:.18s"><p>"As a parent, I appreciate how professional and organized everything is. The coaches communicate well and truly care about development."</p><figcaption class="x-rev-who"><span class="x-ava">RM</span><span><b>Richárd M.</b> · Google review</span></figcaption></figure>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- FACILITY -->
+  <section class="x-sec" id="facility">
+    <div class="x-wrap">
+      <div class="x-head split">
+        <div><span class="x-kicker">For parents · The facility</span><h2 class="x-h2 x-split">Drop them off. Watch them grow.</h2></div>
+        <p class="x-lead rv">A purpose built indoor performance lab at 1 Shore Rd in Glenwood Landing. Climate controlled turf, pro grade equipment and a lounge where you can watch every session.</p>
+      </div>
+      <div class="x-fac-grid">
+        <figure class="rv-img"><img src="https://wilk1990.github.io/spl-free-session/assets/img/facility-wide-1400.webp" alt="Inside the Soccer Performance Lab facility" loading="lazy" decoding="async" width="1400" height="933"><figcaption>The lab</figcaption></figure>
+        <figure class="rv-img" style="--d:.08s"><img src="https://wilk1990.github.io/spl-free-session/site/img/lounge.webp" alt="The parent lounge at Soccer Performance Lab" loading="lazy" decoding="async" width="1600" height="1066"><figcaption>Parent lounge</figcaption></figure>
+        <figure class="rv-img" style="--d:.16s"><img src="https://wilk1990.github.io/spl-free-session/site/img/jersey-wall.webp" alt="Framed professional jerseys on the lounge wall" loading="lazy" decoding="async" width="1600" height="2400"><figcaption>Jersey wall</figcaption></figure>
+        <figure class="rv-img" style="--d:.08s"><img src="https://wilk1990.github.io/spl-free-session/assets/img/group-coaching-900.webp" alt="Young players listening to a coach during a group session" loading="lazy" decoding="async" width="900" height="600"><figcaption>Small groups</figcaption></figure>
+        <figure class="rv-img" style="--d:.16s"><img src="https://wilk1990.github.io/spl-free-session/site/img/lab-cage.webp" alt="The OmniCage with reaction lights" loading="lazy" decoding="async" width="1600" height="2400"><figcaption>OmniCage</figcaption></figure>
+      </div>
+      <div class="x-points">
+        <div class="x-point rv"><h3>Safe and supervised</h3><p>Structured, positive coaching. Five players per coach means every child is seen, corrected and encouraged.</p></div>
+        <div class="x-point rv" style="--d:.08s"><h3>Progress you can read</h3><p>Benchmarks and coach feedback in plain language. You know what improved and what is next.</p></div>
+        <div class="x-point rv" style="--d:.16s"><h3>Fits a club schedule</h3><p>60 minute sessions on weekday evenings and Saturday mornings. Most players come once or twice a week.</p></div>
+      </div>
+      <p class="x-where"><b>Minutes from</b> Manhasset, Roslyn, Port Washington, Sea Cliff, Glen Cove, Locust Valley, Oyster Bay and Syosset. Free parking on site.</p>
+    </div>
+  </section>
+
+  <!-- FAQ -->
+  <section class="x-sec x-why" id="faq">
+    <div class="x-wrap x-faq-grid">
+      <div class="x-faq-side">
+        <span class="x-kicker">Questions parents ask</span>
+        <h2 class="x-h2 x-split">Before you book.</h2>
+        <p class="x-lead">Straight answers. If yours is not here, email info@soccerperformancelabinc.com and a coach will reply.</p>
+        <div class="x-hero-cta"><a href="https://bondsports.co/activity/programs/CO_ED-youth-SOCCER/17220" class="x-btn go" data-cta="faq_free">Book The Free Session <i><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></i></a></div>
+      </div>
+      <div id="xFaq"><div class="x-faq-item"><button class="x-faq-q" type="button" aria-expanded="false">How does the free trial session work?<i></i></button><div class="x-faq-a"><p>The free trial is for players ages 8 to 18 who have never trained at SPL. Sessions run <b>Thursdays at 6:30 PM and Saturdays at 10 AM</b>. Book through our Bond Sports page, create a parent account, pick a date and enter the code <b>FREESESSION</b> at checkout so the $75 drops to $0. One free session per player. Afterwards a coach recommends the right program.</p></div></div><div class="x-faq-item"><button class="x-faq-q" type="button" aria-expanded="false">What makes SPL different from club practice or a private trainer?<i></i></button><div class="x-faq-a"><p>Team practice develops the team. A cone trainer develops technique with no pressure. The Soccer IQ Lab does both at once: <b>700 to 1,000 quality touches</b> per session, applied in match realistic scenarios under time and opponent pressure, with every key metric tracked. Five players per coach, no lines.</p></div></div><div class="x-faq-item"><button class="x-faq-q" type="button" aria-expanded="false">Does lab training actually transfer to the real game?<i></i></button><div class="x-faq-a"><p>That is the whole point of the design. Every session connects high frequency technical work directly to game like situations with constant decision making. Players learn to scan before the ball arrives, not after. That habit is exactly what shows up on Saturday.</p></div></div><div class="x-faq-item"><button class="x-faq-q" type="button" aria-expanded="false">My child already trains with a club. How often should they come?<i></i></button><div class="x-faq-a"><p>Most players train with us <b>1 to 3 times per week</b> next to their club. Sessions run weekday evenings and Saturday mornings so they fit around the club schedule.</p></div></div><div class="x-faq-item"><button class="x-faq-q" type="button" aria-expanded="false">Does my child need to be an elite player?<i></i></button><div class="x-faq-a"><p>No. We train boys and girls from beginners to academy level players. Groups are sorted by birth year and ability, so nobody is thrown in over their head. Some soccer experience is recommended for the Soccer IQ Lab. Little Ballers is built for ages 5 to 8.</p></div></div><div class="x-faq-item"><button class="x-faq-q" type="button" aria-expanded="false">How do you measure progress, and do parents see it?<i></i></button><div class="x-faq-a"><p>Professional sports technology tracks speed, agility, reaction time, scanning, first touch and passing with both feet during sessions. Players are benchmarked and tested again every 8 sessions. You see the numbers and the coach explains what they mean and what comes next.</p></div></div><div class="x-faq-item"><button class="x-faq-q" type="button" aria-expanded="false">What should my child bring?<i></i></button><div class="x-faq-a"><p>Indoor soccer shoes or turf cleats (no outdoor cleats), comfortable training clothes and a water bottle. Shin guards are optional. Please arrive 5 minutes early so the coach can get your player set up.</p></div></div><div class="x-faq-item"><button class="x-faq-q" type="button" aria-expanded="false">Can I watch the session?<i></i></button><div class="x-faq-a"><p>Yes. Parents are welcome to watch from the lounge. We are at 1 Shore Rd, Glenwood Landing, NY 11547, with free parking on site.</p></div></div></div>
+    </div>
+  </section>
+
+  <!-- FINAL CTA -->
+  <section class="x-final" id="book" style="padding-top:14px">
+    <div class="x-final-in">
+      <span class="x-kicker">Your player's first session is on us</span>
+      <h2 class="x-split">See your player in the lab.</h2>
+      <p>One free session. A baseline benchmark, real coaching and a clear recommendation. No pressure, no contract. Just bring indoor shoes and a water bottle.</p>
+      <div class="x-hero-cta">
+        <a href="https://bondsports.co/activity/programs/CO_ED-youth-SOCCER/17220" class="x-btn white" data-cta="final_free">Book Your Free Trial Session <i><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></i></a>
+        <a href="https://bondsports.co/activity/programs/CO_ED-youth-SOCCER/17135" class="x-link" data-cta="final_iq">Already trained with us? Book here</a>
+      </div>
+      <ul class="x-facts"><li>Ages 8 to 18</li><li>Thu 6:30 PM · Sat 10 AM</li><li>Code FREESESSION</li><li>Glenwood Landing, NY</li></ul>
+    </div>
+  </section>
+
+  <!-- FOOTER -->
+  <footer class="x-foot">
+    <div class="x-wrap">
+      <div class="x-foot-grid">
+        <div>
+          <a class="x-logo" href="#splx-top" aria-label="Soccer Performance Lab"><img src="https://wilk1990.github.io/spl-free-session/assets/img/logo-nav.png" alt="Soccer Performance Lab" loading="lazy" decoding="async" width="560" height="169"></a>
+          <p>Professional coaching, proven training frameworks and sports technology. Building complete players ages 5 to 18 on Long Island's North Shore.</p>
+        </div>
+        <div><h4>Programs</h4><ul>
+          <li><a href="https://bondsports.co/activity/programs/CO_ED-youth-SOCCER/17220">Free Trial Session</a></li><li><a href="https://bondsports.co/activity/programs/CO_ED-youth-SOCCER/17135">Soccer IQ Lab</a></li><li><a href="https://bondsports.co/activity/programs/CO_ED-youth-SOCCER/17212">Little Ballers</a></li><li><a href="https://bondsports.co/online-rentals/organization/659/portal/678?duration=60&amp;productId=181468&amp;view=list">Private Training</a></li></ul></div>
+        <div><h4>Follow</h4><ul>
+          <li><a href="https://www.instagram.com/soccerperformancelabinc" target="_blank" rel="noopener">Instagram</a></li><li><a href="https://www.facebook.com/profile.php?id=61587502930338" target="_blank" rel="noopener">Facebook</a></li><li><a href="https://www.tiktok.com/@soccerperformancelabinc" target="_blank" rel="noopener">TikTok</a></li></ul></div>
+        <div><h4>Visit us</h4><ul>
+          <li><p>1 Shore Rd<br>Glenwood Landing, NY 11547</p></li>
+          <li><a href="https://www.google.com/maps/place/1+Shore+Rd,+Glenwood+Landing,+NY+11547" target="_blank" rel="noopener">Get directions</a></li>
+          <li><a href="mailto:info@soccerperformancelabinc.com">info@soccerperformancelabinc.com</a></li></ul></div>
+      </div>
+      <div class="x-foot-bot"><span>© 2026 Soccer Performance Lab Inc. All rights reserved.</span><span><a href="https://soccerperformancelabinc.com/termsofservice">Terms of Use</a><a href="https://soccerperformancelabinc.com/privacypolicy">Privacy Policy</a></span></div>
+    </div>
+  </footer>
+
+  <div class="x-lb" id="xLb" hidden><button type="button" class="x-lb-close" aria-label="Close video">×</button><div class="x-lb-frame" id="xLbFrame"></div></div>
+
+  <div class="x-dock" id="xDock">
+    <div><b>Free Trial Session</b><span>Ages 8 to 18 · Thu 6:30 PM · Sat 10 AM</span></div>
+    <a href="https://bondsports.co/activity/programs/CO_ED-youth-SOCCER/17220" class="x-btn go" data-cta="dock_free">Book Free</a>
+  </div>
+</div>
+
+<script>
+/* ==========================================================================
+   SOCCER PERFORMANCE LAB / DESIGN B "PAPER" (JS BLOCK)
+   Plain ES5, no dependencies. Safe to paste into Onepage's JS pane.
+   ========================================================================== */
+(function () {
+  'use strict';
+  var root = document.getElementById('splx-top');
+  if (!root) return;
+  root.classList.remove('no-js');
+  var reduce = window.matchMedia && window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+  var raf = window.requestAnimationFrame || function (f) { return setTimeout(f, 16); };
+  function track(name, label) {
+    try { window.dataLayer = window.dataLayer || []; window.dataLayer.push({ event: name, spl_label: label }); } catch (e) {}
+  }
+
+  /* ---------- headline word reveal ---------- */
+  function wrapWords(node, counter) {
+    var kids = Array.prototype.slice.call(node.childNodes);
+    for (var i = 0; i < kids.length; i++) {
+      var k = kids[i];
+      if (k.nodeType === 3) {
+        var parts = k.nodeValue.split(/(\s+)/), frag = document.createDocumentFragment();
+        for (var p = 0; p < parts.length; p++) {
+          if (!parts[p]) continue;
+          if (/^\s+$/.test(parts[p])) { frag.appendChild(document.createTextNode(' ')); continue; }
+          var w = document.createElement('span'); w.className = 'x-w';
+          var inner = document.createElement('span'); inner.textContent = parts[p];
+          inner.style.setProperty('--i', counter.n++);
+          w.appendChild(inner); frag.appendChild(w);
+        }
+        node.replaceChild(frag, k);
+      } else if (k.nodeType === 1) { wrapWords(k, counter); }
+    }
+  }
+  var splits = root.querySelectorAll('.x-split');
+  if (!reduce) for (var s = 0; s < splits.length; s++) wrapWords(splits[s], { n: 0 });
+
+  /* ---------- nav hide on scroll down, dock after hero, soft parallax ---------- */
+  var nav = document.getElementById('xNav'), dock = document.getElementById('xDock');
+  var hero = document.getElementById('hero'), stage = document.getElementById('xStage');
+  var lastY = 0, ticking = false;
+  function onScroll() {
+    if (ticking) return; ticking = true;
+    raf(function () {
+      var y = window.pageYOffset || document.documentElement.scrollTop || 0;
+      if (nav) nav.classList.toggle('is-hidden', y > 500 && y > lastY + 2);
+      if (y < lastY - 2 && nav) nav.classList.remove('is-hidden');
+      if (dock && hero) dock.classList.toggle('is-on', y > hero.offsetHeight * 0.75);
+      if (stage && !reduce && window.innerWidth > 900 && y < window.innerHeight) {
+        stage.style.webkitTransform = stage.style.transform = 'translate3d(0,' + (y * 0.06).toFixed(1) + 'px,0)';
+      }
+      lastY = y; ticking = false;
+    });
+  }
+  window.addEventListener('scroll', onScroll, { passive: true });
+  onScroll();
+
+  /* ---------- anchor scroll ---------- */
+  var anchors = root.querySelectorAll('a[href^="#"]');
+  for (var a = 0; a < anchors.length; a++) {
+    anchors[a].addEventListener('click', function (e) {
+      var id = this.getAttribute('href');
+      if (!id || id === '#') return;
+      var target = document.querySelector(id);
+      if (!target) return;
+      e.preventDefault();
+      var top = id === '#splx-top' ? 0 : target.getBoundingClientRect().top + (window.pageYOffset || 0) - 20;
+      try { window.scrollTo({ top: top, behavior: reduce ? 'auto' : 'smooth' }); } catch (err) { window.scrollTo(0, top); }
+    });
+  }
+
+  /* ---------- hero video: starts after load, lighter file on phones and slow connections ---------- */
+  var video = document.getElementById('xHeroVideo');
+  if (video && !reduce) {
+    var conn = navigator.connection || {};
+    if (!conn.saveData) {
+      var slow = conn.effectiveType && conn.effectiveType !== '4g';
+      var src = (slow || window.innerWidth < 520) ? (video.getAttribute('data-src-sm') || video.getAttribute('data-src')) : video.getAttribute('data-src');
+      var startVideo = function () {
+        if (!src || video.src) return;
+        video.src = src; video.load();
+        video.addEventListener('playing', function () { video.classList.add('is-ready'); }, { once: true });
+        var p = video.play(); if (p && typeof p.catch === 'function') p.catch(function () {});
+      };
+      if (document.readyState === 'complete') startVideo(); else window.addEventListener('load', startVideo);
+    }
+  }
+
+  /* ---------- count up ---------- */
+  function fmt(n, dec) {
+    var t = dec ? n.toFixed(dec) : Math.round(n).toString();
+    return dec ? t : t.replace(/\B(?=(\d{3})+(?!\d))/g, ',');
+  }
+  function countUp(el) {
+    if (el.getAttribute('data-done')) return;
+    el.setAttribute('data-done', '1');
+    var target = parseFloat(el.getAttribute('data-count')) || 0;
+    var dec = parseInt(el.getAttribute('data-decimals') || '0', 10);
+    if (reduce) { el.textContent = fmt(target, dec); return; }
+    var dur = 1600, start = null;
+    function step(ts) {
+      if (!start) start = ts;
+      var p = Math.min((ts - start) / dur, 1), eased = 1 - Math.pow(1 - p, 4);
+      el.textContent = fmt(eased * target, dec);
+      if (p < 1) raf(step);
+    }
+    raf(step);
+  }
+
+  /* ---------- reveal on scroll ---------- */
+  var revealEls = root.querySelectorAll('.rv, .rv-img, .x-split, .x-bars');
+  function show(el) {
+    el.classList.add('in');
+    var nums = el.querySelectorAll('[data-count]');
+    for (var n = 0; n < nums.length; n++) countUp(nums[n]);
+  }
+  if ('IntersectionObserver' in window) {
+    var io = new IntersectionObserver(function (entries) {
+      for (var i = 0; i < entries.length; i++) {
+        if (!entries[i].isIntersecting) continue;
+        show(entries[i].target); io.unobserve(entries[i].target);
+      }
+    }, { threshold: 0.12, rootMargin: '0px 0px -40px 0px' });
+    for (var r = 0; r < revealEls.length; r++) io.observe(revealEls[r]);
+
+    /* method: the sticky picture follows the phase in view */
+    var steps = root.querySelectorAll('.x-step'), swap = document.getElementById('xSwap'), count = document.getElementById('xSwapCount');
+    if (steps.length && swap) {
+      var imgs = swap.querySelectorAll('img');
+      var so = new IntersectionObserver(function (entries) {
+        for (var i = 0; i < entries.length; i++) {
+          if (!entries[i].isIntersecting) continue;
+          var idx = parseInt(entries[i].target.getAttribute('data-step'), 10);
+          for (var j = 0; j < steps.length; j++) steps[j].classList.toggle('is-on', j === idx);
+          for (var m = 0; m < imgs.length; m++) imgs[m].classList.toggle('is-on', m === idx);
+          if (count) count.textContent = '0' + (idx + 1) + ' / 0' + steps.length;
+        }
+      }, { rootMargin: '-45% 0px -45% 0px', threshold: 0 });
+      for (var q = 0; q < steps.length; q++) so.observe(steps[q]);
+    }
+  } else {
+    for (var r2 = 0; r2 < revealEls.length; r2++) show(revealEls[r2]);
+  }
+
+  /* ---------- FAQ ---------- */
+  var faq = document.getElementById('xFaq');
+  if (faq) {
+    var items = faq.querySelectorAll('.x-faq-item');
+    var setOpen = function (item, open) {
+      var ans = item.querySelector('.x-faq-a');
+      item.classList.toggle('is-open', open);
+      item.querySelector('.x-faq-q').setAttribute('aria-expanded', open ? 'true' : 'false');
+      ans.style.maxHeight = open ? ans.scrollHeight + 'px' : '0px';
+    };
+    for (var f = 0; f < items.length; f++) {
+      (function (item) {
+        item.querySelector('.x-faq-q').addEventListener('click', function () {
+          var isOpen = item.classList.contains('is-open');
+          for (var j = 0; j < items.length; j++) setOpen(items[j], false);
+          if (!isOpen) setOpen(item, true);
+        });
+      })(items[f]);
+    }
+    setOpen(items[0], true);
+    window.addEventListener('resize', function () {
+      for (var j = 0; j < items.length; j++) if (items[j].classList.contains('is-open')) { var an = items[j].querySelector('.x-faq-a'); an.style.maxHeight = an.scrollHeight + 'px'; }
+    });
+  }
+
+  /* ---------- coach videos ---------- */
+  var lb = document.getElementById('xLb'), lbFrame = document.getElementById('xLbFrame');
+  function closeLb() {
+    if (!lb || lb.hidden) return;
+    lbFrame.innerHTML = ''; lb.hidden = true; document.documentElement.style.overflow = '';
+    if (video && video.src) { var pp = video.play(); if (pp && pp.catch) pp.catch(function () {}); }
+  }
+  if (lb) {
+    var vbtns = root.querySelectorAll('.x-vbtn');
+    for (var vb = 0; vb < vbtns.length; vb++) {
+      vbtns[vb].addEventListener('click', function () {
+        var v = document.createElement('video');
+        v.src = this.getAttribute('data-video'); v.poster = this.getAttribute('data-poster') || '';
+        v.controls = true; v.autoplay = true; v.setAttribute('playsinline', ''); v.preload = 'auto';
+        lbFrame.innerHTML = ''; lbFrame.appendChild(v); lb.hidden = false;
+        document.documentElement.style.overflow = 'hidden';
+        if (video) video.pause();
+        track('spl_coach_video', this.getAttribute('aria-label') || '');
+      });
+    }
+    lb.addEventListener('click', function (e) { if (e.target === lb || e.target.className === 'x-lb-close') closeLb(); });
+    document.addEventListener('keydown', function (e) { if (e.key === 'Escape') closeLb(); });
+  }
+
+  /* ---------- ads: hand utm and click ids to Bond, report CTA clicks to GTM ---------- */
+  try {
+    var qs = new URLSearchParams(window.location.search), pass = [];
+    qs.forEach(function (val, key) { if (/^utm_/i.test(key) || key === 'fbclid' || key === 'gclid') pass.push(encodeURIComponent(key) + '=' + encodeURIComponent(val)); });
+    var bond = root.querySelectorAll('a[href*="bondsports.co"]');
+    for (var bl = 0; bl < bond.length; bl++) {
+      (function (el) {
+        if (pass.length) el.href += (el.href.indexOf('?') === -1 ? '?' : '&') + pass.join('&');
+        el.addEventListener('click', function () { track('spl_book_click', el.getAttribute('data-cta') || el.textContent.replace(/\s+/g, ' ').trim()); });
+      })(bond[bl]);
+    }
+  } catch (e) {}
+})();
+
+</script></body></html>
