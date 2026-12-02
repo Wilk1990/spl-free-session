@@ -80,7 +80,6 @@
         <div class="spl-ped-item"><span class="spl-ped-logo" aria-hidden="true">D1</span><span class="spl-ped-txt"><b>NCAA Division 1</b><small>Players and performance staff</small></span></div>
         <div class="spl-ped-item"><span class="spl-ped-logo" aria-hidden="true">A</span><span class="spl-ped-txt"><b>USSF A · UEFA B</b><small>Coaching licenses</small></span></div>
         <div class="spl-ped-item"><span class="spl-ped-logo" aria-hidden="true">CS</span><span class="spl-ped-txt"><b>NSCA CSCS</b><small>Certified strength coach</small></span></div>
-        <div class="spl-ped-item"><span class="spl-ped-logo" aria-hidden="true">NY</span><span class="spl-ped-txt"><b>NYCFC Youth</b><small>Youth partner</small></span></div>
       </div>
     </div>
   </div>
