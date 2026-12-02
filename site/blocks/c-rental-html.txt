@@ -1,0 +1,216 @@
+<!-- ==========================================================================
+     SOCCER PERFORMANCE LAB / FACILITY RENTAL PAGE (HTML BLOCK)
+     Links: Free Trial → /book · Soccer IQ Lab → /iq · Little Ballers → /littleballers
+     Private Training → https://bondsports.co/online-rentals/organization/659/portal/678?duration=60&amp;productId=181468&amp;view=list (replace once)
+     ========================================================================== -->
+<div class="spl spl-breakout no-js" id="spl-top">
+
+  <div class="spl-progress" id="splProgress"></div>
+
+  <!-- ===== NAV ===== -->
+  <header class="spl-nav" id="splNav">
+    <div class="spl-wrap">
+      <div class="spl-bar">
+        <a class="spl-logo" href="/preview" aria-label="Soccer Performance Lab">
+          <img src="https://wilk1990.github.io/spl-free-session/assets/img/logo-nav.png" alt="Soccer Performance Lab" width="560" height="169">
+        </a>
+        <nav class="spl-nav-links" aria-label="Main">
+          <a href="/preview#programs">Programs</a>
+          <a href="#spl-top" class="is-active">Facility Rental</a>
+          <a href="/preview#lab">The Lab</a>
+          <a href="/preview#coaches">Coaches</a>
+          <a href="/preview#results">Results</a>
+          <a href="/preview#faq">FAQ</a>
+          <a href="https://bondsports.co/activity/programs/CO_ED-youth-SOCCER/17220" class="spl-btn spl-btn-primary spl-btn-sm"><span class="spl-btn-in">Book Free Session</span></a>
+        </nav>
+        <button class="spl-burger" id="splBurger" aria-label="Open menu" aria-expanded="false"><span></span><span></span><span></span></button>
+      </div>
+    </div>
+  </header>
+  <div class="spl-mobile-menu" id="splMobileMenu">
+    <a href="/preview#programs">Programs</a>
+    <a href="#spl-top" class="is-active">Facility Rental</a>
+    <a href="/preview#lab">The Lab</a>
+    <a href="/preview#coaches">Coaches</a>
+    <a href="/preview#results">Results</a>
+    <a href="/preview#faq">FAQ</a>
+    <a href="https://bondsports.co/activity/programs/CO_ED-youth-SOCCER/17220" class="spl-btn spl-btn-primary"><span class="spl-btn-in">Book Free Session</span></a>
+  </div>
+
+  <!-- ===== RENTAL HERO ===== -->
+  <section class="spl-rhero" id="hero">
+    <div class="spl-rhero-bg"><img src="https://wilk1990.github.io/spl-free-session/site/img/rental/field-wide.webp" alt="The indoor turf field and tech lab at Soccer Performance Lab" decoding="async" width="1600" height="1067" fetchpriority="high"></div>
+    <div class="spl-wrap">
+      <span class="spl-eyebrow">Facility Rental · Glenwood Landing, Long Island</span>
+      <h1 class="spl-display">Rent <span class="spl-o">The Lab.</span></h1>
+      <p>Rent our indoor soccer facility for independent training, small sided games, team practices, or recurring club training sessions.</p>
+      <div class="spl-hero-cta">
+        <a href="https://bondsports.co/online-rentals/organization/659/portal/804?duration=60&amp;view=list&amp;productId=191369" class="spl-btn spl-btn-primary" data-cta="rental_hero_book"><span class="spl-btn-in">Book Field Rental <span class="spl-arr">→</span></span></a>
+        <a href="#inquiry" class="spl-btn spl-btn-dark"><span class="spl-btn-in">Request A Club Rental</span></a>
+      </div>
+      <ul class="spl-hero-facts"><li>$175 per hour</li><li>Private indoor 4v4 turf field</li><li>Goals included</li></ul>
+    </div>
+  </section>
+
+  <!-- ===== OPTIONS ===== -->
+  <section class="spl-sec" id="options">
+    <div class="spl-wrap">
+      <div class="spl-sec-head spl-reveal">
+        <span class="spl-eyebrow">Two Ways To Rent</span>
+        <h2 class="spl-display">Your Session.<br>Our <span class="spl-o">Field.</span></h2>
+        <p>Book the open field online by the hour, or set up a dedicated arrangement for your club or team. Club rentals can add our technology driven training stations.</p>
+      </div>
+      <div class="spl-ropts spl-reveal spl-stagger">
+        <article class="spl-ropt is-main">
+          <div class="spl-ropt-n">01 / Open Field Rental</div>
+          <h3>Book The Field By The Hour</h3>
+          <p>Field only rental for players, private groups and independent coaches organizing their own training sessions or games. Booked directly online.</p>
+          <div class="spl-rprice"><b>$175</b><span>per hour · available time slots shown on the booking page</span></div>
+          <div class="spl-rcols">
+            <div class="yes"><h4>What is included</h4><ul><li>Private use of the indoor 4v4 soccer field</li><li>Artificial turf</li><li>Soccer goals</li></ul></div>
+            <div class="no"><h4>Not included</h4><ul><li>Soccer equipment (balls, cones, accessories)</li><li>SPL coach or trainer</li><li>Cognitive and interactive training stations</li></ul></div>
+          </div>
+          <div class="spl-ropt-foot"><a href="https://bondsports.co/online-rentals/organization/659/portal/804?duration=60&amp;view=list&amp;productId=191369" class="spl-btn spl-btn-primary" data-cta="rental_book"><span class="spl-btn-in">Book Field Rental <span class="spl-arr">→</span></span></a></div>
+        </article>
+        <article class="spl-ropt">
+          <div class="spl-ropt-n">02 / Club &amp; Team Rentals</div>
+          <h3>A Home For Your Club</h3>
+          <p>By request only. Designed for soccer clubs, teams and organizations looking for a dedicated indoor training environment. Pricing and availability are set individually based on your requirements, frequency and preferred time slots.</p>
+          <ul class="spl-rlist"><li>One time team rentals</li><li>Recurring weekly rentals</li><li>Seasonal training arrangements</li><li>Customized rental schedules</li></ul>
+          <div class="spl-raddon"><b>Optional add on · SPL Tech Operator / Coach</b><span>Available only for Club &amp; Team Rentals. An SPL Tech Operator or Coach runs the interactive and cognitive training stations throughout your rental. By request, at additional pricing.</span></div>
+          <div class="spl-ropt-foot"><a href="#inquiry" class="spl-btn spl-btn-dark"><span class="spl-btn-in">Request A Club Rental <span class="spl-arr">→</span></span></a></div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== LAYOUT ===== -->
+  <section class="spl-sec spl-facvid" id="layout">
+    <div class="spl-wrap">
+      <div class="spl-rplan-grid">
+        <div class="spl-rplan-fig spl-reveal-l">
+            <svg viewBox="0 0 1150 640" role="img" aria-label="Floor plan of the Soccer Performance Lab facility: tech lab with five stations on the left, 4v4 training field on the right, seating area along the top">
+              <line class="dim" x1="60" y1="24" x2="1088" y2="24"/><line class="dim" x1="60" y1="14" x2="60" y2="34"/><line class="dim" x1="1088" y1="14" x2="1088" y2="34"/><text class="o" x="574" y="16">102 ft 10 in</text>
+              <line class="dim" x1="24" y1="60" x2="24" y2="580"/><line class="dim" x1="14" y1="60" x2="34" y2="60"/><line class="dim" x1="14" y1="580" x2="34" y2="580"/><text class="o" x="20" y="320" transform="rotate(-90 20 320)">52 ft</text>
+              <rect class="t" x="60" y="160" width="420" height="420"/>
+              <rect class="f" x="480" y="160" width="608" height="420"/>
+              <rect class="w" x="60" y="60" width="1028" height="520"/>
+              <line class="i" x1="60" y1="160" x2="1088" y2="160"/><line class="i" x1="480" y1="160" x2="480" y2="580"/>
+              <line class="i" x1="240" y1="60" x2="240" y2="160"/><line class="i" x1="350" y1="60" x2="350" y2="160"/><line class="i" x1="860" y1="60" x2="860" y2="160"/>
+              <line class="i" x1="60" y1="255" x2="480" y2="255"/><line class="i" x1="350" y1="255" x2="350" y2="580"/><line class="i" x1="60" y1="480" x2="350" y2="480"/>
+              <circle class="i" cx="415" cy="345" r="50"/><circle class="i" cx="415" cy="480" r="50"/>
+              <rect class="i" x="480" y="320" width="46" height="100"/><rect class="i" x="1042" y="320" width="46" height="100"/><line class="i" x1="784" y1="160" x2="784" y2="580" stroke-dasharray="5 8"/>
+              <text x="605" y="116">Seating Area</text><text class="s" x="150" y="116">Stairs</text><text class="s" x="295" y="116">Bath</text><text class="s" x="974" y="116">Entrance</text>
+              <text x="270" y="213">Multiskill Station</text><text x="205" y="372">Shooting Station</text><text class="s" x="205" y="536">Speed · Agility · Quickness</text>
+              <text class="s" x="415" y="342">Scanning</text><text class="s" x="415" y="358">Station</text><text class="s" x="415" y="484">Cognicage</text>
+              <text class="o" x="784" y="290">4v4 Training Field</text><text class="s" x="784" y="312">Indoor turf · 40 x 55 ft</text>
+              <text class="s" x="270" y="612">Tech Lab · 40 x 45 ft</text><text class="s" x="784" y="612">Training Area · 40 x 55 ft</text>
+            </svg>
+        </div>
+        <div class="spl-reveal-r">
+          <span class="spl-eyebrow mint">Facility Overview</span>
+          <h2 class="spl-display" style="font-size:clamp(34px,4vw,54px);color:#fff;margin-top:18px">About 4,700 <span class="spl-m">Square Feet.</span></h2>
+          <div class="spl-rtable" style="margin-top:26px">
+            <div><b>Location</b><span>1 Shore Road, Glenwood Landing, NY</span></div>
+            <div><b>Total area</b><span>about 4,700 sq ft</span></div>
+            <div><b>Training area</b><span>about 102 ft 10 in x 49 ft 6 in</span></div>
+            <div><b>Tech lab</b><span>40 x 45 ft</span></div>
+            <div><b>Field</b><span>40 x 55 ft, 4v4</span></div>
+            <div><b>Floor</b><span>Indoor turf</span></div>
+            <div><b>Access</b><span>Entrance and loading doors, 3rd floor</span></div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== GALLERY ===== -->
+  <section class="spl-sec" id="gallery">
+    <div class="spl-wrap">
+      <div class="spl-sec-head spl-reveal">
+        <span class="spl-eyebrow">The Space</span>
+        <h2 class="spl-display">See It Before<br>You <span class="spl-o">Book It.</span></h2>
+      </div>
+      <div class="spl-rgal spl-reveal">
+        <figure class="w2 h2"><img src="https://wilk1990.github.io/spl-free-session/site/img/rental/field-play.webp" alt="Players in a small sided game on the indoor turf field" loading="lazy" decoding="async" width="1600" height="1067"></figure>
+        <figure class="h2"><img src="https://wilk1990.github.io/spl-free-session/site/img/rental/p3.webp" alt="A player dribbling on the indoor turf" loading="lazy" decoding="async" width="1098" height="1600"></figure>
+        <figure><img src="https://wilk1990.github.io/spl-free-session/site/img/rental/arena.webp" alt="Players training inside the rebound arena" loading="lazy" decoding="async" width="1600" height="1067"></figure>
+        <figure><img src="https://wilk1990.github.io/spl-free-session/site/img/rental/p2.webp" alt="A player reacting to wall mounted reaction lights" loading="lazy" decoding="async" width="1099" height="1600"></figure>
+        <figure class="w2"><img src="https://wilk1990.github.io/spl-free-session/site/img/rental/field-wide.webp" alt="Wide view of the facility with shooting area, scanning station and Cognicage" loading="lazy" decoding="async" width="1600" height="1067"></figure>
+        <figure><img src="https://wilk1990.github.io/spl-free-session/site/img/rental/p5.webp" alt="A young player striking the ball on the field" loading="lazy" decoding="async" width="1101" height="1600"></figure>
+        <figure><img src="https://wilk1990.github.io/spl-free-session/site/img/rental/p1.webp" alt="Players waiting their turn at a training station" loading="lazy" decoding="async" width="1106" height="1600"></figure>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== INQUIRY ===== -->
+  <section class="spl-sec spl-facvid" id="inquiry">
+    <div class="spl-wrap">
+      <div class="spl-rform-grid">
+        <div class="spl-reveal-l">
+          <span class="spl-eyebrow">03 / Club Rental Inquiry</span>
+          <h2 class="spl-display" style="font-size:clamp(36px,4.4vw,60px);color:#fff;margin-top:18px">Tell Us What<br>Your Club <span class="spl-o">Needs.</span></h2>
+          <p style="font-size:17px;color:var(--text-soft);margin-top:20px;line-height:1.65">Send us the basics and we come back with availability and pricing for your schedule. Just need the field for an hour? Skip the form and book online.</p>
+          <a href="https://bondsports.co/online-rentals/organization/659/portal/804?duration=60&amp;view=list&amp;productId=191369" class="spl-btn spl-btn-dark" style="margin-top:26px" data-cta="rental_form_book"><span class="spl-btn-in">Book Field Rental Online <span class="spl-arr">→</span></span></a>
+        </div>
+        <form class="spl-rform spl-reveal-r" id="splRentalForm" novalidate>
+          <label>Full name<input name="name" data-label="Full name" autocomplete="name" required></label>
+          <label>Club / organization name<input name="club" data-label="Club / organization" autocomplete="organization"></label>
+          <label>Email address<input name="email" data-label="Email" type="email" autocomplete="email" required></label>
+          <label>Phone number<input name="phone" data-label="Phone" type="tel" autocomplete="tel"></label>
+          <label>Age group<input name="age" data-label="Age group" placeholder="e.g. U12"></label>
+          <label>Number of players<input name="players" data-label="Number of players" type="number" min="1" inputmode="numeric"></label>
+          <label class="full">Preferred days &amp; times<input name="times" data-label="Preferred days and times" placeholder="e.g. Tuesdays and Thursdays after 6 PM"></label>
+          <label>Rental frequency<select name="frequency" data-label="Rental frequency"><option>One time</option><option>Weekly</option><option>Other</option></select></label>
+          <label>SPL Tech Operator / Coach<select name="operator" data-label="Interested in SPL Tech Operator / Coach"><option>No</option><option>Yes</option></select></label>
+          <label class="full">Additional information<textarea name="info" data-label="Additional information"></textarea></label>
+          <button type="submit" class="spl-btn spl-btn-primary full"><span class="spl-btn-in">Submit Rental Inquiry <span class="spl-arr">→</span></span></button>
+          <p class="spl-rform-note full" id="splRentalOk" hidden>Your email app should open with the inquiry filled in. If it does not, write to info@soccerperformancelabinc.com.</p>
+        </form>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== FOOTER ===== -->
+  <footer class="spl-footer spl-ft">
+    <div class="spl-wrap">
+      <div class="spl-ft-grid">
+        <div class="spl-ft-about">
+          <a class="spl-logo" href="/preview" aria-label="Soccer Performance Lab"><img src="https://wilk1990.github.io/spl-free-session/assets/img/logo-nav.png" alt="Soccer Performance Lab" width="560" height="169" loading="lazy" decoding="async"></a>
+          <p>Professional coaching, elite training frameworks and advanced sports technology. Building complete players ages 5 to 18 in a safe, structured, motivating environment on Long Island, New York.</p>
+          <div class="spl-ft-social">
+            <a href="https://www.instagram.com/soccerperformancelabinc" target="_blank" rel="noopener" aria-label="Instagram"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="2" y="2" width="20" height="20" rx="5"/><circle cx="12" cy="12" r="4"/><circle cx="17.5" cy="6.5" r="1" fill="currentColor"/></svg></a>
+            <a href="https://www.facebook.com/profile.php?id=61587502930338" target="_blank" rel="noopener" aria-label="Facebook"><svg viewBox="0 0 24 24" fill="currentColor"><path d="M18 2h-3a5 5 0 0 0-5 5v3H7v4h3v8h4v-8h3l1-4h-4V7a1 1 0 0 1 1-1h3z"/></svg></a>
+            <a href="https://www.tiktok.com/@soccerperformancelabinc" target="_blank" rel="noopener" aria-label="TikTok"><svg viewBox="0 0 24 24" fill="currentColor"><path d="M19 8a5 5 0 0 1-3-1v7a6 6 0 1 1-6-6v3a3 3 0 1 0 3 3V2h3a5 5 0 0 0 3 4z"/></svg></a>
+          </div>
+        </div>
+        <div class="spl-ft-col">
+          <h5>Explore</h5>
+          <a href="/preview#why">Why SPL</a><a href="#spl-top">Facility Rental</a><a href="/preview#lab">The Lab</a><a href="/preview#coaches">Coaches</a><a href="/preview#results">Results</a><a href="/preview#faq">FAQ</a>
+        </div>
+        <div class="spl-ft-col">
+          <h5>Programs</h5>
+          <a href="https://bondsports.co/activity/programs/CO_ED-youth-SOCCER/17220">Free Trial Session</a>
+          <a href="https://bondsports.co/activity/programs/CO_ED-youth-SOCCER/17135">Soccer IQ Lab</a>
+          <a href="https://bondsports.co/activity/programs/CO_ED-youth-SOCCER/17212">Little Ballers</a>
+          <a href="https://bondsports.co/online-rentals/organization/659/portal/678?duration=60&amp;productId=181468&amp;view=list">Private Training</a>
+        </div>
+        <div class="spl-ft-col">
+          <h5>Visit Us</h5>
+          <p class="spl-ft-loc">1 Shore Rd<br>Glenwood Landing, NY 11547<br><a href="https://www.google.com/maps/place/1+Shore+Rd,+Glenwood+Landing,+NY+11547" target="_blank" rel="noopener">Get directions</a><br><a href="mailto:info@soccerperformancelabinc.com">info@soccerperformancelabinc.com</a></p>
+        </div>
+      </div>
+      <div class="spl-ft-bottom">
+        <span>© 2026 Soccer Performance Lab Inc. All rights reserved.</span>
+        <span class="links"><a href="https://soccerperformancelabinc.com/termsofservice">Terms of Use</a><a href="https://soccerperformancelabinc.com/privacypolicy">Privacy Policy</a></span>
+      </div>
+    </div>
+  </footer>
+
+  <!-- ===== STICKY MOBILE CTA ===== -->
+  <div class="spl-sticky" id="splSticky">
+    <div class="spl-sticky-txt"><b>Open Field Rental</b><span>$175 per hour · book online</span></div>
+    <a href="https://bondsports.co/online-rentals/organization/659/portal/804?duration=60&amp;view=list&amp;productId=191369" class="spl-btn spl-btn-primary" data-cta="rental_sticky"><span class="spl-btn-in">Book Field</span></a>
+  </div>
+
+</div>

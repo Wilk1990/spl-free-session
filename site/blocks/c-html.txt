@@ -1,0 +1,615 @@
+<!-- ==========================================================================
+     SOCCER PERFORMANCE LAB / MAIN SITE (HTML BLOCK)
+     Links: Free Trial → /book · Soccer IQ Lab → /iq · Little Ballers → /littleballers
+     Private Training → https://bondsports.co/online-rentals/organization/659/portal/678?duration=60&amp;productId=181468&amp;view=list (replace once)
+     ========================================================================== -->
+<div class="spl spl-breakout no-js" id="spl-top">
+
+  <div class="spl-progress" id="splProgress"></div>
+
+  <!-- ===== NAV ===== -->
+  <header class="spl-nav" id="splNav">
+    <div class="spl-wrap">
+      <div class="spl-bar">
+        <a class="spl-logo" href="#spl-top" aria-label="Soccer Performance Lab">
+          <img src="https://wilk1990.github.io/spl-free-session/assets/img/logo-nav.png" alt="Soccer Performance Lab" width="560" height="169">
+        </a>
+        <nav class="spl-nav-links" aria-label="Main">
+          <a href="#programs">Programs</a>
+          <a href="/facility-rental">Facility Rental</a>
+          <a href="#lab">The Lab</a>
+          <a href="#coaches">Coaches</a>
+          <a href="#results">Results</a>
+          <a href="#faq">FAQ</a>
+          <a href="https://bondsports.co/activity/programs/CO_ED-youth-SOCCER/17220" class="spl-btn spl-btn-primary spl-btn-sm"><span class="spl-btn-in">Book Free Session</span></a>
+        </nav>
+        <button class="spl-burger" id="splBurger" aria-label="Open menu" aria-expanded="false"><span></span><span></span><span></span></button>
+      </div>
+    </div>
+  </header>
+  <div class="spl-mobile-menu" id="splMobileMenu">
+    <a href="#programs">Programs</a>
+    <a href="/facility-rental">Facility Rental</a>
+    <a href="#lab">The Lab</a>
+    <a href="#coaches">Coaches</a>
+    <a href="#results">Results</a>
+    <a href="#faq">FAQ</a>
+    <a href="https://bondsports.co/activity/programs/CO_ED-youth-SOCCER/17220" class="spl-btn spl-btn-primary"><span class="spl-btn-in">Book Free Session</span></a>
+  </div>
+
+  <!-- ===== HERO ===== -->
+  <section class="spl-hero spl-hero2" id="hero">
+    <div class="spl-hero-amb" aria-hidden="true"><img src="https://wilk1990.github.io/spl-free-session/site/video/hero-poster.jpg" alt=""></div>
+    <div class="spl-reel">
+      <img src="https://wilk1990.github.io/spl-free-session/site/video/hero-poster.jpg" alt="A young player training at Soccer Performance Lab" fetchpriority="high" decoding="async" width="720" height="1280">
+      <video id="splHeroVideo" muted playsinline loop preload="none" poster="https://wilk1990.github.io/spl-free-session/site/video/hero-poster.jpg" data-src="https://wilk1990.github.io/spl-free-session/site/video/hero.mp4" data-src-sm="https://wilk1990.github.io/spl-free-session/site/video/hero-sm.mp4" aria-hidden="true"></video>
+      <span class="spl-reel-chip"><i></i>Real session footage · Glenwood Landing, NY</span>
+    </div>
+    <div class="spl-hero-shade"></div>
+    <div class="spl-wrap">
+      <div class="spl-hero2-in">
+        <div class="spl-hero-left">
+          <div class="spl-hero-pre">
+            <span class="spl-stars" aria-label="4.9 out of 5 stars"><svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 2l2.9 6.3 6.9.6-5.2 4.6 1.5 6.8L12 17.3 5.9 20.9l1.5-6.8L2.2 8.9l6.9-.6z"/></svg><svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 2l2.9 6.3 6.9.6-5.2 4.6 1.5 6.8L12 17.3 5.9 20.9l1.5-6.8L2.2 8.9l6.9-.6z"/></svg><svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 2l2.9 6.3 6.9.6-5.2 4.6 1.5 6.8L12 17.3 5.9 20.9l1.5-6.8L2.2 8.9l6.9-.6z"/></svg><svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 2l2.9 6.3 6.9.6-5.2 4.6 1.5 6.8L12 17.3 5.9 20.9l1.5-6.8L2.2 8.9l6.9-.6z"/></svg><svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 2l2.9 6.3 6.9.6-5.2 4.6 1.5 6.8L12 17.3 5.9 20.9l1.5-6.8L2.2 8.9l6.9-.6z"/></svg></span>
+            <span><b>4.9</b> from 40 Google reviews</span>
+          </div>
+          <h1 class="spl-display">Developing<br>The Modern <span class="spl-o">Player.</span></h1>
+          <p class="spl-hero-sub"><b>Youth soccer training for ages 5 to 18 on Long Island, New York.</b> 5 players per coach, 1,500+ touches per session, and numbers you see after every single one.</p>
+          <div class="spl-hero-cta">
+            <a href="https://bondsports.co/activity/programs/CO_ED-youth-SOCCER/17220" class="spl-btn spl-btn-primary" data-cta="hero_free"><span class="spl-btn-in">Book A Free Trial Session <span class="spl-arr">→</span></span></a>
+            <a href="#programs" class="spl-btn spl-btn-dark"><span class="spl-btn-in">See Programs &amp; Prices</span></a>
+          </div>
+          <ul class="spl-hero-facts">
+            <li>Free for new players, ages 8 to 18</li>
+            <li>Saturdays at 10 AM</li>
+            <li>Parents welcome to watch</li>
+          </ul>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== PEDIGREE BAR (logo slots: put an <img> inside .spl-ped-logo once the logo files are cleared) ===== -->
+  <div class="spl-trust spl-ped">
+    <div class="spl-wrap">
+      <div class="spl-ped-head"><span class="spl-trust-lab">Where our coaches earned their stripes</span></div>
+      <div class="spl-ped-grid">
+        <div class="spl-ped-item"><span class="spl-ped-logo" aria-hidden="true">BL</span><span class="spl-ped-txt"><b>German Bundesliga</b><small>Former pro player</small></span></div>
+        <div class="spl-ped-item"><span class="spl-ped-logo" aria-hidden="true">RB</span><span class="spl-ped-txt"><b>New York Red Bulls</b><small>Coach education, pre academy</small></span></div>
+        <div class="spl-ped-item"><span class="spl-ped-logo" aria-hidden="true">MN</span><span class="spl-ped-txt"><b>MLS NEXT</b><small>Head coach</small></span></div>
+        <div class="spl-ped-item"><span class="spl-ped-logo" aria-hidden="true">D1</span><span class="spl-ped-txt"><b>NCAA Division 1</b><small>Players and performance staff</small></span></div>
+        <div class="spl-ped-item"><span class="spl-ped-logo" aria-hidden="true">A</span><span class="spl-ped-txt"><b>USSF A · UEFA B</b><small>Coaching licenses</small></span></div>
+        <div class="spl-ped-item"><span class="spl-ped-logo" aria-hidden="true">CS</span><span class="spl-ped-txt"><b>NSCA CSCS</b><small>Certified strength coach</small></span></div>
+        <div class="spl-ped-item"><span class="spl-ped-logo" aria-hidden="true">NY</span><span class="spl-ped-txt"><b>NYCFC Youth</b><small>Youth partner</small></span></div>
+      </div>
+    </div>
+  </div>
+
+  <!-- ===== PROGRAMS ===== -->
+  <section class="spl-sec spl-programs" id="programs">
+    <div class="spl-wrap">
+      <div class="spl-sec-head spl-reveal">
+        <span class="spl-eyebrow">Programs</span>
+        <h2 class="spl-display">Pick Your Program.<br>Ages <span class="spl-o">5 To 18.</span></h2>
+        <p>Four ways to train at SPL. Prices are right here, booking takes a few taps. New to us? Start with the free trial.</p>
+      </div>
+      <div class="spl-prog-grid spl-reveal spl-stagger">
+
+        <article class="spl-prog is-free">
+          <div class="spl-prog-img">
+            <img src="https://wilk1990.github.io/spl-free-session/assets/img/coach-kids-810.webp" alt="A Soccer Performance Lab coach giving feedback to a group of young players" loading="lazy" decoding="async" width="810" height="1215">
+            <span class="spl-prog-tag mint">Start Here · 100% Free</span>
+          </div>
+          <div class="spl-prog-body">
+            <h3>Free Trial Session</h3>
+            <div class="spl-prog-meta">
+              <span><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 2"/></svg>60 min</span>
+              <span><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round"><circle cx="12" cy="8" r="4"/><path d="M4 21c0-4 4-6 8-6s8 2 8 6"/></svg>Ages 8 to 18</span>
+              <span><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round"><rect x="3" y="5" width="18" height="16" rx="2"/><path d="M3 10h18M8 3v4M16 3v4"/></svg>Saturdays 10 AM</span>
+            </div>
+            <p>A full session in the lab for players who have never trained with us. Your player gets a baseline benchmark, real coaching and the whole SPL experience. Afterwards a coach recommends the right program. No commitment.</p>
+            <ul>
+              <li>Personal baseline assessment included</li>
+              <li>New players only, all levels welcome</li>
+              <li>Parents are welcome to watch</li>
+            </ul>
+            <div class="spl-prog-promo">Enter code <code>FREESESSION</code> at checkout and the session is free</div>
+            <div class="spl-prog-price"><span class="pp-big">$0</span><span class="pp-small">with code FREESESSION</span></div>
+            <div class="spl-prog-foot">
+              <a href="https://bondsports.co/activity/programs/CO_ED-youth-SOCCER/17220" class="spl-btn spl-btn-primary"><span class="spl-btn-in">Claim Free Session <span class="spl-arr">→</span></span></a>
+              <span class="spl-prog-note">Limited spots each week</span>
+            </div>
+          </div>
+        </article>
+
+        <article class="spl-prog">
+          <div class="spl-prog-img">
+            <img src="https://wilk1990.github.io/spl-free-session/assets/img/arena-girl-900.webp" alt="Players training inside the reaction light arena at Soccer Performance Lab" loading="lazy" decoding="async" width="900" height="600">
+            <span class="spl-prog-tag">Core Program</span>
+          </div>
+          <div class="spl-prog-body">
+            <h3>Soccer IQ Lab Group Training</h3>
+            <div class="spl-prog-meta">
+              <span><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 2"/></svg>60 min</span>
+              <span><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round"><circle cx="12" cy="8" r="4"/><path d="M4 21c0-4 4-6 8-6s8 2 8 6"/></svg>Ages 8 to 18</span>
+              <span><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round"><rect x="3" y="5" width="18" height="16" rx="2"/><path d="M3 10h18M8 3v4M16 3v4"/></svg>Mon to Fri evenings</span>
+            </div>
+            <p>A 60 minute hybrid training session combining 30 minutes of cognitive and technical training in the Soccer IQ Lab with 30 minutes of on field training focused on real game scenarios, decision making, and tactical awareness.</p>
+            <ul>
+              <li>1,500+ quality touches per session</li>
+              <li>Sorted by age and level</li>
+              <li>30 min IQ Lab training, 30 min in the open field</li>
+            </ul>
+            <div class="spl-prog-price"><span class="pp-pre">Starting at</span><span class="pp-big">$50</span><span class="pp-small">per session · 4 pack $220 · 8 pack $400</span></div>
+            <div class="spl-prog-foot">
+              <a href="https://bondsports.co/activity/programs/CO_ED-youth-SOCCER/17135" class="spl-btn spl-btn-dark"><span class="spl-btn-in">View Schedule &amp; Book <span class="spl-arr">→</span></span></a>
+            </div>
+          </div>
+        </article>
+
+        <article class="spl-prog">
+          <div class="spl-prog-img">
+            <img src="https://wilk1990.github.io/spl-free-session/assets/img/coach-goal-900.webp" alt="A coach explaining a drill to a group of young children at Soccer Performance Lab" loading="lazy" decoding="async" width="900" height="600">
+            <span class="spl-prog-tag white">Little Ballers</span>
+          </div>
+          <div class="spl-prog-body">
+            <h3>Little Ballers</h3>
+            <div class="spl-prog-meta">
+              <span><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 2"/></svg>60 min</span>
+              <span><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round"><circle cx="12" cy="8" r="4"/><path d="M4 21c0-4 4-6 8-6s8 2 8 6"/></svg>Ages 5 to 8</span>
+              <span><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round"><rect x="3" y="5" width="18" height="16" rx="2"/><path d="M3 10h18M8 3v4M16 3v4"/></svg>Sat 9 AM</span>
+            </div>
+            <p>Not babysitting with a ball. Coordination, comfort on the ball and confidence, taught by professional coaches in a safe indoor space. The foundation that makes the first travel tryout at 8 or 9 a lot less scary.</p>
+            <ul>
+              <li>Positive, structured coaching for the youngest players</li>
+              <li>Climate controlled, weather proof indoor turf</li>
+              <li>Sorted by age and level</li>
+            </ul>
+            <div class="spl-prog-price"><span class="pp-big">$50</span><span class="pp-small">per session · 4 pack $200</span></div>
+            <div class="spl-prog-foot">
+              <a href="https://bondsports.co/activity/programs/CO_ED-youth-SOCCER/17212" class="spl-btn spl-btn-dark"><span class="spl-btn-in">View Schedule &amp; Book <span class="spl-arr">→</span></span></a>
+            </div>
+          </div>
+        </article>
+
+        <article class="spl-prog">
+          <div class="spl-prog-img">
+            <img src="https://wilk1990.github.io/spl-free-session/site/img/lab-floor.webp" alt="Head coach Artur Piperkov on the training floor at Soccer Performance Lab" loading="lazy" decoding="async" width="1600" height="2399" style="object-position:center 18%">
+            <span class="spl-prog-tag">1 On 1</span>
+          </div>
+          <div class="spl-prog-body">
+            <h3>Private Training</h3>
+            <div class="spl-prog-meta">
+              <span><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 2"/></svg>60 min</span>
+              <span><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round"><circle cx="12" cy="8" r="4"/><path d="M4 21c0-4 4-6 8-6s8 2 8 6"/></svg>Ages 8 to 18</span>
+              <span><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round"><rect x="3" y="5" width="18" height="16" rx="2"/><path d="M3 10h18M8 3v4M16 3v4"/></svg>By appointment</span>
+            </div>
+            <p>One coach, one player, the full lab. Built for a specific goal: a position change, tryout prep, a weak foot, a showcase in six weeks. Every minute is designed around your player's numbers.</p>
+            <ul>
+              <li>Individual plan built from the baseline data</li>
+              <li>Position specific and tryout specific work</li>
+              <li>Same technology, full attention</li>
+            </ul>
+            <div class="spl-prog-price"><span class="pp-big">$150</span><span class="pp-small">per 60 minute session</span></div>
+            <div class="spl-prog-foot">
+              <a href="https://bondsports.co/online-rentals/organization/659/portal/678?duration=60&amp;productId=181468&amp;view=list" class="spl-btn spl-btn-dark"><span class="spl-btn-in">Book A Private Session <span class="spl-arr">→</span></span></a>
+            </div>
+          </div>
+        </article>
+
+      </div>
+      <div class="spl-sib spl-reveal"><span class="spl-sib-big">15% off</span><span class="spl-sib-txt"><b>Sibling discount.</b> Bring a brother or sister and the second child trains for 15% less on every session pack.</span></div>
+    </div>
+  </section>
+
+  <!-- ===== PROBLEM: WHY TRAINING HITS A WALL ===== -->
+  <section class="spl-sec spl-problem" id="why">
+    <div class="spl-wrap">
+      <div class="spl-sec-head spl-reveal">
+        <span class="spl-eyebrow">Why Soccer Performance Lab</span>
+        <h2 class="spl-display">Everybody Works Hard.<br>We Measure Who <span class="spl-o">Actually Improves.</span></h2>
+        <p>Effort is not the problem. In a crowded practice or a cone drill, progress is a feeling. At SPL every touch, reaction and decision is counted, so development is a number you can read.</p>
+      </div>
+      <div class="spl-vs spl-reveal">
+        <div class="spl-vs-others">
+          <div class="spl-vs-tag">Everywhere else</div>
+          <div class="spl-vs-pair">
+            <div class="spl-cmp">
+              <div class="spl-cmp-lab"><i></i>Team Practice</div>
+              <h3>Crowded team sessions</h3>
+              <div class="spl-cmp-num" data-count="150" data-suffix="">0<small>touches per player</small></div>
+              <div class="spl-cmp-bar"><i style="--w:10%"></i></div>
+              <ul>
+                <li>18 to 22 kids, long lines, one ball</li>
+                <li>Built around the team, not your child</li>
+                <li>Nothing measured, nothing proven</li>
+              </ul>
+            </div>
+            <div class="spl-cmp">
+              <div class="spl-cmp-lab"><i></i>1 on 1 Trainer</div>
+              <h3>Same cones. Same drills.</h3>
+              <div class="spl-cmp-num" data-count="750" data-suffix="">0<small>touches, zero pressure</small></div>
+              <div class="spl-cmp-bar"><i style="--w:50%"></i></div>
+              <ul>
+                <li>No opponent, no clock, no decisions</li>
+                <li>Looks clean in training, freezes in the game</li>
+                <li>Progress judged by eye</li>
+              </ul>
+            </div>
+          </div>
+        </div>
+        <div class="spl-vs-mid" aria-hidden="true"><span>VS</span></div>
+        <div class="spl-cmp is-spl">
+          <div class="spl-cmp-top"><img src="https://wilk1990.github.io/spl-free-session/assets/img/logo-nav.png" alt="Soccer Performance Lab" width="560" height="169" loading="lazy" decoding="async"><span class="spl-cmp-x">10x a team practice</span></div>
+          <div class="spl-cmp-lab"><i></i>Soccer IQ Lab at SPL</div>
+          <h3>Touches. Pressure. Proof.</h3>
+          <div class="spl-cmp-num" data-count="1500" data-suffix="+">0<small>quality touches in 60 minutes</small></div>
+          <div class="spl-cmp-bar"><i style="--w:100%"></i></div>
+          <ul>
+            <li>5 players per coach, nobody stands in line</li>
+            <li>30 minutes in the lab, 30 minutes on the open field</li>
+            <li>Scanning and decisions trained under real pressure</li>
+            <li>Live numbers, explained during and after every session</li>
+          </ul>
+          <div class="spl-cmp-foot"><a href="https://bondsports.co/activity/programs/CO_ED-youth-SOCCER/17220" class="spl-btn spl-btn-primary"><span class="spl-btn-in">Try It Free <span class="spl-arr">→</span></span></a></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== INSIDE THE LAB ===== -->
+  <section class="spl-sec spl-lab" id="lab">
+    <div class="spl-wrap">
+      <div class="spl-sec-head spl-reveal">
+        <span class="spl-eyebrow mint">Inside The Soccer IQ Lab</span>
+        <h2 class="spl-display">Every Session Has Purpose.<br>Every Metric Has <span class="spl-m">Meaning.</span></h2>
+        <p>A neuro technical training environment that builds the complete modern player. 30 minutes in the Soccer IQ Lab, 30 minutes on the open field.</p>
+      </div>
+
+      <div class="spl-lab-grid" style="margin-bottom:110px">
+        <div class="spl-media tall spl-reveal-l">
+          <img src="https://wilk1990.github.io/spl-free-session/site/img/lab-cage.webp" alt="A coach triggering a reaction light inside the Cognicage at Soccer Performance Lab" loading="lazy" decoding="async" width="1600" height="2400">
+          <div class="shade"></div>
+          <div class="spl-media-tag">Cognicage</div>
+        </div>
+        <div class="spl-reveal-r">
+          <span class="spl-eyebrow">The Method</span>
+          <h3>Lab. Field. Feedback. Zero wasted reps.</h3>
+          <p>Most training stops at technique. Here technique is built in the lab, tested on the field under the same pressure your player faces on game day, and measured the whole time.</p>
+          <div class="spl-steps">
+            <div class="spl-step"><div class="spl-step-n">01</div><div><h4>30 minutes in the Soccer IQ Lab</h4><p>Cognitive and technical training in rotating stations: Multiskill, Shooting, Scanning Station, Cognicage and Speed, Agility, Quickness. 1,500+ quality touches per player, both feet, with light signals that force a scan before every touch.</p></div></div>
+            <div class="spl-step"><div class="spl-step-n">02</div><div><h4>30 minutes on the open field</h4><p>What was trained in the lab goes straight into real game scenarios. Decision making and tactical awareness against live opponents, coached in small groups.</p></div></div>
+            <div class="spl-step"><div class="spl-step-n">03</div><div><h4>Reviewed live, every session</h4><p>Speed, reaction time, scanning and accuracy are tracked while your player trains. Coaches explain the numbers during the session and again right after it, so you leave knowing what improved and what comes next.</p></div></div>
+          </div>
+        </div>
+      </div>
+
+      <div class="spl-lab-grid rev">
+        <div class="spl-media tall spl-reveal-r">
+          <img src="https://wilk1990.github.io/spl-free-session/assets/img/dome-boy-810.webp" alt="A young player reacting to a light signal inside the Cognicage" loading="lazy" decoding="async" width="810" height="1013">
+          <div class="shade"></div>
+          <div class="spl-media-tag mint">Live Performance Data</div>
+        </div>
+        <div class="spl-reveal-l">
+          <span class="spl-eyebrow mint">What We Measure</span>
+          <h3>Seven live KPIs. Five pillars of development.</h3>
+          <p>Scan to take in data. Process the data. Make a decision based on the data. The systems in the lab train exactly that loop, and track it, so you are not guessing whether the money and the driving are paying off.</p>
+          <div class="spl-kpis">
+            <div class="spl-kpi"><i></i>Speed</div>
+            <div class="spl-kpi"><i></i>Agility</div>
+            <div class="spl-kpi"><i></i>Reaction time</div>
+            <div class="spl-kpi"><i></i>Scanning</div>
+            <div class="spl-kpi"><i></i>First touch</div>
+            <div class="spl-kpi"><i></i>Left / right passing</div>
+            <div class="spl-kpi"><i></i>Dribbling</div>
+            <div class="spl-kpi"><i></i>Decision speed</div>
+          </div>
+          <div class="spl-pillars">
+            <span>Technical &amp; Tactical</span><span>Physical &amp; Athletic</span><span>Cognitive Speed</span><span>Mental Resilience</span><span>Training Mindset</span>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== STAT BAND ===== -->
+  <section class="spl-stats" id="splStats">
+    <div class="spl-wrap">
+      <div class="spl-stats-grid spl-reveal spl-stagger">
+        <div class="spl-stat"><div class="spl-stat-num" data-count="1500" data-suffix="+">0</div><div class="spl-stat-lab">Touches per session</div></div>
+        <div class="spl-stat"><div class="spl-stat-num" data-count="5" data-suffix=":1">0</div><div class="spl-stat-lab">Players per coach</div></div>
+        <div class="spl-stat"><div class="spl-stat-num" data-count="100" data-suffix="%">0</div><div class="spl-stat-lab">Of sessions reviewed with you</div></div>
+        <div class="spl-stat"><div class="spl-stat-num" data-count="4.9" data-decimals="1" data-suffix="★">0</div><div class="spl-stat-lab">Google rating, 40 reviews</div></div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== COACHES (light) ===== -->
+  <section class="spl-sec spl-coaches spl-light" id="coaches">
+    <div class="spl-wrap">
+      <div class="spl-sec-head spl-reveal">
+        <span class="spl-eyebrow">Your Coaches</span>
+        <h2 class="spl-display">Coached By People Who<br>Played And Worked <span class="spl-o">At The Top.</span></h2>
+        <p>You should know exactly who is on the floor with your kid. Tap a video and meet each coach in their own words.</p>
+      </div>
+
+      <!-- Head coach -->
+      <div class="spl-coach-hero">
+        <div class="spl-coach-vwrap spl-reveal-l">
+          <div class="spl-coach-photo is-video spl-vcard" role="button" tabindex="0" data-full="https://wilk1990.github.io/spl-free-session/site/video/coach-artur.mp4" aria-label="Play Artur's intro video with sound">
+            <video class="spl-autovid" muted playsinline loop preload="none" poster="https://wilk1990.github.io/spl-free-session/site/video/coach-artur-poster.jpg" data-src="https://wilk1990.github.io/spl-free-session/site/video/coach-artur-loop.mp4"></video>
+            <span class="spl-vbtn-pill"><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M8 5.5v13l11-6.5z"/></svg><span>Tap for sound · 1:17</span></span>
+          </div>
+        </div>
+        <div class="spl-reveal-r">
+          <span class="spl-eyebrow">Founder &amp; Director of Player Development</span>
+          <div class="spl-coach-name">Artur<br>Piperkov</div>
+          <div class="spl-coach-role">Former professional, German Bundesliga · USSF licensed</div>
+          <p class="spl-coach-quote">"We develop the modern player through technical excellence, soccer intelligence and mental performance. Complete, confident players who make better decisions on and off the field."</p>
+          <div class="spl-cred">
+            <div class="spl-cred-item"><i></i><span><b>Former professional soccer player</b>, German Bundesliga</span></div>
+            <div class="spl-cred-item"><i></i><span><b>USSF licensed</b> soccer coach</span></div>
+            <div class="spl-cred-item"><i></i><span><b>10+ years</b> coaching youth, academy and professional players</span></div>
+            <div class="spl-cred-item"><i></i><span><b>Founder &amp; Director</b> of Soccer Performance Lab, previously PI Soccer</span></div>
+          </div>
+          <div class="spl-spec">
+            <span>Complete player development</span><span>Soccer IQ &amp; cognition</span><span>Mental performance</span><span>Technical &amp; tactical</span><span>Scanning &amp; game awareness</span>
+          </div>
+        </div>
+      </div>
+
+      <!-- Coaching team -->
+      <div class="spl-coach-grid spl-reveal spl-stagger">
+        <article class="spl-coach">
+          <div class="spl-coach-img is-video spl-vcard" role="button" tabindex="0" data-full="https://wilk1990.github.io/spl-free-session/site/video/coach-jose.mp4" aria-label="Play Jose's intro video with sound">
+            <video class="spl-autovid" muted playsinline loop preload="none" poster="https://wilk1990.github.io/spl-free-session/site/video/coach-jose-poster.jpg" data-src="https://wilk1990.github.io/spl-free-session/site/video/coach-jose-loop.mp4"></video>
+            <span class="spl-vbtn-pill"><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M8 5.5v13l11-6.5z"/></svg><span>Tap for sound · 2:22</span></span>
+          </div>
+          <div class="spl-coach-body">
+            <h4>Jose Silva</h4>
+            <div class="role">Head of Coaching &amp; Technical Development</div>
+            <p class="q">"My coaching philosophy is built around developing a strong first touch, quick reactions, and the confidence to express themselves on the field."</p>
+            <ul><li>Division 1 player at Iona University and UMass Lowell</li><li>Came up through the Met Oval youth academy</li><li>4 years coaching 1 on 1 and small groups alongside Artur</li><li>First touch, passing, speed of play, position specific training</li><li>Helped players make MLS NEXT and high school teams</li></ul>
+          </div>
+        </article>
+        <article class="spl-coach">
+          <div class="spl-coach-img is-video spl-vcard" role="button" tabindex="0" data-full="https://wilk1990.github.io/spl-free-session/site/video/coach-andrew.mp4" aria-label="Play Andrew's intro video with sound">
+            <video class="spl-autovid" muted playsinline loop preload="none" poster="https://wilk1990.github.io/spl-free-session/site/video/coach-andrew-poster.jpg" data-src="https://wilk1990.github.io/spl-free-session/site/video/coach-andrew-loop.mp4"></video>
+            <span class="spl-vbtn-pill"><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M8 5.5v13l11-6.5z"/></svg><span>Tap for sound · 2:00</span></span>
+          </div>
+          <div class="spl-coach-body">
+            <h4>Andrew Bissett</h4>
+            <div class="role">Head Coach Technical &amp; Tactical Development</div>
+            <p class="q">"Tangible data, visual feedback such as game clips, and reinforcing positive habits give players a pathway to improve and build confidence."</p>
+            <ul><li>USSF A and UEFA B licenses, Goalkeeping Level 2</li><li>10+ years coaching players from age 2 to 18</li><li>MLS NEXT Head Coach at The Island FC</li><li>3 years with the New York Red Bulls in coach education and pre academy</li><li>Worked closely with a young player who went on to the AC Milan academy</li></ul>
+          </div>
+        </article>
+        <article class="spl-coach">
+          <div class="spl-coach-img is-video spl-vcard" role="button" tabindex="0" data-full="https://wilk1990.github.io/spl-free-session/site/video/coach-watson.mp4" aria-label="Play Watson's intro video with sound">
+            <video class="spl-autovid" muted playsinline loop preload="none" poster="https://wilk1990.github.io/spl-free-session/site/video/coach-watson-poster.jpg" data-src="https://wilk1990.github.io/spl-free-session/site/video/coach-watson-loop.mp4"></video>
+            <span class="spl-vbtn-pill"><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M8 5.5v13l11-6.5z"/></svg><span>Tap for sound · 2:09</span></span>
+          </div>
+          <div class="spl-coach-body">
+            <h4>Watson Berreman</h4>
+            <div class="role">Head Coach Athletic Performance</div>
+            <p class="q">"I help players believe in their abilities as an athlete and help them build a strong foundation to succeed from."</p>
+            <ul><li>M.S. in Applied Physiology and Kinesiology, University of Florida</li><li>NSCA Certified Strength and Conditioning Specialist</li><li>NASM Performance Enhancement Specialist</li><li>Strength coach at UC Berkeley, Saint Mary's College, Hofstra, the US Army and Oakland Roots SC</li><li>Strength, power, athleticism and injury prevention</li></ul>
+          </div>
+        </article>
+      </div>
+
+      <!-- Trust strip -->
+      <div class="spl-coach-trust solo spl-reveal">
+        <div class="spl-trust-card">
+          <h3>Experienced. Licensed. <span class="spl-m">Trusted.</span></h3>
+          <p>A former Bundesliga pro, an MLS NEXT head coach with USSF A and UEFA B licenses, a Division 1 player and a certified strength and conditioning specialist. One team, one plan for your player.</p>
+          <ul>
+            <li><i></i>USSF licensed coaching</li>
+            <li><i></i>Pro, academy and Division 1 backgrounds</li>
+            <li><i></i>Supervised, age appropriate groups</li>
+            <li><i></i>Parents welcome to watch every session</li>
+          </ul>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== FACILITY VIDEO ===== -->
+  <section class="spl-sec spl-facvid" id="tour">
+    <div class="spl-wrap">
+      <div class="spl-facvid-grid">
+        <div class="spl-reveal-l">
+          <span class="spl-eyebrow">Inside The Facility</span>
+          <h2 class="spl-display">4,700 Square Feet.<br>Built For <span class="spl-o">One Job.</span></h2>
+          <p>A tech lab and a full indoor turf field under one roof at 1 Shore Rd, Glenwood Landing. Five training stations on one side, a 4v4 field on the other, and a seating area where parents can watch every minute.</p>
+          <div class="spl-facvid-chips"><span>Multiskill Station</span><span>Shooting Station</span><span>Scanning Station</span><span>Cognicage</span><span>Speed · Agility · Quickness</span><span>4v4 Turf Field</span></div>
+          <div class="spl-facvid-cta">
+            <a href="https://bondsports.co/activity/programs/CO_ED-youth-SOCCER/17220" class="spl-btn spl-btn-primary"><span class="spl-btn-in">Book A Free Trial Session <span class="spl-arr">→</span></span></a>
+            <a href="/facility-rental" class="spl-btn spl-btn-dark"><span class="spl-btn-in">Rent The Facility</span></a>
+          </div>
+        </div>
+        <div class="spl-facvid-frame spl-reveal-r">
+          <video class="spl-autovid" muted playsinline loop preload="none" poster="https://wilk1990.github.io/spl-free-session/site/video/facility-poster.jpg" data-src="https://wilk1990.github.io/spl-free-session/site/video/facility-720.mp4" aria-label="Video tour of the Soccer Performance Lab facility"></video>
+          <span class="spl-reel-chip"><i></i>1 Shore Rd · Glenwood Landing, NY</span>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== REVIEWS ===== -->
+  <section class="spl-sec spl-reviews" id="results">
+    <div class="spl-wrap">
+      <div class="spl-rev-head spl-reveal">
+        <div class="spl-sec-head" style="margin-bottom:0">
+          <span class="spl-eyebrow">Parents On Google</span>
+          <h2 class="spl-display">Trusted By Soccer Families<br>Across <span class="spl-o">New York.</span></h2>
+        </div>
+        <a class="spl-rev-score" href="https://g.page/r/CV1hWQmZhvikEBM/review" target="_blank" rel="noopener">
+          <span class="big">4.9</span>
+          <span><span class="stars" aria-hidden="true"><svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 2l2.9 6.3 6.9.6-5.2 4.6 1.5 6.8L12 17.3 5.9 20.9l1.5-6.8L2.2 8.9l6.9-.6z"/></svg><svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 2l2.9 6.3 6.9.6-5.2 4.6 1.5 6.8L12 17.3 5.9 20.9l1.5-6.8L2.2 8.9l6.9-.6z"/></svg><svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 2l2.9 6.3 6.9.6-5.2 4.6 1.5 6.8L12 17.3 5.9 20.9l1.5-6.8L2.2 8.9l6.9-.6z"/></svg><svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 2l2.9 6.3 6.9.6-5.2 4.6 1.5 6.8L12 17.3 5.9 20.9l1.5-6.8L2.2 8.9l6.9-.6z"/></svg><svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 2l2.9 6.3 6.9.6-5.2 4.6 1.5 6.8L12 17.3 5.9 20.9l1.5-6.8L2.2 8.9l6.9-.6z"/></svg></span><small>40 Google reviews</small></span>
+        </a>
+      </div>
+      <div class="spl-rev-grid spl-reveal spl-stagger">
+        <blockquote class="spl-rcard">
+          <div class="stars" aria-hidden="true"><svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 2l2.9 6.3 6.9.6-5.2 4.6 1.5 6.8L12 17.3 5.9 20.9l1.5-6.8L2.2 8.9l6.9-.6z"/></svg><svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 2l2.9 6.3 6.9.6-5.2 4.6 1.5 6.8L12 17.3 5.9 20.9l1.5-6.8L2.2 8.9l6.9-.6z"/></svg><svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 2l2.9 6.3 6.9.6-5.2 4.6 1.5 6.8L12 17.3 5.9 20.9l1.5-6.8L2.2 8.9l6.9-.6z"/></svg><svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 2l2.9 6.3 6.9.6-5.2 4.6 1.5 6.8L12 17.3 5.9 20.9l1.5-6.8L2.2 8.9l6.9-.6z"/></svg><svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 2l2.9 6.3 6.9.6-5.2 4.6 1.5 6.8L12 17.3 5.9 20.9l1.5-6.8L2.2 8.9l6.9-.6z"/></svg></div>
+          <p>Coach Arthur and Coach Jose have been training my boys for the past 5 years. The growth, development and confidence I have seen in my boys has been fantastic. The sessions are technical, challenging but fun at the same time. I cannot recommend them enough.</p>
+          <footer><span class="ava">CK</span><span class="who"><b>Chris K.</b><span>Google review</span></span></footer>
+        </blockquote>
+        <blockquote class="spl-rcard">
+          <div class="stars" aria-hidden="true"><svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 2l2.9 6.3 6.9.6-5.2 4.6 1.5 6.8L12 17.3 5.9 20.9l1.5-6.8L2.2 8.9l6.9-.6z"/></svg><svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 2l2.9 6.3 6.9.6-5.2 4.6 1.5 6.8L12 17.3 5.9 20.9l1.5-6.8L2.2 8.9l6.9-.6z"/></svg><svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 2l2.9 6.3 6.9.6-5.2 4.6 1.5 6.8L12 17.3 5.9 20.9l1.5-6.8L2.2 8.9l6.9-.6z"/></svg><svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 2l2.9 6.3 6.9.6-5.2 4.6 1.5 6.8L12 17.3 5.9 20.9l1.5-6.8L2.2 8.9l6.9-.6z"/></svg><svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 2l2.9 6.3 6.9.6-5.2 4.6 1.5 6.8L12 17.3 5.9 20.9l1.5-6.8L2.2 8.9l6.9-.6z"/></svg></div>
+          <p>My daughter improved both technically and mentally after training here. The confidence she gained has been amazing to see.</p>
+          <footer><span class="ava m">ZP</span><span class="who"><b>Zsolt P.</b><span>Google review</span></span></footer>
+        </blockquote>
+        <blockquote class="spl-rcard">
+          <div class="stars" aria-hidden="true"><svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 2l2.9 6.3 6.9.6-5.2 4.6 1.5 6.8L12 17.3 5.9 20.9l1.5-6.8L2.2 8.9l6.9-.6z"/></svg><svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 2l2.9 6.3 6.9.6-5.2 4.6 1.5 6.8L12 17.3 5.9 20.9l1.5-6.8L2.2 8.9l6.9-.6z"/></svg><svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 2l2.9 6.3 6.9.6-5.2 4.6 1.5 6.8L12 17.3 5.9 20.9l1.5-6.8L2.2 8.9l6.9-.6z"/></svg><svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 2l2.9 6.3 6.9.6-5.2 4.6 1.5 6.8L12 17.3 5.9 20.9l1.5-6.8L2.2 8.9l6.9-.6z"/></svg><svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 2l2.9 6.3 6.9.6-5.2 4.6 1.5 6.8L12 17.3 5.9 20.9l1.5-6.8L2.2 8.9l6.9-.6z"/></svg></div>
+          <p>My 12 &amp; 13 year old love it here! The trainers are professional and knowledgeable. My kids said they learned a lot and had a great workout.</p>
+          <footer><span class="ava">LG</span><span class="who"><b>Lauren G.</b><span>Google review</span></span></footer>
+        </blockquote>
+        <blockquote class="spl-rcard">
+          <div class="stars" aria-hidden="true"><svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 2l2.9 6.3 6.9.6-5.2 4.6 1.5 6.8L12 17.3 5.9 20.9l1.5-6.8L2.2 8.9l6.9-.6z"/></svg><svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 2l2.9 6.3 6.9.6-5.2 4.6 1.5 6.8L12 17.3 5.9 20.9l1.5-6.8L2.2 8.9l6.9-.6z"/></svg><svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 2l2.9 6.3 6.9.6-5.2 4.6 1.5 6.8L12 17.3 5.9 20.9l1.5-6.8L2.2 8.9l6.9-.6z"/></svg><svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 2l2.9 6.3 6.9.6-5.2 4.6 1.5 6.8L12 17.3 5.9 20.9l1.5-6.8L2.2 8.9l6.9-.6z"/></svg><svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 2l2.9 6.3 6.9.6-5.2 4.6 1.5 6.8L12 17.3 5.9 20.9l1.5-6.8L2.2 8.9l6.9-.6z"/></svg></div>
+          <p>As a parent, I appreciate how professional and organized everything is. The coaches communicate well and truly care about development.</p>
+          <footer><span class="ava m">RM</span><span class="who"><b>Richárd M.</b><span>Google review</span></span></footer>
+        </blockquote>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== PARENTS / FACILITY ===== -->
+  <section class="spl-sec spl-parents" id="facility">
+    <div class="spl-wrap">
+      <div class="spl-par-grid">
+        <div class="spl-reveal-l">
+          <span class="spl-eyebrow">For Parents · The Facility</span>
+          <h2 class="spl-display" style="font-size:clamp(38px,5vw,66px);color:#fff;margin-top:20px">Drop Off Your Child.<br><span class="spl-o">Pick Up A Better Player.</span></h2>
+          <p style="font-size:17px;color:var(--text-soft);margin-top:22px;line-height:1.65">A purpose built indoor performance lab at 1 Shore Rd in Glenwood Landing. Climate controlled turf, pro grade equipment, small groups, and a lounge where you are welcome to watch every session.</p>
+          <div class="spl-par-list">
+            <div class="spl-par-item">
+              <div class="spl-par-ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"/><path d="M9 12l2 2 4-4"/></svg></div>
+              <div><h4>Safe and supervised</h4><p>Structured, positive coaching. Five players per coach means every child is seen, corrected and encouraged.</p></div>
+            </div>
+            <div class="spl-par-item">
+              <div class="spl-par-ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M3 3v18h18"/><path d="M7 14l4-4 3 3 5-6"/></svg></div>
+              <div><h4>Progress you can read</h4><p>Benchmarks and coach feedback in plain language. You will know what improved and what is next.</p></div>
+            </div>
+            <div class="spl-par-item">
+              <div class="spl-par-ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 2"/></svg></div>
+              <div><h4>Fits a club schedule</h4><p>60 minute sessions, weekday evenings and Saturday mornings. Most players come once or twice a week next to their club training.</p></div>
+            </div>
+          </div>
+        </div>
+        <div class="spl-par-media spl-reveal-r">
+          <div class="spl-media"><img src="https://wilk1990.github.io/spl-free-session/site/img/jersey-wall.webp" alt="Framed professional jerseys on the wall of the Soccer Performance Lab lounge" loading="lazy" decoding="async" width="1600" height="2400"><div class="shade"></div><div class="spl-media-tag">The lounge</div></div>
+          <div class="spl-media"><img src="https://wilk1990.github.io/spl-free-session/assets/img/group-coaching-900.webp" alt="Young players listening to a coach during a group session" loading="lazy" decoding="async" width="900" height="600"><div class="shade"></div><div class="spl-media-tag mint">Small groups</div></div>
+        </div>
+      </div>
+      <div class="spl-map spl-reveal">
+        <div class="spl-map-copy">
+          <span class="spl-eyebrow mint">Closer Than You Think</span>
+          <h3>Queens. Brooklyn. Long Island.</h3>
+          <p>We are on the North Shore of Long Island in Glenwood Landing, a few miles past the Queens border. Free parking right at the door.</p>
+          <ul class="spl-map-dist"><li><b>4 mi</b><span>Manhasset</span></li><li><b>5 mi</b><span>Great Neck</span></li><li><b>7 mi</b><span>Garden City</span></li><li><b>11 mi</b><span>Flushing, Queens</span></li><li><b>12 mi</b><span>Huntington</span></li><li><b>18 mi</b><span>Midtown Manhattan</span></li><li><b>20 mi</b><span>Downtown Brooklyn</span></li></ul>
+          <small>Straight line distance to 1 Shore Rd, Glenwood Landing, NY 11547.</small>
+          <a href="https://www.google.com/maps/place/1+Shore+Rd,+Glenwood+Landing,+NY+11547" target="_blank" rel="noopener" class="spl-btn spl-btn-dark spl-btn-sm"><span class="spl-btn-in">Get Directions <span class="spl-arr">→</span></span></a>
+        </div>
+        <div class="spl-map-fig">
+          <svg viewBox="70 40 600 500" preserveAspectRatio="xMidYMid slice" role="img" aria-label="Map of New York City and Long Island showing Soccer Performance Lab in Glenwood Landing">
+            <g class="ctx"><path class="c" d="M-58,-389.4L10.1,-425.4L19.5,-401.4L99.2,-381.9L94.5,-410.4L148.5,-380.4L214.2,-387.9L183.7,-326.4L183.7,-270.2L195.4,-256.7L216.5,-217.7L195.4,-157.1L28.8,1.1L-58,-51.8L-271.4,-185.6L-311.3,-243.9L-309,-303.9L-128.3,-312.9L-83.8,-375.1Z"/><path class="c" d="M847.6,-431.5L875.7,-436L880.4,-403.7L871,-359.4L915.6,-364.6L939.1,-348.9L967.2,-373.6L997.7,-378.9L1009.5,-297.1L1002.4,-242.4L1063.4,-255.9L1089.2,-210.3L1089.2,-161.6L1133.8,-118.3L1138.5,-96.6L1117.4,-107.8L1056.4,-108.6L1039.9,-89.2L997.7,-106.3L903.9,-86.2L896.8,-131L875.7,-118.3L831.2,-57.1L803,-57.1L765.5,-21.2L756.1,-30.2L765.5,-74.2L791.3,-136.2L760.8,-163.1L713.9,-229.7L634.1,-282.1L627.1,-312.9L735,-323.4L727.9,-359.4L774.9,-370.6L798.3,-402.9Z"/><path class="c" d="M45.3,9.3L244.7,127L251.7,127.7L237.6,196.1L225.9,227.3L193.1,298.6L171.9,277.8L118,318.6L87.5,309.7L96.9,280.8L103.9,247.4L89.8,153.8L19.5,132.2L5.4,106.9Z"/><path class="c" d="M195.4,-154.2L481.6,-193L476.9,-131.7L521.5,-59.3L362,37.7L408.9,113.6L406.5,138.2L390.1,169.4L340.9,200.6L336.2,231.8L237.6,196.1L251.7,127.7L256.4,13.1L228.3,-52.6L202.4,-89.9L218.9,-127.3Z"/><path class="c" d="M-222.2,664.6L-198.7,627L-163.5,607.1L-116.6,559.8L-161.2,505.2L-151.8,485.9L-118.9,471.1L-15.7,463L-6.3,477.1L42.9,466.7L50,476.3L40.6,505.9L19.5,517.7L12.4,554.6L12.4,586.4L35.9,596.7L21.8,635.8L-48.6,706.6L-74.4,745.6L-133,767.7L-133,750.7L-224.5,706.6Z"/><path class="c" d="M195.4,-157.1L216.5,-217.7L195.4,-256.7L225.9,-299.4L491,-333.1L481.6,-193L195.4,-154.2Z"/><path class="c" d="M28.8,1.1L195.4,-157.1L195.4,-154.2L218.9,-127.3L202.4,-89.9L228.3,-52.6L256.4,13.1L251.7,127.7L244.7,127L45.3,9.3Z"/><path class="c" d="M481.6,-193L491,-333.1L498,-455.5L512.1,-430.7L545,-329.4L547.3,-302.4L584.8,-322.6L591.9,-300.1L634.1,-282.1L713.9,-229.7L760.8,-163.1L791.3,-136.2L765.5,-74.2L756.1,-30.2L765.5,-21.2L751.4,-2.6L720.9,-19.7L664.6,23.5L648.2,13.8L594.2,34.7L605.9,51.1L582.5,74.9L514.5,83.1L462.8,123.3L441.7,112.1L406.5,138.2L408.9,113.6L362,37.7L521.5,-59.3L476.9,-131.7Z"/><path class="c" d="M5.4,214L96.9,280.8L87.5,309.7L73.4,343.1L103.9,348.3L108.6,381.6L94.5,406L45.3,392L38.2,377.9L-4,365.3L-29.8,369.8L-60.3,349.7L-58,303.8L-36.8,286L-29.8,204.3Z"/><path class="c" d="M87.5,309.7L118,318.6L171.9,277.8L193.1,298.6L176.6,328.3L167.3,376.4L153.2,392.7L136.8,417.9L78.1,431.9L94.5,406L108.6,381.6L103.9,348.3L73.4,343.1Z"/><path class="c" d="M-133,767.7L-74.4,745.6L-48.6,706.6L21.8,635.8L35.9,596.7L94.5,593.8L150.8,626.2L183.7,632.9L193.1,600.4L202.4,666.8L195.4,745.6L162.6,879.4L162.6,898.5L136.8,908.7L113.3,867.6L82.8,899.2L24.2,886L12.4,841.9L-83.8,837.5L-177.6,916.8L-201.1,866.2L-219.8,828.7L-184.6,822.1L-172.9,799.3Z"/><path class="c" d="M-118.9,471.1L-95.5,453.4L-81.4,412.7L-111.9,423.8L-118.9,406.8L-60.3,349.7L-29.8,369.8L-4,365.3L38.2,377.9L45.3,392L94.5,406L78.1,431.9L50,443.8L50,476.3L42.9,466.7L-6.3,477.1L-15.7,463Z"/><path class="c" d="M-320.7,202.1L-294.9,193.2L-280.8,212.5L-243.3,193.2L-236.2,156L-144.8,50.3L-144.8,88.3L-109.6,77.9L-72,114.3L-13.4,125.5L0.7,147.8L5.4,214L-29.8,204.3L-36.8,286L-58,303.8L-60.3,349.7L-118.9,406.8L-158.8,428.2L-151.8,386L-179.9,334.2L-290.2,367.5L-355.9,347.5L-398.1,308.2L-351.2,265.9L-344.2,227.3Z"/><path class="c" d="M-144.8,50.3L-58,-51.8L28.8,1.1L45.3,9.3L5.4,106.9L19.5,132.2L89.8,153.8L103.9,247.4L96.9,280.8L5.4,214L0.7,147.8L-13.4,125.5L-72,114.3L-109.6,77.9L-144.8,88.3Z"/></g><g><path class="n" d="M153.2,392.7L167.3,376.4L176.6,328.3L193.1,298.6L225.9,227.3L244.7,234.8L225.9,267.4L240,301.6L207.1,352.7L200.1,376.4L169.6,400.9Z"/><path class="n" d="M169.6,400.9L200.1,376.4L207.1,352.7L230.6,361.6L251.7,399.4L268.1,389L277.5,433.4L291.6,446L282.2,480L225.9,497L174.3,492.6L181.3,474.1L155.5,445.3Z"/><path class="n" d="M240,301.6L322.1,296.4L333.8,297.8L378.4,338.6L362,363.1L362,424.5L333.8,449.7L345.5,479.3L291.6,489.6L221.2,519.2L225.9,497L282.2,480L291.6,446L277.5,433.4L268.1,389L251.7,399.4L230.6,361.6L207.1,352.7Z"/><path class="n" d="M50,476.3L50,443.8L78.1,431.9L136.8,417.9L148.5,467.5L127.4,496.3L38.2,553.9L12.4,554.6L19.5,517.7L40.6,505.9Z"/><path class="n" d="M225.9,227.3L237.6,196.1L336.2,231.8L336.2,259.3L305.7,257.8L322.1,296.4L240,301.6L225.9,267.4L244.7,234.8Z"/></g><g><path class="l" d="M512.1,191.7L535.6,240L554.3,363.8L559,461.5L472.2,485.9L345.5,479.3L333.8,449.7L362,424.5L362,363.1L378.4,338.6L333.8,297.8L369,237.7L394.8,248.9L418.3,217.7L467.5,197.6Z"/><path class="l" d="M1466.9,-96.6L1473.9,-110.1L1537.3,-126.5L1488,-94.4ZM1396.5,39.9L1408.3,25L1434.1,36.9L1434.1,74.2L1420,48.1ZM1349.6,-33.9L1387.1,-45.9L1359,-13.8ZM559,461.5L554.3,363.8L535.6,240L512.1,191.7L519.1,171.6L570.8,193.9L575.5,163.4L596.6,184.3L643.5,190.2L685.7,207.3L739.7,186.5L744.4,154.5L784.2,148.6L807.7,157.5L983.6,155.3L1075.1,140.4L1108,127L1178.4,80.1L1199.5,50.3L1227.6,40.6L1258.1,3.4L1307.4,-12.3L1335.5,-10.8L1293.3,28L1272.2,32.4L1307.4,55.5L1319.1,88.3L1359,97.2L1384.8,78.6L1422.3,132.2L1457.5,119.6L1511.5,83.8L1516.2,63L1556.1,54.8L1584.2,63.7L1572.5,79.4L1415.3,149.3L1232.3,240.7L1115,286.7L925,355.7L800.7,413.4L699.8,443.8L636.4,452.7L622.4,441.6Z"/></g>
+            <g class="rings"><circle cx="415.7" cy="272.9" r="62"/><circle cx="415.7" cy="272.9" r="125"/><circle cx="415.7" cy="272.9" r="250"/>
+              <text x="415.7" y="204">5 mi</text><text x="415.7" y="142">10 mi</text><text x="415.7" y="17">20 mi</text></g>
+            <text class="lb " x="199.3" y="319.5">Manhattan</text><text class="lb " x="219" y="435.9">Brooklyn</text><text class="lb " x="313.7" y="379.9">Queens</text><text class="lb " x="268" y="250.4">Bronx</text><text class="lb " x="470" y="372">Nassau</text><text class="lb big" x="548" y="345">Long Island</text>
+            <g class="pin"><circle class="pulse" cx="415.7" cy="272.9" r="10"/><circle class="pulse p2" cx="415.7" cy="272.9" r="10"/><circle class="dot" cx="415.7" cy="272.9" r="7"/>
+              <g transform="translate(359.7,194.89999999999998)"><rect width="258" height="50" rx="4"/><text class="t1" x="14" y="22">Soccer Performance Lab</text><text class="t2" x="14" y="39">1 Shore Rd · Glenwood Landing</text></g></g>
+          </svg>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== FAQ ===== -->
+  <section class="spl-sec spl-faq" id="faq">
+    <div class="spl-wrap">
+      <div class="spl-faq-grid">
+        <div class="spl-faq-side spl-reveal-l">
+          <div class="spl-sec-head">
+            <span class="spl-eyebrow mint">Questions Parents Ask</span>
+            <h2 class="spl-display">Before You <span class="spl-m">Book.</span></h2>
+            <p>Straight answers. If yours is not here, email us at info@soccerperformancelabinc.com and a coach will reply.</p>
+          </div>
+          <a href="https://bondsports.co/activity/programs/CO_ED-youth-SOCCER/17220" class="spl-btn spl-btn-primary"><span class="spl-btn-in">Book The Free Session <span class="spl-arr">→</span></span></a>
+        </div>
+        <div class="spl-faq-list spl-reveal-r" id="splFaq">
+          <div class="spl-faq-item"><button class="spl-faq-q" type="button" aria-expanded="false">What makes SPL different from club practice or a private trainer?<span class="spl-faq-ico" aria-hidden="true"></span></button><div class="spl-faq-a"><p>Team practice develops the team. A cone trainer develops technique with no pressure. The Soccer IQ Lab does both at once: <b>1,500+ quality touches</b> per session, 30 minutes in the lab and 30 minutes on the open field in real game scenarios, with every key metric tracked. Five players per coach, no lines.</p></div></div>
+          <div class="spl-faq-item"><button class="spl-faq-q" type="button" aria-expanded="false">Does lab training actually transfer to the real 11v11 game?<span class="spl-faq-ico" aria-hidden="true"></span></button><div class="spl-faq-a"><p>That is the whole point of the design. Every session connects high frequency technical work directly to game like situations with constant decision making. Players learn to scan before the ball arrives, not after. That habit is exactly what shows up on Saturday.</p></div></div>
+          <div class="spl-faq-item"><button class="spl-faq-q" type="button" aria-expanded="false">My child already trains 3 times a week with their club. How often should they come?<span class="spl-faq-ico" aria-hidden="true"></span></button><div class="spl-faq-a"><p>Most players train with us <b>1 to 3 times per week</b>. Even once a week doubles the quality touches your child gets. Many competitive and club players use SPL as individual development next to team training. Sessions run weekday evenings and Saturday mornings so they fit around the club schedule.</p></div></div>
+          <div class="spl-faq-item"><button class="spl-faq-q" type="button" aria-expanded="false">Does my child need to be an elite player? Do you group by level?<span class="spl-faq-ico" aria-hidden="true"></span></button><div class="spl-faq-a"><p>No. We train boys and girls from beginners to academy level players. Groups are sorted by age and level, so nobody is thrown in over their head. Some soccer experience is recommended for the Soccer IQ Lab. Little Ballers is built for ages 5 to 8.</p></div></div>
+          <div class="spl-faq-item"><button class="spl-faq-q" type="button" aria-expanded="false">How do you measure progress, and do parents get to see it?<span class="spl-faq-ico" aria-hidden="true"></span></button><div class="spl-faq-a"><p>Professional sports technology tracks speed, agility, reaction time, scanning, first touch and both foot passing during sessions. We do not wait weeks for a test day. Coaches go through the numbers with your player during training and again after every session, and explain what they mean and what comes next.</p></div></div>
+          <div class="spl-faq-item"><button class="spl-faq-q" type="button" aria-expanded="false">How does the free trial session work?<span class="spl-faq-ico" aria-hidden="true"></span></button><div class="spl-faq-a"><p>The free trial is for players ages 8 to 18 who have never trained at SPL. Sessions run <b>Saturdays at 10 AM</b>. Book through our Bond Sports page, create a parent account, pick a date and enter the code <b>FREESESSION</b> at checkout so the session is free. One free session per player. Afterwards a coach recommends the right program.</p></div></div>
+          <div class="spl-faq-item"><button class="spl-faq-q" type="button" aria-expanded="false">What should my child bring?<span class="spl-faq-ico" aria-hidden="true"></span></button><div class="spl-faq-a"><p>Indoor soccer shoes or turf cleats (no outdoor cleats), comfortable training clothes and a water bottle. Shin guards are optional. Please arrive 5 minutes early so the coach can get your player set up.</p></div></div>
+          <div class="spl-faq-item"><button class="spl-faq-q" type="button" aria-expanded="false">Can I watch the session?<span class="spl-faq-ico" aria-hidden="true"></span></button><div class="spl-faq-a"><p>Yes. Parents are welcome to watch from the lounge. We are at 1 Shore Rd, Glenwood Landing, NY 11547, with free parking on site.</p></div></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== FINAL CTA ===== -->
+  <section class="spl-sec spl-cta" id="book">
+    <div class="spl-cta-bg"><img src="https://wilk1990.github.io/spl-free-session/assets/img/facility-wide-1400.webp" alt="" loading="lazy" decoding="async" width="1400" height="933"></div>
+    <div class="spl-wrap">
+      <div class="spl-cta-in spl-reveal">
+        <span class="spl-eyebrow" style="justify-content:center">Your Player's First Session Is On Us</span>
+        <h2 class="spl-display">Give Your Player<br>An <span class="spl-o">Unfair Edge.</span></h2>
+        <p>One free session in the lab. A baseline benchmark, real coaching and a clear recommendation. No pressure, no contract. Just bring indoor shoes and a water bottle.</p>
+        <div class="spl-cta-row">
+          <a href="https://bondsports.co/activity/programs/CO_ED-youth-SOCCER/17220" class="spl-btn spl-btn-primary"><span class="spl-btn-in">Book Your Free Trial Session <span class="spl-arr">→</span></span></a>
+          <a href="https://bondsports.co/activity/programs/CO_ED-youth-SOCCER/17135" class="spl-btn spl-btn-dark"><span class="spl-btn-in">Already Trained With Us? Book Here</span></a>
+        </div>
+        <div class="spl-cta-meta">
+          <span><i></i>Ages 8 to 18</span><span><i></i>Saturdays 10 AM</span><span><i></i>Code FREESESSION</span><span><i></i>Glenwood Landing, NY</span>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== FOOTER ===== -->
+  <footer class="spl-footer spl-ft">
+    <div class="spl-wrap">
+      <div class="spl-ft-grid">
+        <div class="spl-ft-about">
+          <a class="spl-logo" href="#spl-top" aria-label="Soccer Performance Lab"><img src="https://wilk1990.github.io/spl-free-session/assets/img/logo-nav.png" alt="Soccer Performance Lab" width="560" height="169" loading="lazy" decoding="async"></a>
+          <p>Professional coaching, elite training frameworks and advanced sports technology. Building complete players ages 5 to 18 in a safe, structured, motivating environment on Long Island, New York.</p>
+          <div class="spl-ft-social">
+            <a href="https://www.instagram.com/soccerperformancelabinc" target="_blank" rel="noopener" aria-label="Instagram"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="2" y="2" width="20" height="20" rx="5"/><circle cx="12" cy="12" r="4"/><circle cx="17.5" cy="6.5" r="1" fill="currentColor"/></svg></a>
+            <a href="https://www.facebook.com/profile.php?id=61587502930338" target="_blank" rel="noopener" aria-label="Facebook"><svg viewBox="0 0 24 24" fill="currentColor"><path d="M18 2h-3a5 5 0 0 0-5 5v3H7v4h3v8h4v-8h3l1-4h-4V7a1 1 0 0 1 1-1h3z"/></svg></a>
+            <a href="https://www.tiktok.com/@soccerperformancelabinc" target="_blank" rel="noopener" aria-label="TikTok"><svg viewBox="0 0 24 24" fill="currentColor"><path d="M19 8a5 5 0 0 1-3-1v7a6 6 0 1 1-6-6v3a3 3 0 1 0 3 3V2h3a5 5 0 0 0 3 4z"/></svg></a>
+          </div>
+        </div>
+        <div class="spl-ft-col">
+          <h5>Explore</h5>
+          <a href="#why">Why SPL</a><a href="/facility-rental">Facility Rental</a><a href="#lab">The Lab</a><a href="#coaches">Coaches</a><a href="#results">Results</a><a href="#faq">FAQ</a>
+        </div>
+        <div class="spl-ft-col">
+          <h5>Programs</h5>
+          <a href="https://bondsports.co/activity/programs/CO_ED-youth-SOCCER/17220">Free Trial Session</a>
+          <a href="https://bondsports.co/activity/programs/CO_ED-youth-SOCCER/17135">Soccer IQ Lab</a>
+          <a href="https://bondsports.co/activity/programs/CO_ED-youth-SOCCER/17212">Little Ballers</a>
+          <a href="https://bondsports.co/online-rentals/organization/659/portal/678?duration=60&amp;productId=181468&amp;view=list">Private Training</a>
+        </div>
+        <div class="spl-ft-col">
+          <h5>Visit Us</h5>
+          <p class="spl-ft-loc">1 Shore Rd<br>Glenwood Landing, NY 11547<br><a href="https://www.google.com/maps/place/1+Shore+Rd,+Glenwood+Landing,+NY+11547" target="_blank" rel="noopener">Get directions</a><br><a href="mailto:info@soccerperformancelabinc.com">info@soccerperformancelabinc.com</a></p>
+        </div>
+      </div>
+      <div class="spl-ft-bottom">
+        <span>© 2026 Soccer Performance Lab Inc. All rights reserved.</span>
+        <span class="links"><a href="https://soccerperformancelabinc.com/termsofservice">Terms of Use</a><a href="https://soccerperformancelabinc.com/privacypolicy">Privacy Policy</a></span>
+      </div>
+    </div>
+  </footer>
+
+  <!-- ===== STICKY MOBILE CTA ===== -->
+  <div class="spl-sticky" id="splSticky">
+    <div class="spl-sticky-txt"><b>Free Trial Session</b><span>Ages 8 to 18 · Saturdays 10 AM</span></div>
+    <a href="https://bondsports.co/activity/programs/CO_ED-youth-SOCCER/17220" class="spl-btn spl-btn-primary"><span class="spl-btn-in">Book Free</span></a>
+  </div>
+
+</div>
