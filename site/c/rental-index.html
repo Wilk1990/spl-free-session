@@ -774,6 +774,138 @@ body:has(.spl-breakout){background:#0A0A0A}
   .spl .spl-cmp-top img{height:28px}
 }
 
+/* ==================== v4 (Dec 3): station wall, data dashboard, compare order, rental headings ==================== */
+.spl .spl-prog-img{aspect-ratio:16/10}
+.spl .spl-prog-img::after{height:34%;background:linear-gradient(180deg,transparent,rgba(17,17,17,.9))}
+
+/* station wall: all stations running at once */
+.spl .spl-wall{display:grid;grid-template-columns:repeat(4,1fr);gap:14px;margin-bottom:110px;position:relative;z-index:1}
+.spl .spl-wall figure{position:relative;aspect-ratio:9/16;overflow:hidden;background:var(--black-3);border:1px solid var(--line)}
+.spl .spl-wall figure:nth-child(even){-webkit-transform:translateY(26px);transform:translateY(26px)}
+.spl .spl-wall video{position:absolute;top:0;left:0;width:100%;height:100%;-o-object-fit:cover;object-fit:cover}
+.spl .spl-wall figure::after{content:"";position:absolute;left:0;right:0;bottom:0;height:36%;background:linear-gradient(180deg,transparent,rgba(10,10,10,.85));pointer-events:none}
+.spl .spl-wall figcaption{position:absolute;left:14px;right:14px;bottom:14px;z-index:2;display:flex;align-items:center;gap:9px;font-family:var(--font-head);font-weight:900;font-size:12.5px;letter-spacing:.08em;text-transform:uppercase;color:#fff}
+.spl .spl-wall figcaption i{width:8px;height:8px;border-radius:50%;background:var(--orange);box-shadow:0 0 0 0 rgba(233,100,3,.7);-webkit-animation:splLive 1.8s infinite;animation:splLive 1.8s infinite;flex-shrink:0}
+.spl .spl-wall figure:nth-child(even) figcaption i{background:var(--mint)}
+@-webkit-keyframes splLive{70%{box-shadow:0 0 0 9px rgba(233,100,3,0)}100%{box-shadow:0 0 0 0 rgba(233,100,3,0)}}
+@keyframes splLive{70%{box-shadow:0 0 0 9px rgba(233,100,3,0)}100%{box-shadow:0 0 0 0 rgba(233,100,3,0)}}
+
+/* data block */
+.spl .spl-data{position:relative;z-index:1;margin-top:110px}
+.spl .spl-data-head{display:grid;grid-template-columns:1fr 1fr;gap:70px;align-items:end;margin-bottom:44px}
+.spl .spl-data-head h3{font-family:var(--font-head);font-weight:900;font-size:clamp(26px,3vw,38px);line-height:1.05;text-transform:uppercase;color:#fff;margin-top:18px}
+.spl .spl-data-head p{font-size:16.5px;color:var(--text-soft);line-height:1.66;margin-top:16px}
+.spl .spl-kpi2{display:grid;grid-template-columns:1fr 1fr;gap:16px}
+.spl .spl-kpi2-col{padding:22px 22px 12px;background:var(--black-3);border:1px solid var(--line);border-top:3px solid var(--orange)}
+.spl .spl-kpi2-col.mint{border-top-color:var(--mint)}
+.spl .spl-kpi2-col h4{font-family:var(--font-head);font-weight:900;font-size:12px;letter-spacing:.18em;text-transform:uppercase;color:var(--orange-3);margin-bottom:6px}
+.spl .spl-kpi2-col.mint h4{color:var(--mint)}
+.spl .spl-kpi2-col ul{list-style:none}
+.spl .spl-kpi2-col li{padding:10px 0;border-top:1px solid var(--line);font-family:var(--font-head);font-weight:800;font-size:13.5px;letter-spacing:.04em;text-transform:uppercase;color:#fff}
+.spl .spl-dash{display:grid;grid-template-columns:1.1fr 1fr 1fr;grid-template-rows:auto auto;gap:16px}
+.spl .spl-dcard{position:relative;background:linear-gradient(160deg,#171717,#101010);border:1px solid var(--line-2);padding:22px 22px 24px;overflow:hidden;box-shadow:0 30px 60px -40px rgba(0,0,0,.9)}
+.spl .spl-dcard.is-player{grid-row:1/3;border-color:rgba(233,100,3,.45);box-shadow:0 30px 70px -40px rgba(233,100,3,.5)}
+.spl .spl-dcard.is-board{grid-column:2/4}
+.spl .spl-dcard-top{display:flex;align-items:center;justify-content:space-between;gap:12px;font-family:var(--font-head);font-weight:900;font-size:11.5px;letter-spacing:.14em;text-transform:uppercase;color:var(--text-soft)}
+.spl .spl-dcard-top span{display:inline-flex;align-items:center;gap:9px}
+.spl .spl-dcard-top em{font-style:normal;padding:5px 9px;border:1px solid var(--line-2);color:var(--text-mute);font-size:10px;letter-spacing:.12em;white-space:nowrap}
+.spl .spl-dcard-top em.good{border-color:var(--mint);color:var(--mint)}
+.spl .spl-dcard-top .live{width:8px;height:8px;border-radius:50%;background:#35D07F;-webkit-animation:splBlink 1.2s infinite;animation:splBlink 1.2s infinite}
+@-webkit-keyframes splBlink{50%{opacity:.25}}@keyframes splBlink{50%{opacity:.25}}
+.spl .spl-dname{margin-top:22px}
+.spl .spl-dname b{display:block;font-family:var(--font-display);font-size:34px;line-height:1;color:#fff;font-weight:400;text-transform:uppercase}
+.spl .spl-dname span{display:block;font-size:13px;color:var(--text-mute);margin-top:8px}
+.spl .spl-radar-wrap{position:relative;width:100%;max-width:300px;margin:44px auto 40px}
+.spl .spl-radar{display:block;width:100%;height:auto;overflow:visible}
+.spl .spl-radar .rg{fill:none;stroke:rgba(255,255,255,.14);stroke-width:1}
+.spl .spl-radar .ax{stroke:rgba(255,255,255,.1);stroke-width:1}
+.spl .spl-radar .val{fill:rgba(233,100,3,.42);stroke:var(--orange-3);stroke-width:2;transform-box:fill-box;-webkit-transform-origin:center;transform-origin:center;-webkit-transform:scale(0);transform:scale(0);-webkit-transition:-webkit-transform 1.4s var(--ease) .3s;transition:transform 1.4s var(--ease) .3s}
+.spl .spl-radar .pt{fill:#fff;opacity:0;-webkit-transition:opacity .5s 1.5s;transition:opacity .5s 1.5s}
+.spl .spl-dash.in .spl-radar .val{-webkit-transform:none;transform:none}
+.spl .spl-dash.in .spl-radar .pt{opacity:1}
+.spl .spl-radar-wrap>span{position:absolute;font-family:var(--font-head);font-weight:800;font-size:11px;letter-spacing:.1em;text-transform:uppercase;color:var(--text-soft);text-align:center;line-height:1.3;white-space:nowrap}
+.spl .spl-radar-wrap>span b{display:block;font-family:var(--font-display);font-weight:400;font-size:20px;color:#fff;letter-spacing:.02em}
+.spl .spl-radar-wrap .ax-t{left:50%;top:-34px;-webkit-transform:translateX(-50%);transform:translateX(-50%)}
+.spl .spl-radar-wrap .ax-b{left:50%;bottom:-36px;-webkit-transform:translateX(-50%);transform:translateX(-50%)}
+.spl .spl-radar-wrap .ax-l{left:-4px;top:50%;-webkit-transform:translate(-22%,-50%);transform:translate(-22%,-50%)}
+.spl .spl-radar-wrap .ax-r{right:-4px;top:50%;-webkit-transform:translate(22%,-50%);transform:translate(22%,-50%)}
+.spl .spl-dstats{display:grid;grid-template-columns:repeat(3,1fr);gap:10px;margin-top:8px}
+.spl .spl-dstats div{padding:14px 10px;background:rgba(255,255,255,.04);border:1px solid var(--line);text-align:center}
+.spl .spl-dstats b{display:block;font-family:var(--font-display);font-weight:400;font-size:24px;color:#fff;line-height:1}
+.spl .spl-dstats span{display:block;font-family:var(--font-head);font-weight:700;font-size:9.5px;letter-spacing:.1em;text-transform:uppercase;color:var(--text-mute);margin-top:8px}
+.spl .spl-dmeta{display:flex;flex-wrap:wrap;gap:8px;margin-top:18px}
+.spl .spl-dmeta span{padding:6px 10px;background:rgba(255,255,255,.05);font-family:var(--font-head);font-weight:800;font-size:10.5px;letter-spacing:.1em;text-transform:uppercase;color:var(--text)}
+.spl .spl-dbig{display:flex;align-items:baseline;gap:10px;margin-top:14px}
+.spl .spl-dbig b{font-family:var(--font-display);font-weight:400;font-size:92px;line-height:.9;color:var(--orange-3)}
+.spl .spl-dbig span{font-family:var(--font-head);font-weight:800;font-size:12px;letter-spacing:.14em;text-transform:uppercase;color:var(--text-soft)}
+.spl .spl-dtime{font-family:var(--font-display);font-size:30px;color:#fff;letter-spacing:.04em;margin-top:8px}
+.spl .spl-dbar{height:6px;background:rgba(255,255,255,.08);margin-top:14px;overflow:hidden}
+.spl .spl-dbar i{display:block;height:100%;width:0;background:#35D07F;-webkit-transition:width 2.2s var(--ease) .4s;transition:width 2.2s var(--ease) .4s}
+.spl .spl-dash.in .spl-dbar i{width:62%}
+.spl .spl-line{display:block;width:100%;height:auto;margin-top:16px;overflow:visible}
+.spl .spl-line .gl{stroke:rgba(255,255,255,.08);stroke-width:1;stroke-dasharray:3 5}
+.spl .spl-line .ln{fill:none;stroke:var(--mint);stroke-width:3;stroke-linecap:round;stroke-dasharray:340;stroke-dashoffset:340;-webkit-transition:stroke-dashoffset 1.8s var(--ease) .4s;transition:stroke-dashoffset 1.8s var(--ease) .4s}
+.spl .spl-line .ar{fill:url(#splLineFill);opacity:0;-webkit-transition:opacity .9s 1.2s;transition:opacity .9s 1.2s}
+.spl .spl-dash.in .spl-line .ln{stroke-dashoffset:0}
+.spl .spl-dash.in .spl-line .ar{opacity:1}
+.spl .spl-line .pt{fill:#101010;stroke:var(--mint);stroke-width:3}
+.spl .spl-line text{fill:#fff;font-family:var(--font-head);font-weight:800;font-size:12px}
+.spl .spl-line text.x{fill:var(--text-mute);font-weight:700;font-size:9.5px;letter-spacing:.08em;text-transform:uppercase}
+.spl .spl-lb-row{display:grid;grid-template-columns:28px 1.6fr 1fr 1fr 22px;gap:10px;align-items:center;padding:11px 0;border-top:1px solid var(--line);font-size:14.5px;color:var(--text)}
+.spl .spl-lb-row.head{border-top:0;margin-top:14px;padding:0 0 8px;font-family:var(--font-head);font-weight:800;font-size:10px;letter-spacing:.12em;text-transform:uppercase;color:var(--text-mute)}
+.spl .spl-lb-row.head b{color:var(--orange-3);font-weight:800}
+.spl .spl-lb-row .r{font-family:var(--font-display);font-size:18px;color:var(--text-soft)}
+.spl .spl-lb-row .n{display:flex;align-items:center;gap:10px;color:#fff;font-weight:700}
+.spl .spl-lb-row .n i{width:26px;height:26px;display:grid;place-items:center;border-radius:50%;background:var(--black);border:1px solid var(--line-2);font-style:normal;font-family:var(--font-head);font-weight:900;font-size:11px;color:var(--text-soft)}
+.spl .spl-lb-row b{font-family:var(--font-display);font-weight:400;font-size:19px;color:#fff}
+.spl .spl-lb-row em{width:10px;height:10px;border-top:2px solid #35D07F;border-right:2px solid #35D07F;-webkit-transform:rotate(0deg);transform:rotate(0deg);justify-self:center}
+.spl .spl-lb-row em.flat{border-color:#E9B93A;-webkit-transform:rotate(45deg);transform:rotate(45deg)}
+.spl .spl-lb-row em.down{border-color:#E5484D;-webkit-transform:rotate(90deg);transform:rotate(90deg)}
+.spl .spl-lb-row.head em{border:0}
+.spl .spl-data-note{font-size:12.5px;color:var(--text-mute);margin-top:16px}
+
+/* rental: big numbered headings, small sub line */
+.spl .spl-ropt-h{font-family:var(--font-display);font-weight:400;font-size:clamp(34px,4vw,54px);line-height:.98;text-transform:uppercase;color:#fff;margin-top:0}
+.spl .spl-ropt-h span{display:block;font-family:var(--font-display);font-weight:400;font-size:clamp(30px,3vw,42px);letter-spacing:.04em;color:var(--orange-3);margin-bottom:8px;line-height:1}
+.spl .spl-ropt-sub{font-family:var(--font-head);font-weight:900;font-size:12.5px;letter-spacing:.2em;text-transform:uppercase;color:var(--mint);margin-top:14px}
+.spl .spl-rvid{margin-bottom:14px;aspect-ratio:16/8;-webkit-clip-path:none;clip-path:none}
+
+@media(max-width:1180px){
+  .spl .spl-vs .spl-cmp.is-spl{order:-2}
+  .spl .spl-vs-mid{order:-1}
+  .spl .spl-dash{grid-template-columns:1fr 1fr}
+  .spl .spl-dcard.is-player{grid-row:auto;grid-column:1/3}
+  .spl .spl-dcard.is-board{grid-column:1/3}
+  .spl .spl-radar-wrap{max-width:260px}
+}
+@media(max-width:980px){
+  .spl .spl-wall{grid-template-columns:1fr 1fr;gap:10px;margin-bottom:64px}
+  .spl .spl-wall figure:nth-child(even){-webkit-transform:none;transform:none}
+  .spl .spl-wall figcaption{font-size:11px;left:10px;right:10px;bottom:10px}
+  .spl .spl-data{margin-top:64px}
+  .spl .spl-data-head{grid-template-columns:1fr;gap:26px;margin-bottom:28px}
+  .spl .spl-dash{grid-template-columns:1fr}
+  .spl .spl-dcard.is-player,.spl .spl-dcard.is-board{grid-column:auto}
+  .spl .spl-kpi2-col{padding:18px 14px 8px}
+  .spl .spl-kpi2-col li{font-size:12px}
+  .spl .spl-radar-wrap{max-width:230px}
+  .spl .spl-rvid{aspect-ratio:16/9}
+}
+
+.spl .spl-prog-img{aspect-ratio:16/11}
+.spl .spl-prog-img img.pos-free{-o-object-position:center 3%;object-position:center 3%}
+.spl .spl-prog-img img.pos-private{-o-object-position:center 38%;object-position:center 38%}
+.spl .spl-prog-img img.pos-iq{-o-object-position:65% center;object-position:65% center}
+.spl .spl-lb-row em{-webkit-transform:rotate(-45deg);transform:rotate(-45deg);margin-top:5px}
+.spl .spl-lb-row em.down{-webkit-transform:rotate(135deg);transform:rotate(135deg);margin-top:-5px}
+.spl .spl-lb-row em.flat{margin-top:0}
+@media(max-width:980px){
+  .spl .spl-prog-img{aspect-ratio:10/9}
+  .spl .spl-prog-img img.pos-free{-o-object-position:center 8%;object-position:center 8%}
+  .spl .spl-prog-img img.pos-private{-o-object-position:center 25%;object-position:center 25%}
+}
+.spl .spl-lb-row.head b{font-family:var(--font-head);font-size:10px;letter-spacing:.12em}
+
 </style></head><body>
 <!-- ==========================================================================
      SOCCER PERFORMANCE LAB / FACILITY RENTAL PAGE (HTML BLOCK)
@@ -816,7 +948,7 @@ body:has(.spl-breakout){background:#0A0A0A}
 
   <!-- ===== RENTAL HERO ===== -->
   <section class="spl-rhero" id="hero">
-    <div class="spl-rhero-bg"><img src="https://wilk1990.github.io/spl-free-session/site/img/rental/field-wide.webp" alt="The indoor turf field and tech lab at Soccer Performance Lab" decoding="async" width="1600" height="1067" fetchpriority="high"></div>
+    <div class="spl-rhero-bg"><img src="https://wilk1990.github.io/spl-free-session/site/img/rental/empty-2.webp" alt="The empty indoor turf at Soccer Performance Lab with balls, mannequins and the Cognicage" decoding="async" width="1920" height="1080" fetchpriority="high"></div>
     <div class="spl-wrap">
       <span class="spl-eyebrow">Facility Rental · Glenwood Landing, Long Island</span>
       <h1 class="spl-display">Rent <span class="spl-o">The Lab.</span></h1>
@@ -825,7 +957,7 @@ body:has(.spl-breakout){background:#0A0A0A}
         <a href="https://bondsports.co/online-rentals/organization/659/portal/804?duration=60&amp;view=list&amp;productId=191369" class="spl-btn spl-btn-primary" data-cta="rental_hero_book"><span class="spl-btn-in">Book Field Rental <span class="spl-arr">→</span></span></a>
         <a href="#inquiry" class="spl-btn spl-btn-dark"><span class="spl-btn-in">Request A Club Rental</span></a>
       </div>
-      <ul class="spl-hero-facts"><li>$175 per hour</li><li>Private indoor 4v4 turf field</li><li>Goals included</li></ul>
+      <ul class="spl-hero-facts"><li>Open field from $150</li><li>Full facility with Tech Lab $450</li><li>Goals included</li></ul>
     </div>
   </section>
 
@@ -834,28 +966,30 @@ body:has(.spl-breakout){background:#0A0A0A}
     <div class="spl-wrap">
       <div class="spl-sec-head spl-reveal">
         <span class="spl-eyebrow">Two Ways To Rent</span>
-        <h2 class="spl-display">Your Session.<br>Our <span class="spl-o">Field.</span></h2>
-        <p>Book the open field online by the hour, or set up a dedicated arrangement for your club or team. Club rentals can add our technology driven training stations.</p>
+        <h2 class="spl-display">Your Session.<br> Our <span class="spl-o">Facility.</span></h2>
+        <p>Rent the open field on its own, or take the whole facility with the Tech Lab and its training stations.</p>
       </div>
       <div class="spl-ropts spl-reveal spl-stagger">
         <article class="spl-ropt is-main">
-          <div class="spl-ropt-n">01 / Open Field Rental</div>
-          <h3>Book The Field By The Hour</h3>
+          <h3 class="spl-ropt-h"><span>01</span>Open Field Rental</h3>
           <p>Field only rental for players, private groups and independent coaches organizing their own training sessions or games. Booked directly online.</p>
-          <div class="spl-rprice"><b>$175</b><span>per hour · available time slots shown on the booking page</span></div>
+          <div class="spl-rprice"><b>$150</b><span>per hour · available time slots shown on the booking page</span></div>
           <div class="spl-rcols">
             <div class="yes"><h4>What is included</h4><ul><li>Private use of the indoor 4v4 soccer field</li><li>Artificial turf</li><li>Soccer goals</li></ul></div>
-            <div class="no"><h4>Not included</h4><ul><li>Soccer equipment (balls, cones, accessories)</li><li>SPL coach or trainer</li><li>Cognitive and interactive training stations</li></ul></div>
+            <div class="no"><h4>Not included</h4><ul><li>Soccer equipment (balls, cones, accessories)</li><li>SPL coach or trainer</li><li>Tech Lab training stations</li></ul></div>
           </div>
           <div class="spl-ropt-foot"><a href="https://bondsports.co/online-rentals/organization/659/portal/804?duration=60&amp;view=list&amp;productId=191369" class="spl-btn spl-btn-primary" data-cta="rental_book"><span class="spl-btn-in">Book Field Rental <span class="spl-arr">→</span></span></a></div>
         </article>
-        <article class="spl-ropt">
-          <div class="spl-ropt-n">02 / Club &amp; Team Rentals</div>
-          <h3>A Home For Your Club</h3>
-          <p>By request only. Designed for soccer clubs, teams and organizations looking for a dedicated indoor training environment. Pricing and availability are set individually based on your requirements, frequency and preferred time slots.</p>
-          <ul class="spl-rlist"><li>One time team rentals</li><li>Recurring weekly rentals</li><li>Seasonal training arrangements</li><li>Customized rental schedules</li></ul>
-          <div class="spl-raddon"><b>Optional add on · SPL Tech Operator / Coach</b><span>Available only for Club &amp; Team Rentals. An SPL Tech Operator or Coach runs the interactive and cognitive training stations throughout your rental. By request, at additional pricing.</span></div>
-          <div class="spl-ropt-foot"><a href="#inquiry" class="spl-btn spl-btn-dark"><span class="spl-btn-in">Request A Club Rental <span class="spl-arr">→</span></span></a></div>
+        <article class="spl-ropt is-main">
+          <h3 class="spl-ropt-h"><span>02</span>Full Facility Rental</h3>
+          <div class="spl-ropt-sub">Open Field + Tech Lab</div>
+          <p>The whole facility for your team or group: the 4v4 turf field plus the Tech Lab with its training stations.</p>
+          <div class="spl-rprice"><b>$450</b><span>per hour · open field and Tech Lab together</span></div>
+          <div class="spl-rcols">
+            <div class="yes"><h4>What is included</h4><ul><li>Private use of the indoor 4v4 soccer field</li><li>Tech Lab: Multiskill, Shooting, Scanning Station, Cognicage, Speed Agility Quickness</li><li>Artificial turf and soccer goals</li></ul></div>
+            <div class="yes"><h4>Optional add on</h4><ul><li>SPL Tech Operator or Coach to run the interactive and cognitive stations, by request</li></ul></div>
+          </div>
+          <div class="spl-ropt-foot"><a href="#inquiry" class="spl-btn spl-btn-primary" data-cta="rental_full"><span class="spl-btn-in">Request Full Facility Rental <span class="spl-arr">→</span></span></a></div>
         </article>
       </div>
     </div>
@@ -877,7 +1011,7 @@ body:has(.spl-breakout){background:#0A0A0A}
               <line class="i" x1="60" y1="255" x2="480" y2="255"/><line class="i" x1="350" y1="255" x2="350" y2="580"/><line class="i" x1="60" y1="480" x2="350" y2="480"/>
               <circle class="i" cx="415" cy="345" r="50"/><circle class="i" cx="415" cy="480" r="50"/>
               <rect class="i" x="480" y="320" width="46" height="100"/><rect class="i" x="1042" y="320" width="46" height="100"/><line class="i" x1="784" y1="160" x2="784" y2="580" stroke-dasharray="5 8"/>
-              <text x="605" y="116">Seating Area</text><text class="s" x="150" y="116">Stairs</text><text class="s" x="295" y="116">Bath</text><text class="s" x="974" y="116">Entrance</text>
+              <text x="605" y="116">Seating Area</text>
               <text x="270" y="213">Multiskill Station</text><text x="205" y="372">Shooting Station</text><text class="s" x="205" y="536">Speed · Agility · Quickness</text>
               <text class="s" x="415" y="342">Scanning</text><text class="s" x="415" y="358">Station</text><text class="s" x="415" y="484">Cognicage</text>
               <text class="o" x="784" y="290">4v4 Training Field</text><text class="s" x="784" y="312">Indoor turf · 40 x 55 ft</text>
@@ -906,16 +1040,20 @@ body:has(.spl-breakout){background:#0A0A0A}
     <div class="spl-wrap">
       <div class="spl-sec-head spl-reveal">
         <span class="spl-eyebrow">The Space</span>
-        <h2 class="spl-display">See It Before<br>You <span class="spl-o">Book It.</span></h2>
+        <h2 class="spl-display">See It Before<br> You <span class="spl-o">Book It.</span></h2>
+      </div>
+      <div class="spl-facvid-frame spl-rvid spl-reveal">
+        <video class="spl-autovid" muted playsinline loop preload="none" poster="https://wilk1990.github.io/spl-free-session/site/video/facility2-poster.jpg" data-src="https://wilk1990.github.io/spl-free-session/site/video/facility2.mp4" aria-label="Video tour of the empty Soccer Performance Lab facility"></video>
+        <span class="spl-reel-chip"><i></i>Facility tour · 1 Shore Rd, Glenwood Landing</span>
       </div>
       <div class="spl-rgal spl-reveal">
-        <figure class="w2 h2"><img src="https://wilk1990.github.io/spl-free-session/site/img/rental/field-play.webp" alt="Players in a small sided game on the indoor turf field" loading="lazy" decoding="async" width="1600" height="1067"></figure>
-        <figure class="h2"><img src="https://wilk1990.github.io/spl-free-session/site/img/rental/p3.webp" alt="A player dribbling on the indoor turf" loading="lazy" decoding="async" width="1098" height="1600"></figure>
-        <figure><img src="https://wilk1990.github.io/spl-free-session/site/img/rental/arena.webp" alt="Players training inside the rebound arena" loading="lazy" decoding="async" width="1600" height="1067"></figure>
-        <figure><img src="https://wilk1990.github.io/spl-free-session/site/img/rental/p2.webp" alt="A player reacting to wall mounted reaction lights" loading="lazy" decoding="async" width="1099" height="1600"></figure>
-        <figure class="w2"><img src="https://wilk1990.github.io/spl-free-session/site/img/rental/field-wide.webp" alt="Wide view of the facility with shooting area, scanning station and Cognicage" loading="lazy" decoding="async" width="1600" height="1067"></figure>
-        <figure><img src="https://wilk1990.github.io/spl-free-session/site/img/rental/p5.webp" alt="A young player striking the ball on the field" loading="lazy" decoding="async" width="1101" height="1600"></figure>
-        <figure><img src="https://wilk1990.github.io/spl-free-session/site/img/rental/p1.webp" alt="Players waiting their turn at a training station" loading="lazy" decoding="async" width="1106" height="1600"></figure>
+        <figure class="w2 h2"><img src="https://wilk1990.github.io/spl-free-session/site/img/rental/empty-2.webp" alt="Empty indoor turf with balls, mannequins and the Cognicage" loading="lazy" decoding="async" width="1920" height="1080"></figure>
+        <figure class="w2"><img src="https://wilk1990.github.io/spl-free-session/site/img/rental/empty-1.webp" alt="The Cognicage dome" loading="lazy" decoding="async" width="1920" height="1080"></figure>
+        <figure><img src="https://wilk1990.github.io/spl-free-session/site/img/rental/empty-3.webp" alt="Numbered target wall" loading="lazy" decoding="async" width="1920" height="1080"></figure>
+        <figure><img src="https://wilk1990.github.io/spl-free-session/site/img/rental/empty-4.webp" alt="Poles and rebound boards on the turf" loading="lazy" decoding="async" width="1280" height="1080"></figure>
+        <figure><img src="https://wilk1990.github.io/spl-free-session/site/img/rental/empty-6.webp" alt="Cognicage station banner" loading="lazy" decoding="async" width="1920" height="1080"></figure>
+        <figure class="w2"><img src="https://wilk1990.github.io/spl-free-session/site/img/rental/empty-7.webp" alt="Shooting station banner" loading="lazy" decoding="async" width="1920" height="1080"></figure>
+        <figure><img src="https://wilk1990.github.io/spl-free-session/site/img/rental/empty-5.webp" alt="Training mannequins and equipment" loading="lazy" decoding="async" width="1920" height="1080"></figure>
       </div>
     </div>
   </section>
@@ -925,9 +1063,9 @@ body:has(.spl-breakout){background:#0A0A0A}
     <div class="spl-wrap">
       <div class="spl-rform-grid">
         <div class="spl-reveal-l">
-          <span class="spl-eyebrow">03 / Club Rental Inquiry</span>
-          <h2 class="spl-display" style="font-size:clamp(36px,4.4vw,60px);color:#fff;margin-top:18px">Tell Us What<br>Your Club <span class="spl-o">Needs.</span></h2>
-          <p style="font-size:17px;color:var(--text-soft);margin-top:20px;line-height:1.65">Send us the basics and we come back with availability and pricing for your schedule. Just need the field for an hour? Skip the form and book online.</p>
+          <h2 class="spl-ropt-h"><span>03</span>Team / Club Rental Inquiry</h2>
+          <p style="font-size:17px;color:var(--text-soft);margin-top:20px;line-height:1.65">For soccer clubs, teams and organizations that want a dedicated indoor training environment. Pricing and availability depend on your requirements, frequency and preferred time slots.</p>
+          <ul class="spl-rlist"><li>One time team rentals</li><li>Recurring weekly rentals</li><li>Seasonal training arrangements</li><li>Customized rental schedules</li></ul>
           <a href="https://bondsports.co/online-rentals/organization/659/portal/804?duration=60&amp;view=list&amp;productId=191369" class="spl-btn spl-btn-dark" style="margin-top:26px" data-cta="rental_form_book"><span class="spl-btn-in">Book Field Rental Online <span class="spl-arr">→</span></span></a>
         </div>
         <form class="spl-rform spl-reveal-r" id="splRentalForm" novalidate>
@@ -938,6 +1076,7 @@ body:has(.spl-breakout){background:#0A0A0A}
           <label>Age group<input name="age" data-label="Age group" placeholder="e.g. U12"></label>
           <label>Number of players<input name="players" data-label="Number of players" type="number" min="1" inputmode="numeric"></label>
           <label class="full">Preferred days &amp; times<input name="times" data-label="Preferred days and times" placeholder="e.g. Tuesdays and Thursdays after 6 PM"></label>
+          <label>Rental type<select name="type" data-label="Rental type"><option>Open Field</option><option>Full Facility (Open Field + Tech Lab)</option></select></label>
           <label>Rental frequency<select name="frequency" data-label="Rental frequency"><option>One time</option><option>Weekly</option><option>Other</option></select></label>
           <label>SPL Tech Operator / Coach<select name="operator" data-label="Interested in SPL Tech Operator / Coach"><option>No</option><option>Yes</option></select></label>
           <label class="full">Additional information<textarea name="info" data-label="Additional information"></textarea></label>
@@ -974,7 +1113,7 @@ body:has(.spl-breakout){background:#0A0A0A}
         </div>
         <div class="spl-ft-col">
           <h5>Visit Us</h5>
-          <p class="spl-ft-loc">1 Shore Rd<br>Glenwood Landing, NY 11547<br><a href="https://www.google.com/maps/place/1+Shore+Rd,+Glenwood+Landing,+NY+11547" target="_blank" rel="noopener">Get directions</a><br><a href="mailto:info@soccerperformancelabinc.com">info@soccerperformancelabinc.com</a></p>
+          <p class="spl-ft-loc">1 Shore Rd<br> Glenwood Landing, NY 11547<br> <a href="https://www.google.com/maps/place/1+Shore+Rd,+Glenwood+Landing,+NY+11547" target="_blank" rel="noopener">Get directions</a><br> <a href="mailto:info@soccerperformancelabinc.com">info@soccerperformancelabinc.com</a></p>
         </div>
       </div>
       <div class="spl-ft-bottom">
@@ -986,7 +1125,7 @@ body:has(.spl-breakout){background:#0A0A0A}
 
   <!-- ===== STICKY MOBILE CTA ===== -->
   <div class="spl-sticky" id="splSticky">
-    <div class="spl-sticky-txt"><b>Open Field Rental</b><span>$175 per hour · book online</span></div>
+    <div class="spl-sticky-txt"><b>Open Field Rental</b><span>From $150 · book online</span></div>
     <a href="https://bondsports.co/online-rentals/organization/659/portal/804?duration=60&amp;view=list&amp;productId=191369" class="spl-btn spl-btn-primary" data-cta="rental_sticky"><span class="spl-btn-in">Book Field</span></a>
   </div>
 
