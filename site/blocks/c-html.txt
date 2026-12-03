@@ -61,7 +61,7 @@
           </div>
           <ul class="spl-hero-facts">
             <li>Free for new players, ages 8 to 18</li>
-            <li>Saturdays at 10 AM</li>
+            <li>Saturdays at 10 AM and 11 AM</li>
             <li>Parents welcome to watch</li>
           </ul>
         </div>
@@ -74,12 +74,12 @@
     <div class="spl-wrap">
       <div class="spl-ped-head"><span class="spl-trust-lab">Where our coaches earned their stripes</span></div>
       <div class="spl-ped-grid">
-        <div class="spl-ped-item"><span class="spl-ped-logo" aria-hidden="true">BL</span><span class="spl-ped-txt"><b>German Bundesliga</b><small>Former pro player</small></span></div>
-        <div class="spl-ped-item"><span class="spl-ped-logo" aria-hidden="true">RB</span><span class="spl-ped-txt"><b>New York Red Bulls</b><small>Coach education, pre academy</small></span></div>
-        <div class="spl-ped-item"><span class="spl-ped-logo" aria-hidden="true">MN</span><span class="spl-ped-txt"><b>MLS NEXT</b><small>Head coach</small></span></div>
-        <div class="spl-ped-item"><span class="spl-ped-logo" aria-hidden="true">D1</span><span class="spl-ped-txt"><b>NCAA Division 1</b><small>Players and performance staff</small></span></div>
-        <div class="spl-ped-item"><span class="spl-ped-logo" aria-hidden="true">A</span><span class="spl-ped-txt"><b>USSF A · UEFA B</b><small>Coaching licenses</small></span></div>
-        <div class="spl-ped-item"><span class="spl-ped-logo" aria-hidden="true">CS</span><span class="spl-ped-txt"><b>NSCA CSCS</b><small>Certified strength coach</small></span></div>
+        <div class="spl-ped-item"><span class="spl-ped-logo has-img"><img src="https://wilk1990.github.io/spl-free-session/site/img/logos/bundesliga.svg" alt="Bundesliga logo" loading="lazy" decoding="async"></span><span class="spl-ped-txt"><b>German Bundesliga</b><small>Former pro player</small></span></div>
+        <div class="spl-ped-item"><span class="spl-ped-logo has-img"><img src="https://wilk1990.github.io/spl-free-session/site/img/logos/nyrb.svg" alt="New York Red Bulls logo" loading="lazy" decoding="async"></span><span class="spl-ped-txt"><b>New York Red Bulls</b><small>Coach education, pre academy</small></span></div>
+        <div class="spl-ped-item"><span class="spl-ped-logo has-img"><img src="https://wilk1990.github.io/spl-free-session/site/img/logos/mlsnext.png" alt="MLS NEXT logo" loading="lazy" decoding="async"></span><span class="spl-ped-txt"><b>MLS NEXT</b><small>Head coach</small></span></div>
+        <div class="spl-ped-item"><span class="spl-ped-logo has-img"><img src="https://wilk1990.github.io/spl-free-session/site/img/logos/ncaa.svg" alt="NCAA logo" loading="lazy" decoding="async"></span><span class="spl-ped-txt"><b>NCAA Division 1</b><small>Players and performance staff</small></span></div>
+        <div class="spl-ped-item"><span class="spl-ped-logo has-img"><img src="https://wilk1990.github.io/spl-free-session/site/img/logos/ussf.svg" alt="U.S. Soccer logo" loading="lazy" decoding="async"><img src="https://wilk1990.github.io/spl-free-session/site/img/logos/uefa.svg" alt="UEFA logo" loading="lazy" decoding="async"></span><span class="spl-ped-txt"><b>USSF A · UEFA B</b><small>Coaching licenses</small></span></div>
+        <div class="spl-ped-item"><span class="spl-ped-logo is-word" aria-hidden="true">NSCA</span><span class="spl-ped-txt"><b>NSCA CSCS</b><small>Certified strength coach</small></span></div>
       </div>
     </div>
   </div>
@@ -104,7 +104,7 @@
             <div class="spl-prog-meta">
               <span><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 2"/></svg>60 min</span>
               <span><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round"><circle cx="12" cy="8" r="4"/><path d="M4 21c0-4 4-6 8-6s8 2 8 6"/></svg>Ages 8 to 18</span>
-              <span><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round"><rect x="3" y="5" width="18" height="16" rx="2"/><path d="M3 10h18M8 3v4M16 3v4"/></svg>Saturdays 10 AM</span>
+              <span><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round"><rect x="3" y="5" width="18" height="16" rx="2"/><path d="M3 10h18M8 3v4M16 3v4"/></svg>Saturdays 10 AM + 11 AM</span>
             </div>
             <p>A full session in the lab for players who have never trained with us. Your player gets a baseline benchmark, real coaching and the whole SPL experience. Afterwards a coach recommends the right program. No commitment.</p>
             <ul>
@@ -578,7 +578,7 @@
           <div class="spl-faq-item"><button class="spl-faq-q" type="button" aria-expanded="false">My child already trains 3 times a week with their club. How often should they come?<span class="spl-faq-ico" aria-hidden="true"></span></button><div class="spl-faq-a"><p>Most players train with us <b>1 to 3 times per week</b>. Even once a week doubles the quality touches your child gets. Many competitive and club players use SPL as individual development next to team training. Sessions run weekday evenings and Saturday mornings so they fit around the club schedule.</p></div></div>
           <div class="spl-faq-item"><button class="spl-faq-q" type="button" aria-expanded="false">Does my child need to be an elite player? Do you group by level?<span class="spl-faq-ico" aria-hidden="true"></span></button><div class="spl-faq-a"><p>No. We train boys and girls from beginners to academy level players. Groups are sorted by age and level, so nobody is thrown in over their head. Some soccer experience is recommended for the Soccer IQ Lab. Little Ballers is built for ages 5 to 8.</p></div></div>
           <div class="spl-faq-item"><button class="spl-faq-q" type="button" aria-expanded="false">How do you measure progress, and do parents get to see it?<span class="spl-faq-ico" aria-hidden="true"></span></button><div class="spl-faq-a"><p>Professional sports technology tracks speed, agility, reaction time, scanning, first touch and both foot passing during sessions. We do not wait weeks for a test day. Coaches go through the numbers with your player during training and again after every session, and explain what they mean and what comes next.</p></div></div>
-          <div class="spl-faq-item"><button class="spl-faq-q" type="button" aria-expanded="false">How does the free trial session work?<span class="spl-faq-ico" aria-hidden="true"></span></button><div class="spl-faq-a"><p>The free trial is for players ages 8 to 18 who have never trained at SPL. Sessions run <b>Saturdays at 10 AM</b>. Book through our Bond Sports page, create a parent account, pick a date and enter the code <b>FREESESSION</b> at checkout so the session is free. One free session per player. Afterwards a coach recommends the right program.</p></div></div>
+          <div class="spl-faq-item"><button class="spl-faq-q" type="button" aria-expanded="false">How does the free trial session work?<span class="spl-faq-ico" aria-hidden="true"></span></button><div class="spl-faq-a"><p>The free trial is for players ages 8 to 18 who have never trained at SPL. Sessions run <b>Saturdays at 10 AM and 11 AM</b>. Book through our Bond Sports page, create a parent account, pick a date and enter the code <b>FREESESSION</b> at checkout so the session is free. One free session per player. Afterwards a coach recommends the right program.</p></div></div>
           <div class="spl-faq-item"><button class="spl-faq-q" type="button" aria-expanded="false">What should my child bring?<span class="spl-faq-ico" aria-hidden="true"></span></button><div class="spl-faq-a"><p>Indoor soccer shoes or turf cleats (no outdoor cleats), comfortable training clothes and a water bottle. Shin guards are optional. Please arrive 5 minutes early so the coach can get your player set up.</p></div></div>
           <div class="spl-faq-item"><button class="spl-faq-q" type="button" aria-expanded="false">Can I watch the session?<span class="spl-faq-ico" aria-hidden="true"></span></button><div class="spl-faq-a"><p>Yes. Parents are welcome to watch from the lounge. We are at 1 Shore Rd, Glenwood Landing, NY 11547, with free parking on site.</p></div></div>
         </div>
@@ -599,7 +599,7 @@
           <a href="https://bondsports.co/activity/programs/CO_ED-youth-SOCCER/17135" class="spl-btn spl-btn-dark"><span class="spl-btn-in">Already Trained With Us? Book Here</span></a>
         </div>
         <div class="spl-cta-meta">
-          <span><i></i>Ages 8 to 18</span><span><i></i>Saturdays 10 AM</span><span><i></i>Code FREESESSION</span><span><i></i>Glenwood Landing, NY</span>
+          <span><i></i>Ages 8 to 18</span><span><i></i>Saturdays 10 AM + 11 AM</span><span><i></i>Code FREESESSION</span><span><i></i>Glenwood Landing, NY</span>
         </div>
       </div>
     </div>
@@ -643,7 +643,7 @@
 
   <!-- ===== STICKY MOBILE CTA ===== -->
   <div class="spl-sticky" id="splSticky">
-    <div class="spl-sticky-txt"><b>Free Trial Session</b><span>Ages 8 to 18 · Saturdays 10 AM</span></div>
+    <div class="spl-sticky-txt"><b>Free Trial Session</b><span>Ages 8 to 18 · Sat 10 AM + 11 AM</span></div>
     <a href="https://bondsports.co/activity/programs/CO_ED-youth-SOCCER/17220" class="spl-btn spl-btn-primary"><span class="spl-btn-in">Book Free</span></a>
   </div>
 
