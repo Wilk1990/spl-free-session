@@ -74,11 +74,11 @@
         <article class="spl-ropt is-main">
           <h3 class="spl-ropt-h"><span>02</span>Full Facility Rental</h3>
           <div class="spl-ropt-sub">Open Field + Tech Lab</div>
-          <p>The whole facility for your team or group: the 4v4 turf field plus the Tech Lab with its training stations.</p>
+          <p>The whole facility for your team or group: the 4v4 turf field plus the Tech Lab with its training stations, run by an SPL coach.</p>
           <div class="spl-rprice"><b>$450</b><span>per hour · open field and Tech Lab together</span></div>
           <div class="spl-rcols">
-            <div class="yes"><h4>What is included</h4><ul><li>Private use of the indoor 4v4 soccer field</li><li>Tech Lab: Multiskill, Shooting, Scanning Station, Cognicage, Speed Agility Quickness</li><li>Artificial turf and soccer goals</li></ul></div>
-            <div class="yes"><h4>Optional add on</h4><ul><li>SPL Tech Operator or Coach to run the interactive and cognitive stations, by request</li></ul></div>
+            <div class="yes"><h4>What is included</h4><ul><li>Private use of the indoor 4v4 soccer field</li><li>Artificial turf and soccer goals</li></ul></div>
+            <div class="yes"><h4>Also included</h4><ul><li>Tech Lab: Multiskill, Shooting, Scanning Station, Cognicage, Speed Agility Quickness</li><li>SPL Tech Operator / Coach who runs the interactive and cognitive stations</li></ul></div>
           </div>
           <div class="spl-ropt-foot"><a href="#inquiry" class="spl-btn spl-btn-primary" data-cta="rental_full"><span class="spl-btn-in">Request Full Facility Rental <span class="spl-arr">→</span></span></a></div>
         </article>
@@ -169,7 +169,6 @@
           <label class="full">Preferred days &amp; times<input name="times" data-label="Preferred days and times" placeholder="e.g. Tuesdays and Thursdays after 6 PM"></label>
           <label>Rental type<select name="type" data-label="Rental type"><option>Open Field</option><option>Full Facility (Open Field + Tech Lab)</option></select></label>
           <label>Rental frequency<select name="frequency" data-label="Rental frequency"><option>One time</option><option>Weekly</option><option>Other</option></select></label>
-          <label>SPL Tech Operator / Coach<select name="operator" data-label="Interested in SPL Tech Operator / Coach"><option>No</option><option>Yes</option></select></label>
           <label class="full">Additional information<textarea name="info" data-label="Additional information"></textarea></label>
           <button type="submit" class="spl-btn spl-btn-primary full"><span class="spl-btn-in">Submit Rental Inquiry <span class="spl-arr">→</span></span></button>
           <p class="spl-rform-note full" id="splRentalOk" hidden>Your email app should open with the inquiry filled in. If it does not, write to info@soccerperformancelabinc.com.</p>

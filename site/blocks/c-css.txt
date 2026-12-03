@@ -895,3 +895,10 @@ body:has(.spl-breakout){background:#0A0A0A}
   .spl .spl-prog-img img.pos-private{-o-object-position:center 25%;object-position:center 25%}
 }
 .spl .spl-lb-row.head b{font-family:var(--font-head);font-size:10px;letter-spacing:.12em}
+
+/* v5 rental not included in red */
+.spl .spl-rcols .no h4{color:#FF6B6B}
+.spl .spl-rcols .no li{color:#FF9C9C}
+.spl .spl-rcols .no li::before,.spl .spl-rcols .no li::after{content:"";position:absolute;left:0;top:9px;width:13px;height:2.5px;border-radius:2px;background:#FF4D4D}
+.spl .spl-rcols .no li::before{-webkit-transform:rotate(45deg);transform:rotate(45deg)}
+.spl .spl-rcols .no li::after{-webkit-transform:rotate(-45deg);transform:rotate(-45deg)}
