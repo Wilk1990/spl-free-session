@@ -48,7 +48,6 @@
         <a href="https://bondsports.co/online-rentals/organization/659/portal/804?duration=60&amp;view=list&amp;productId=191369" class="spl-btn spl-btn-primary" data-cta="rental_hero_book"><span class="spl-btn-in">Book Field Rental <span class="spl-arr">→</span></span></a>
         <a href="#inquiry" class="spl-btn spl-btn-dark"><span class="spl-btn-in">Request A Club Rental</span></a>
       </div>
-      <ul class="spl-hero-facts"><li>Open field from $150</li><li>Full facility with Tech Lab $450</li><li>Goals included</li></ul>
     </div>
   </section>
 
