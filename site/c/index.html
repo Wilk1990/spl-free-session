@@ -1021,6 +1021,20 @@ body:has(.spl-breakout){background:#0A0A0A}
   .spl .spl-cguide div{grid-template-columns:1fr;gap:6px}
 }
 
+/* v8 (Dec 7): Athletic Performance packs as clear rows, two buttons in rental section 03 */
+.spl .spl-prog-price .pp-unit{font-family:var(--font-head);font-weight:900;font-size:17px;letter-spacing:.06em;text-transform:uppercase;color:#fff}
+.spl .spl-packs{display:grid;grid-template-columns:1fr 1fr;gap:10px;margin-top:14px}
+.spl .spl-packs div{display:flex;align-items:baseline;gap:10px;padding:12px 14px;background:var(--black);border:1px solid var(--line-2)}
+.spl .spl-packs b{font-family:var(--font-display);font-weight:400;font-size:26px;line-height:1;color:#fff}
+.spl .spl-packs span{font-family:var(--font-head);font-weight:800;font-size:12px;letter-spacing:.08em;text-transform:uppercase;color:var(--text-soft);white-space:nowrap}
+.spl .spl-rbtns{display:flex;flex-wrap:wrap;gap:12px;margin-top:26px}
+@media(max-width:600px){
+  .spl .spl-packs{grid-template-columns:1fr;gap:8px}
+  .spl .spl-packs b{min-width:84px}
+  .spl .spl-rbtns{flex-direction:column}
+  .spl .spl-rbtns .spl-btn{width:100%}
+}
+
 </style></head><body>
 <!-- ==========================================================================
      SOCCER PERFORMANCE LAB / MAIN SITE (HTML BLOCK)
@@ -1195,7 +1209,8 @@ body:has(.spl-breakout){background:#0A0A0A}
               <li>Soccer specific movement and athletic development</li>
               <li>Small groups for individualized attention</li>
             </ul>
-            <div class="spl-prog-price"><span class="pp-pre">Starting at</span><span class="pp-big">$300</span><span class="pp-small">5 sessions · 10 sessions $550 · 20 sessions $1,000</span></div>
+            <div class="spl-prog-price"><span class="pp-big">$300</span><span class="pp-unit">5 Sessions</span></div>
+            <div class="spl-packs"><div><b>$550</b><span>10 Sessions</span></div><div><b>$1,000</b><span>20 Sessions</span></div></div>
             <div class="spl-prog-foot">
               <a href="https://bondsports.co/./activity/programs/CO_ED-youth-SOCCER/17135/season/Athletic%20Performance%202012-2015/152190" class="spl-btn spl-btn-dark" data-cta="athletic_book"><span class="spl-btn-in">View Schedule &amp; Book <span class="spl-arr">→</span></span></a>
             </div>

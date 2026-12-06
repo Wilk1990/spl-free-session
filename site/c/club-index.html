@@ -1021,6 +1021,20 @@ body:has(.spl-breakout){background:#0A0A0A}
   .spl .spl-cguide div{grid-template-columns:1fr;gap:6px}
 }
 
+/* v8 (Dec 7): Athletic Performance packs as clear rows, two buttons in rental section 03 */
+.spl .spl-prog-price .pp-unit{font-family:var(--font-head);font-weight:900;font-size:17px;letter-spacing:.06em;text-transform:uppercase;color:#fff}
+.spl .spl-packs{display:grid;grid-template-columns:1fr 1fr;gap:10px;margin-top:14px}
+.spl .spl-packs div{display:flex;align-items:baseline;gap:10px;padding:12px 14px;background:var(--black);border:1px solid var(--line-2)}
+.spl .spl-packs b{font-family:var(--font-display);font-weight:400;font-size:26px;line-height:1;color:#fff}
+.spl .spl-packs span{font-family:var(--font-head);font-weight:800;font-size:12px;letter-spacing:.08em;text-transform:uppercase;color:var(--text-soft);white-space:nowrap}
+.spl .spl-rbtns{display:flex;flex-wrap:wrap;gap:12px;margin-top:26px}
+@media(max-width:600px){
+  .spl .spl-packs{grid-template-columns:1fr;gap:8px}
+  .spl .spl-packs b{min-width:84px}
+  .spl .spl-rbtns{flex-direction:column}
+  .spl .spl-rbtns .spl-btn{width:100%}
+}
+
 </style></head><body>
 <!-- ==========================================================================
      SOCCER PERFORMANCE LAB / CLUB RENTAL PAGE /clubrental (HTML BLOCK)

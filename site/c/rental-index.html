@@ -1021,6 +1021,20 @@ body:has(.spl-breakout){background:#0A0A0A}
   .spl .spl-cguide div{grid-template-columns:1fr;gap:6px}
 }
 
+/* v8 (Dec 7): Athletic Performance packs as clear rows, two buttons in rental section 03 */
+.spl .spl-prog-price .pp-unit{font-family:var(--font-head);font-weight:900;font-size:17px;letter-spacing:.06em;text-transform:uppercase;color:#fff}
+.spl .spl-packs{display:grid;grid-template-columns:1fr 1fr;gap:10px;margin-top:14px}
+.spl .spl-packs div{display:flex;align-items:baseline;gap:10px;padding:12px 14px;background:var(--black);border:1px solid var(--line-2)}
+.spl .spl-packs b{font-family:var(--font-display);font-weight:400;font-size:26px;line-height:1;color:#fff}
+.spl .spl-packs span{font-family:var(--font-head);font-weight:800;font-size:12px;letter-spacing:.08em;text-transform:uppercase;color:var(--text-soft);white-space:nowrap}
+.spl .spl-rbtns{display:flex;flex-wrap:wrap;gap:12px;margin-top:26px}
+@media(max-width:600px){
+  .spl .spl-packs{grid-template-columns:1fr;gap:8px}
+  .spl .spl-packs b{min-width:84px}
+  .spl .spl-rbtns{flex-direction:column}
+  .spl .spl-rbtns .spl-btn{width:100%}
+}
+
 </style></head><body>
 <!-- ==========================================================================
      SOCCER PERFORMANCE LAB / FACILITY RENTAL PAGE (HTML BLOCK)
@@ -1180,7 +1194,10 @@ body:has(.spl-breakout){background:#0A0A0A}
           <h2 class="spl-ropt-h"><span>03</span>Team / Club Rental Inquiry</h2>
           <p style="font-size:17px;color:var(--text-soft);margin-top:20px;line-height:1.65">For soccer clubs, teams and organizations that want a dedicated indoor training environment. Pricing and availability depend on your requirements, frequency and preferred time slots.</p>
           <ul class="spl-rlist"><li>One time team rentals</li><li>Recurring weekly rentals</li><li>Seasonal training arrangements</li><li>Customized rental schedules</li></ul>
-          <a href="https://bondsports.co/online-rentals/organization/659/portal/804?duration=60&amp;view=list&amp;productId=191369" class="spl-btn spl-btn-dark" style="margin-top:26px" data-cta="rental_form_book"><span class="spl-btn-in">Book Field Rental Online <span class="spl-arr">→</span></span></a>
+          <div class="spl-rbtns">
+            <a href="/clubrental" class="spl-btn spl-btn-primary" data-cta="rental_to_club"><span class="spl-btn-in">Club Rental Options <span class="spl-arr">→</span></span></a>
+            <a href="https://bondsports.co/online-rentals/organization/659/portal/804?duration=60&amp;view=list&amp;productId=191369" class="spl-btn spl-btn-dark" data-cta="rental_form_book"><span class="spl-btn-in">Book Field Rental Online <span class="spl-arr">→</span></span></a>
+          </div>
         </div>
         <form class="spl-rform spl-reveal-r" id="splRentalForm" novalidate>
           <label>Full name<input name="name" data-label="Full name" autocomplete="name" required></label>

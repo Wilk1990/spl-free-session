@@ -171,7 +171,8 @@
               <li>Soccer specific movement and athletic development</li>
               <li>Small groups for individualized attention</li>
             </ul>
-            <div class="spl-prog-price"><span class="pp-pre">Starting at</span><span class="pp-big">$300</span><span class="pp-small">5 sessions · 10 sessions $550 · 20 sessions $1,000</span></div>
+            <div class="spl-prog-price"><span class="pp-big">$300</span><span class="pp-unit">5 Sessions</span></div>
+            <div class="spl-packs"><div><b>$550</b><span>10 Sessions</span></div><div><b>$1,000</b><span>20 Sessions</span></div></div>
             <div class="spl-prog-foot">
               <a href="https://bondsports.co/./activity/programs/CO_ED-youth-SOCCER/17135/season/Athletic%20Performance%202012-2015/152190" class="spl-btn spl-btn-dark" data-cta="athletic_book"><span class="spl-btn-in">View Schedule &amp; Book <span class="spl-arr">→</span></span></a>
             </div>
