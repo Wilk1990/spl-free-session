@@ -54,14 +54,14 @@
             <span><b>4.9</b> from 40 Google reviews</span>
           </div>
           <h1 class="spl-display">Developing<br> The Modern <span class="spl-o">Player.</span></h1>
-          <p class="spl-hero-sub"><b>Youth soccer training for ages 5 to 18 on Long Island, New York.</b> 5 players per coach, 1,500+ touches per session, and numbers you see after every single one.</p>
+          <p class="spl-hero-sub"><b>Youth soccer training for ages 6 to 18 on Long Island, New York.</b> 5 players per coach, 1,500+ touches per session, and numbers you see after every single one.</p>
           <div class="spl-hero-cta">
             <a href="https://bondsports.co/activity/programs/CO_ED-youth-SOCCER/17220" class="spl-btn spl-btn-primary" data-cta="hero_free"><span class="spl-btn-in">Book A Free Trial Session <span class="spl-arr">→</span></span></a>
             <a href="#programs" class="spl-btn spl-btn-dark"><span class="spl-btn-in">See Programs &amp; Prices</span></a>
           </div>
           <ul class="spl-hero-facts">
-            <li>Free for new players, ages 8 to 18</li>
-            <li>Saturdays at 10 AM and 11 AM</li>
+            <li>Free for new players</li>
+            <li>Every Saturday, 2 slots: 10 AM and 11 AM</li>
             <li>Parents welcome to watch</li>
           </ul>
         </div>
@@ -89,12 +89,12 @@
     <div class="spl-wrap">
       <div class="spl-sec-head spl-reveal">
         <span class="spl-eyebrow">Programs</span>
-        <h2 class="spl-display">Pick Your Program.<br> Ages <span class="spl-o">5 To 18.</span></h2>
-        <p>Four ways to train at SPL. Prices are right here, booking takes a few taps. New to us? Start with the free trial.</p>
+        <h2 class="spl-display">Pick Your Program.<br> Ages <span class="spl-o">6 To 18.</span></h2>
+        <p>Five ways to train at SPL. Prices are right here, booking takes a few taps. New to us? Start with the free trial.</p>
       </div>
       <div class="spl-prog-grid spl-reveal spl-stagger">
 
-        <article class="spl-prog is-free">
+        <article class="spl-prog is-free is-wide">
           <div class="spl-prog-img">
             <img src="https://wilk1990.github.io/spl-free-session/assets/img/coach-kids-810.webp" alt="A Soccer Performance Lab coach giving feedback to a group of young players" loading="lazy" decoding="async" width="810" height="1215" class="pos-free">
             <span class="spl-prog-tag mint">Start Here · 100% Free</span>
@@ -103,8 +103,8 @@
             <h3>Free Trial Session</h3>
             <div class="spl-prog-meta">
               <span><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 2"/></svg>60 min</span>
-              <span><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round"><circle cx="12" cy="8" r="4"/><path d="M4 21c0-4 4-6 8-6s8 2 8 6"/></svg>Ages 8 to 18</span>
-              <span><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round"><rect x="3" y="5" width="18" height="16" rx="2"/><path d="M3 10h18M8 3v4M16 3v4"/></svg>Saturdays 10 AM + 11 AM</span>
+              <span><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round"><circle cx="12" cy="8" r="4"/><path d="M4 21c0-4 4-6 8-6s8 2 8 6"/></svg>New players only</span>
+              <span><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round"><rect x="3" y="5" width="18" height="16" rx="2"/><path d="M3 10h18M8 3v4M16 3v4"/></svg>Every Saturday · 2 slots</span>
             </div>
             <p>A full session in the lab for players who have never trained with us. Your player gets a baseline benchmark, real coaching and the whole SPL experience. Afterwards a coach recommends the right program. No commitment.</p>
             <ul>
@@ -112,6 +112,11 @@
               <li>New players only, all levels welcome</li>
               <li>Parents are welcome to watch</li>
             </ul>
+            <div class="spl-slots">
+              <div class="spl-slots-h">Every Saturday · 2 slots</div>
+              <div class="spl-slot"><b>10:00 AM</b><span>Birth years 2015 to 2018</span></div>
+              <div class="spl-slot"><b>11:00 AM</b><span>Players born in 2014 or earlier</span></div>
+            </div>
             <div class="spl-prog-promo">Enter code <code>FREESESSION</code> at checkout and the session is free</div>
             <div class="spl-prog-price"><span class="pp-big">$0</span><span class="pp-small">with code FREESESSION</span></div>
             <div class="spl-prog-foot">
@@ -146,6 +151,33 @@
           </div>
         </article>
 
+        <article class="spl-prog is-ath">
+          <div class="spl-prog-img">
+            <img src="https://wilk1990.github.io/spl-free-session/site/img/athletic.webp" alt="An SPL coach checks a tablet while a player works on the force plates at Soccer Performance Lab" loading="lazy" decoding="async" width="1100" height="1626" class="pos-ath">
+            <span class="spl-prog-tag mint">New · Starts In January</span>
+          </div>
+          <div class="spl-prog-body">
+            <h3>Athletic Performance Group Training</h3>
+            <div class="spl-prog-meta">
+              <span><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 2"/></svg>60 min</span>
+              <span><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round"><circle cx="12" cy="8" r="4"/><path d="M4 21c0-4 4-6 8-6s8 2 8 6"/></svg>Birth years 2012 to 2015</span>
+              <span><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round"><rect x="3" y="5" width="18" height="16" rx="2"/><path d="M3 10h18M8 3v4M16 3v4"/></svg>Wednesdays 6:30 PM</span>
+            </div>
+            <p>A structured 10 week athletic development program following a progressive, soccer specific performance curriculum. Each session is designed to develop strength, speed, agility, explosiveness, and endurance, helping players build the physical foundation needed to perform at a higher level on the field.</p>
+            <ul>
+              <li>Structured 10 week progressive training curriculum</li>
+              <li>Speed, acceleration and change of direction</li>
+              <li>Strength, explosiveness and coordination</li>
+              <li>Soccer specific movement and athletic development</li>
+              <li>Small groups for individualized attention</li>
+            </ul>
+            <div class="spl-prog-price"><span class="pp-big">$300</span><span class="pp-small">full 10 week program</span></div>
+            <div class="spl-prog-foot">
+              <a href="https://bondsports.co/./activity/programs/CO_ED-youth-SOCCER/17135/season/Athletic%20Performance%202012-2015/152190" class="spl-btn spl-btn-dark" data-cta="athletic_book"><span class="spl-btn-in">View Schedule &amp; Book <span class="spl-arr">→</span></span></a>
+            </div>
+          </div>
+        </article>
+
         <article class="spl-prog">
           <div class="spl-prog-img">
             <img src="https://wilk1990.github.io/spl-free-session/site/img/little-ballers.webp" alt="A Little Ballers group with their coach in front of the goal at Soccer Performance Lab" loading="lazy" decoding="async" width="1600" height="1000">
@@ -155,7 +187,7 @@
             <h3>Little Ballers</h3>
             <div class="spl-prog-meta">
               <span><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 2"/></svg>60 min</span>
-              <span><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round"><circle cx="12" cy="8" r="4"/><path d="M4 21c0-4 4-6 8-6s8 2 8 6"/></svg>Ages 5 to 8</span>
+              <span><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round"><circle cx="12" cy="8" r="4"/><path d="M4 21c0-4 4-6 8-6s8 2 8 6"/></svg>Ages 6 to 8</span>
               <span><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round"><rect x="3" y="5" width="18" height="16" rx="2"/><path d="M3 10h18M8 3v4M16 3v4"/></svg>Sat 9 AM</span>
             </div>
             <p>Not babysitting with a ball. Coordination, comfort on the ball and confidence, taught by professional coaches in a safe indoor space. The foundation that makes the first travel tryout at 8 or 9 a lot less scary.</p>
@@ -576,9 +608,9 @@
           <div class="spl-faq-item"><button class="spl-faq-q" type="button" aria-expanded="false">What makes SPL different from club practice or a private trainer?<span class="spl-faq-ico" aria-hidden="true"></span></button><div class="spl-faq-a"><p>Team practice develops the team. A cone trainer develops technique with no pressure. The Soccer IQ Lab does both at once: <b>1,500+ quality touches</b> per session, 30 minutes in the lab and 30 minutes on the open field in real game scenarios, with every key metric tracked. Five players per coach, no lines.</p></div></div>
           <div class="spl-faq-item"><button class="spl-faq-q" type="button" aria-expanded="false">Does lab training actually transfer to the real 11v11 game?<span class="spl-faq-ico" aria-hidden="true"></span></button><div class="spl-faq-a"><p>That is the whole point of the design. Every session connects high frequency technical work directly to game like situations with constant decision making. Players learn to scan before the ball arrives, not after. That habit is exactly what shows up on Saturday.</p></div></div>
           <div class="spl-faq-item"><button class="spl-faq-q" type="button" aria-expanded="false">My child already trains 3 times a week with their club. How often should they come?<span class="spl-faq-ico" aria-hidden="true"></span></button><div class="spl-faq-a"><p>Most players train with us <b>1 to 3 times per week</b>. Even once a week doubles the quality touches your child gets. Many competitive and club players use SPL as individual development next to team training. Sessions run weekday evenings and Saturday mornings so they fit around the club schedule.</p></div></div>
-          <div class="spl-faq-item"><button class="spl-faq-q" type="button" aria-expanded="false">Does my child need to be an elite player? Do you group by level?<span class="spl-faq-ico" aria-hidden="true"></span></button><div class="spl-faq-a"><p>No. We train boys and girls from beginners to academy level players. Groups are sorted by age and level, so nobody is thrown in over their head. Some soccer experience is recommended for the Soccer IQ Lab. Little Ballers is built for ages 5 to 8.</p></div></div>
+          <div class="spl-faq-item"><button class="spl-faq-q" type="button" aria-expanded="false">Does my child need to be an elite player? Do you group by level?<span class="spl-faq-ico" aria-hidden="true"></span></button><div class="spl-faq-a"><p>No. We train boys and girls from beginners to academy level players. Groups are sorted by age and level, so nobody is thrown in over their head. Some soccer experience is recommended for the Soccer IQ Lab. Little Ballers is built for ages 6 to 8.</p></div></div>
           <div class="spl-faq-item"><button class="spl-faq-q" type="button" aria-expanded="false">How do you measure progress, and do parents get to see it?<span class="spl-faq-ico" aria-hidden="true"></span></button><div class="spl-faq-a"><p>Professional sports technology tracks speed, agility, reaction time, scanning, first touch and both foot passing during sessions. We do not wait weeks for a test day. Coaches go through the numbers with your player during training and again after every session, and explain what they mean and what comes next.</p></div></div>
-          <div class="spl-faq-item"><button class="spl-faq-q" type="button" aria-expanded="false">How does the free trial session work?<span class="spl-faq-ico" aria-hidden="true"></span></button><div class="spl-faq-a"><p>The free trial is for players ages 8 to 18 who have never trained at SPL. Sessions run <b>Saturdays at 10 AM and 11 AM</b>. Book through our Bond Sports page, create a parent account, pick a date and enter the code <b>FREESESSION</b> at checkout so the session is free. One free session per player. Afterwards a coach recommends the right program.</p></div></div>
+          <div class="spl-faq-item"><button class="spl-faq-q" type="button" aria-expanded="false">How does the free trial session work?<span class="spl-faq-ico" aria-hidden="true"></span></button><div class="spl-faq-a"><p>The free trial is for players who have never trained at SPL. There are 2 slots every Saturday: <b>10:00 AM for birth years 2015 to 2018</b> and <b>11:00 AM for players born in 2014 or earlier</b>. Book through our Bond Sports page, create a parent account, pick a date and enter the code <b>FREESESSION</b> at checkout so the session is free. One free session per player. Afterwards a coach recommends the right program.</p></div></div>
           <div class="spl-faq-item"><button class="spl-faq-q" type="button" aria-expanded="false">What should my child bring?<span class="spl-faq-ico" aria-hidden="true"></span></button><div class="spl-faq-a"><p>Indoor soccer shoes or turf cleats (no outdoor cleats), comfortable training clothes and a water bottle. Shin guards are optional. Please arrive 5 minutes early so the coach can get your player set up.</p></div></div>
           <div class="spl-faq-item"><button class="spl-faq-q" type="button" aria-expanded="false">Can I watch the session?<span class="spl-faq-ico" aria-hidden="true"></span></button><div class="spl-faq-a"><p>Yes. Parents are welcome to watch from the lounge. We are at 1 Shore Rd, Glenwood Landing, NY 11547, with free parking on site.</p></div></div>
         </div>
@@ -599,7 +631,7 @@
           <a href="https://bondsports.co/activity/programs/CO_ED-youth-SOCCER/17135" class="spl-btn spl-btn-dark"><span class="spl-btn-in">Already Trained With Us? Book Here</span></a>
         </div>
         <div class="spl-cta-meta">
-          <span><i></i>Ages 8 to 18</span><span><i></i>Saturdays 10 AM + 11 AM</span><span><i></i>Code FREESESSION</span><span><i></i>Glenwood Landing, NY</span>
+          <span><i></i>Sat 10 AM · Birth years 2015 to 2018</span><span><i></i>Sat 11 AM · Born 2014 or earlier</span><span><i></i>Code FREESESSION</span><span><i></i>Glenwood Landing, NY</span>
         </div>
       </div>
     </div>
@@ -611,7 +643,7 @@
       <div class="spl-ft-grid">
         <div class="spl-ft-about">
           <a class="spl-logo" href="#spl-top" aria-label="Soccer Performance Lab"><img src="https://wilk1990.github.io/spl-free-session/assets/img/logo-nav.png" alt="Soccer Performance Lab" width="560" height="169" loading="lazy" decoding="async"></a>
-          <p>Professional coaching, elite training frameworks and advanced sports technology. Building complete players ages 5 to 18 in a safe, structured, motivating environment on Long Island, New York.</p>
+          <p>Professional coaching, elite training frameworks and advanced sports technology. Building complete players ages 6 to 18 in a safe, structured, motivating environment on Long Island, New York.</p>
           <div class="spl-ft-social">
             <a href="https://www.instagram.com/soccerperformancelabinc" target="_blank" rel="noopener" aria-label="Instagram"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="2" y="2" width="20" height="20" rx="5"/><circle cx="12" cy="12" r="4"/><circle cx="17.5" cy="6.5" r="1" fill="currentColor"/></svg></a>
             <a href="https://www.facebook.com/profile.php?id=61587502930338" target="_blank" rel="noopener" aria-label="Facebook"><svg viewBox="0 0 24 24" fill="currentColor"><path d="M18 2h-3a5 5 0 0 0-5 5v3H7v4h3v8h4v-8h3l1-4h-4V7a1 1 0 0 1 1-1h3z"/></svg></a>
@@ -626,6 +658,7 @@
           <h5>Programs</h5>
           <a href="https://bondsports.co/activity/programs/CO_ED-youth-SOCCER/17220">Free Trial Session</a>
           <a href="https://bondsports.co/activity/programs/CO_ED-youth-SOCCER/17135">Soccer IQ Lab</a>
+          <a href="https://bondsports.co/./activity/programs/CO_ED-youth-SOCCER/17135/season/Athletic%20Performance%202012-2015/152190">Athletic Performance</a>
           <a href="https://bondsports.co/activity/programs/CO_ED-youth-SOCCER/17212">Little Ballers</a>
           <a href="https://bondsports.co/online-rentals/organization/659/portal/678?duration=60&amp;productId=181468&amp;view=list">Private Training</a>
         </div>
@@ -643,7 +676,7 @@
 
   <!-- ===== STICKY MOBILE CTA ===== -->
   <div class="spl-sticky" id="splSticky">
-    <div class="spl-sticky-txt"><b>Free Trial Session</b><span>Ages 8 to 18 · Sat 10 AM + 11 AM</span></div>
+    <div class="spl-sticky-txt"><b>Free Trial Session</b><span>Every Saturday · 10 AM + 11 AM</span></div>
     <a href="https://bondsports.co/activity/programs/CO_ED-youth-SOCCER/17220" class="spl-btn spl-btn-primary"><span class="spl-btn-in">Book Free</span></a>
   </div>
 

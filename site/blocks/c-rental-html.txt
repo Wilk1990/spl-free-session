@@ -182,7 +182,7 @@
       <div class="spl-ft-grid">
         <div class="spl-ft-about">
           <a class="spl-logo" href="/preview" aria-label="Soccer Performance Lab"><img src="https://wilk1990.github.io/spl-free-session/assets/img/logo-nav.png" alt="Soccer Performance Lab" width="560" height="169" loading="lazy" decoding="async"></a>
-          <p>Professional coaching, elite training frameworks and advanced sports technology. Building complete players ages 5 to 18 in a safe, structured, motivating environment on Long Island, New York.</p>
+          <p>Professional coaching, elite training frameworks and advanced sports technology. Building complete players ages 6 to 18 in a safe, structured, motivating environment on Long Island, New York.</p>
           <div class="spl-ft-social">
             <a href="https://www.instagram.com/soccerperformancelabinc" target="_blank" rel="noopener" aria-label="Instagram"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="2" y="2" width="20" height="20" rx="5"/><circle cx="12" cy="12" r="4"/><circle cx="17.5" cy="6.5" r="1" fill="currentColor"/></svg></a>
             <a href="https://www.facebook.com/profile.php?id=61587502930338" target="_blank" rel="noopener" aria-label="Facebook"><svg viewBox="0 0 24 24" fill="currentColor"><path d="M18 2h-3a5 5 0 0 0-5 5v3H7v4h3v8h4v-8h3l1-4h-4V7a1 1 0 0 1 1-1h3z"/></svg></a>
@@ -197,6 +197,7 @@
           <h5>Programs</h5>
           <a href="https://bondsports.co/activity/programs/CO_ED-youth-SOCCER/17220">Free Trial Session</a>
           <a href="https://bondsports.co/activity/programs/CO_ED-youth-SOCCER/17135">Soccer IQ Lab</a>
+          <a href="https://bondsports.co/./activity/programs/CO_ED-youth-SOCCER/17135/season/Athletic%20Performance%202012-2015/152190">Athletic Performance</a>
           <a href="https://bondsports.co/activity/programs/CO_ED-youth-SOCCER/17212">Little Ballers</a>
           <a href="https://bondsports.co/online-rentals/organization/659/portal/678?duration=60&amp;productId=181468&amp;view=list">Private Training</a>
         </div>

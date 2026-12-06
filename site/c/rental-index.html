@@ -2,10 +2,9 @@
 <html lang="en"><head><meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
 <title>Facility Rental | Soccer Performance Lab, Glenwood Landing NY</title>
-<meta name="description" content="Youth soccer training for ages 5 to 18 on Long Island, New York. 5 players per coach, 1,500+ touches per session, pro level coaches. Book a free trial session.">
+<meta name="description" content="Rent the indoor soccer facility at Soccer Performance Lab in Glenwood Landing, NY.">
 <meta name="robots" content="noindex">
 <meta name="theme-color" content="#0A0A0A">
-<link rel="preload" as="image" href="https://wilk1990.github.io/spl-free-session/site/video/hero-poster.jpg">
 <style>html,body{margin:0;padding:0}</style>
 <style>
 /* ==========================================================================
@@ -920,6 +919,108 @@ body:has(.spl-breakout){background:#0A0A0A}
 .spl .spl-ped-logo.is-word{width:auto;height:54px;padding:0 14px;border-radius:0;font-size:19px;letter-spacing:.06em}
 .spl .spl-ped-item:hover .spl-ped-logo.has-img{border-color:transparent}
 
+/* ==================== v7 (Dec 6): free trial as wide card with two Saturday slots, Athletic Performance card, club rental page ==================== */
+.spl .spl-slots{margin-top:16px;border:1px solid rgba(158,233,229,.35);background:rgba(158,233,229,.05)}
+.spl .spl-slots-h{padding:9px 14px;font-family:var(--font-head);font-weight:900;font-size:11px;letter-spacing:.16em;text-transform:uppercase;color:var(--mint);border-bottom:1px solid rgba(158,233,229,.25)}
+.spl .spl-slot{display:flex;align-items:baseline;gap:14px;padding:11px 14px}
+.spl .spl-slot + .spl-slot{border-top:1px solid rgba(158,233,229,.18)}
+.spl .spl-slot b{font-family:var(--font-display);font-weight:400;font-size:24px;line-height:1;color:#fff;white-space:nowrap;min-width:98px}
+.spl .spl-slot span{font-family:var(--font-head);font-weight:700;font-size:12.5px;letter-spacing:.06em;text-transform:uppercase;color:var(--text);line-height:1.35}
+.spl .spl-prog.is-wide{grid-column:1/-1}
+.spl .spl-prog-img img.pos-ath{-o-object-position:center 26%;object-position:center 26%}
+@media(min-width:981px){
+  .spl .spl-prog.is-wide{flex-direction:row}
+  .spl .spl-prog.is-wide .spl-prog-img{flex:0 0 40%;aspect-ratio:auto;min-height:520px}
+  .spl .spl-prog.is-wide .spl-prog-img img{position:absolute;top:0;left:0;right:0;bottom:0}
+  .spl .spl-prog.is-wide .spl-prog-img::after{top:0;bottom:0;left:auto;right:0;width:38%;height:auto;background:linear-gradient(90deg,transparent,rgba(17,17,17,.94))}
+  .spl .spl-prog.is-wide .spl-prog-body{padding:36px 44px 40px 36px}
+  .spl .spl-prog.is-wide h3{font-size:32px}
+  .spl .spl-prog.is-wide .spl-slots{display:grid;grid-template-columns:1fr 1fr}
+  .spl .spl-prog.is-wide .spl-slots-h{grid-column:1/-1}
+  .spl .spl-prog.is-wide .spl-slot{flex-direction:column;gap:7px;padding:15px 16px}
+  .spl .spl-prog.is-wide .spl-slot + .spl-slot{border-top:0;border-left:1px solid rgba(158,233,229,.18)}
+  .spl .spl-prog.is-wide .spl-slot b{font-size:32px}
+}
+@media(max-width:980px){
+  /* five stacked cards are taller than the reveal threshold can reach on a phone, so the grid is always visible there */
+  .spl .spl-prog-grid.spl-reveal{opacity:1;-webkit-transform:none;transform:none}
+  .spl .spl-prog.is-ath .spl-prog-img{aspect-ratio:4/5}
+  .spl .spl-prog-img img.pos-ath{-o-object-position:center 30%;object-position:center 30%}
+}
+
+/* ---------- club rental page ---------- */
+.spl .spl-cfacts{background:var(--black-2);border-top:1px solid var(--line);border-bottom:1px solid var(--line)}
+.spl .spl-cfacts-in{display:grid;grid-template-columns:repeat(4,1fr)}
+.spl .spl-cfacts-in div{padding:30px 26px;border-left:1px solid var(--line)}
+.spl .spl-cfacts-in div:first-child{border-left:0;padding-left:0}
+.spl .spl-cfacts-in b{display:block;font-family:var(--font-display);font-weight:400;font-size:clamp(28px,3vw,40px);line-height:1;text-transform:uppercase;color:#fff}
+.spl .spl-cfacts-in span{display:block;margin-top:9px;font-family:var(--font-head);font-weight:800;font-size:11.5px;letter-spacing:.16em;text-transform:uppercase;color:var(--text-soft)}
+.spl .spl-cfacts-in div:last-child b{color:var(--orange-3)}
+.spl .spl-cintro{display:grid;grid-template-columns:.9fr 1.1fr;gap:64px;align-items:start}
+.spl .spl-cintro h2,.spl .spl-chow h2,.spl .spl-cguide-grid h2{font-size:clamp(38px,4.8vw,66px);color:#fff;margin-top:20px}
+.spl .spl-cintro p,.spl .spl-cguide-grid p{font-size:17px;color:var(--text-soft);margin-top:22px;line-height:1.65}
+.spl .spl-cintro-cols{display:grid;grid-template-columns:1fr 1fr;gap:22px}
+.spl .spl-cintro-cols>div{background:var(--black-2);border:1px solid var(--line);padding:28px 26px 30px}
+.spl .spl-cintro-cols h4,.spl .spl-cboth h4{font-family:var(--font-head);font-weight:900;font-size:12px;letter-spacing:.18em;text-transform:uppercase;color:var(--orange-3)}
+.spl .spl-cintro-cols .spl-rlist{margin-top:18px}
+.spl .spl-rprice.is-req b{font-size:44px;color:var(--orange-3);text-transform:uppercase}
+.spl .spl-ropt>.spl-rlist{margin-top:24px}
+@media(min-width:981px){.spl .spl-copts .spl-ropt>p{min-height:52px}}
+.spl .spl-cboth{margin-top:22px;padding:28px 30px;border:1px solid var(--line);background:var(--black)}
+.spl .spl-cboth ul{list-style:none;display:grid;grid-template-columns:repeat(3,1fr);gap:14px 28px;margin-top:16px}
+.spl .spl-cboth li{position:relative;padding-left:24px;font-size:15px;color:var(--text);line-height:1.45}
+.spl .spl-cboth li::before{content:"";position:absolute;left:0;top:4px;width:12px;height:7px;border:2px solid var(--mint);border-top:0;border-right:0;-webkit-transform:rotate(-45deg);transform:rotate(-45deg)}
+.spl .spl-cboth p,.spl .spl-cnote{font-size:13.5px;color:var(--text-mute);margin-top:18px;line-height:1.5}
+.spl .spl-cgal{display:grid;grid-template-columns:repeat(6,1fr);grid-auto-rows:240px;gap:14px}
+.spl .spl-cgal figure{position:relative;overflow:hidden;background:var(--black-3);grid-column:span 2}
+.spl .spl-cgal figure.big{grid-column:span 4;grid-row:span 2}
+.spl .spl-cgal img,.spl .spl-cact img{width:100%;height:100%;-o-object-fit:cover;object-fit:cover;-webkit-transition:-webkit-transform 1.1s var(--ease);transition:transform 1.1s var(--ease)}
+.spl .spl-cgal figure:hover img,.spl .spl-cact figure:hover img{-webkit-transform:scale(1.05);transform:scale(1.05)}
+.spl .spl-chow{display:grid;grid-template-columns:1fr 1fr;gap:64px;align-items:center}
+.spl .spl-cact{display:grid;grid-template-columns:1fr 1fr;gap:12px}
+.spl .spl-cact figure{position:relative;overflow:hidden;aspect-ratio:1/1;background:var(--black-3)}
+.spl .spl-cact figcaption{position:absolute;left:0;right:0;bottom:0;padding:34px 14px 12px;background:linear-gradient(180deg,transparent,rgba(10,10,10,.92));font-family:var(--font-head);font-weight:800;font-size:11px;letter-spacing:.12em;text-transform:uppercase;color:#fff}
+.spl .spl-cwhy{display:grid;grid-template-columns:repeat(3,1fr);gap:18px}
+.spl .spl-cwhy article{background:var(--black);border:1px solid var(--line);padding:30px 28px 32px}
+.spl .spl-cwhy article.hl{border-color:rgba(158,233,229,.45);background:linear-gradient(165deg,rgba(158,233,229,.08),var(--black))}
+.spl .spl-cwhy span{font-family:var(--font-display);font-size:30px;line-height:1;color:var(--orange)}
+.spl .spl-cwhy .hl span{color:var(--mint)}
+.spl .spl-cwhy h4{font-family:var(--font-head);font-weight:900;font-size:17px;line-height:1.2;text-transform:uppercase;color:#fff;margin-top:16px}
+.spl .spl-cwhy p{font-size:15px;color:var(--text-soft);line-height:1.62;margin-top:10px}
+.spl .spl-cdiff{display:flex;align-items:center;gap:26px;margin-top:18px;padding:24px 28px;border-left:4px solid var(--orange);background:var(--black)}
+.spl .spl-cdiff b{flex:0 0 auto;max-width:220px;font-family:var(--font-head);font-weight:900;font-size:12.5px;letter-spacing:.16em;text-transform:uppercase;color:var(--orange-3);line-height:1.4}
+.spl .spl-cdiff span{font-size:16px;color:var(--text);line-height:1.6}
+.spl .spl-cguide-grid{display:grid;grid-template-columns:.8fr 1.2fr;gap:64px;align-items:start}
+.spl .spl-cguide{border-top:1px solid var(--line)}
+.spl .spl-cguide div{display:grid;grid-template-columns:150px 1fr;gap:22px;padding:18px 0;border-bottom:1px solid var(--line)}
+.spl .spl-cguide b{font-family:var(--font-head);font-weight:800;font-size:12.5px;letter-spacing:.12em;text-transform:uppercase;color:var(--orange-3);padding-top:2px}
+.spl .spl-cguide span{font-size:15.5px;color:var(--text);line-height:1.55}
+.spl .spl-cmail{font-size:14.5px;color:var(--text-soft);margin-top:26px}
+.spl .spl-cmail a{color:var(--orange-3);border-bottom:1px solid rgba(255,140,56,.5)}
+.spl .spl-rform .is-bad{border-color:#FF4D4D;box-shadow:0 0 0 3px rgba(255,77,77,.2)}
+@media(max-width:980px){
+  .spl .spl-cfacts-in{grid-template-columns:1fr 1fr}
+  .spl .spl-cfacts-in div{padding:22px 16px;border-left:0;border-top:1px solid var(--line)}
+  .spl .spl-cfacts-in div:first-child{padding-left:16px}
+  .spl .spl-cfacts-in div:nth-child(-n+2){border-top:0}
+  .spl .spl-cfacts-in div:nth-child(even){border-left:1px solid var(--line)}
+  .spl .spl-cintro,.spl .spl-chow,.spl .spl-cguide-grid{grid-template-columns:1fr;gap:34px}
+  .spl .spl-cboth{padding:24px 20px}
+  .spl .spl-cboth ul{grid-template-columns:1fr}
+  .spl .spl-cgal{grid-template-columns:1fr 1fr;grid-auto-rows:170px;gap:10px}
+  .spl .spl-cgal figure{grid-column:span 1}
+  .spl .spl-cgal figure.big,.spl .spl-cgal figure.wide{grid-column:span 2;grid-row:span 1;aspect-ratio:3/2}
+  .spl .spl-cwhy{grid-template-columns:1fr}
+  .spl .spl-cwhy article{padding:26px 22px 28px}
+  .spl .spl-cdiff{flex-direction:column;align-items:flex-start;gap:10px;padding:22px 20px}
+  .spl .spl-rprice.is-req{flex-direction:column;gap:6px}
+  .spl .spl-rprice.is-req b{font-size:38px}
+}
+@media(max-width:600px){
+  .spl .spl-cintro-cols{grid-template-columns:1fr}
+  .spl .spl-cguide div{grid-template-columns:1fr;gap:6px}
+}
+
 </style></head><body>
 <!-- ==========================================================================
      SOCCER PERFORMANCE LAB / FACILITY RENTAL PAGE (HTML BLOCK)
@@ -934,16 +1035,16 @@ body:has(.spl-breakout){background:#0A0A0A}
   <header class="spl-nav" id="splNav">
     <div class="spl-wrap">
       <div class="spl-bar">
-        <a class="spl-logo" href="index.html" aria-label="Soccer Performance Lab">
+        <a class="spl-logo" href="/preview" aria-label="Soccer Performance Lab">
           <img src="https://wilk1990.github.io/spl-free-session/assets/img/logo-nav.png" alt="Soccer Performance Lab" width="560" height="169">
         </a>
         <nav class="spl-nav-links" aria-label="Main">
-          <a href="index.html#programs">Programs</a>
+          <a href="/preview#programs">Programs</a>
           <a href="#spl-top" class="is-active">Facility Rental</a>
-          <a href="index.html#lab">The Lab</a>
-          <a href="index.html#coaches">Coaches</a>
-          <a href="index.html#results">Results</a>
-          <a href="index.html#faq">FAQ</a>
+          <a href="/preview#lab">The Lab</a>
+          <a href="/preview#coaches">Coaches</a>
+          <a href="/preview#results">Results</a>
+          <a href="/preview#faq">FAQ</a>
           <a href="https://bondsports.co/activity/programs/CO_ED-youth-SOCCER/17220" class="spl-btn spl-btn-primary spl-btn-sm"><span class="spl-btn-in">Book Free Session</span></a>
         </nav>
         <button class="spl-burger" id="splBurger" aria-label="Open menu" aria-expanded="false"><span></span><span></span><span></span></button>
@@ -951,12 +1052,12 @@ body:has(.spl-breakout){background:#0A0A0A}
     </div>
   </header>
   <div class="spl-mobile-menu" id="splMobileMenu">
-    <a href="index.html#programs">Programs</a>
+    <a href="/preview#programs">Programs</a>
     <a href="#spl-top" class="is-active">Facility Rental</a>
-    <a href="index.html#lab">The Lab</a>
-    <a href="index.html#coaches">Coaches</a>
-    <a href="index.html#results">Results</a>
-    <a href="index.html#faq">FAQ</a>
+    <a href="/preview#lab">The Lab</a>
+    <a href="/preview#coaches">Coaches</a>
+    <a href="/preview#results">Results</a>
+    <a href="/preview#faq">FAQ</a>
     <a href="https://bondsports.co/activity/programs/CO_ED-youth-SOCCER/17220" class="spl-btn spl-btn-primary"><span class="spl-btn-in">Book Free Session</span></a>
   </div>
 
@@ -1104,8 +1205,8 @@ body:has(.spl-breakout){background:#0A0A0A}
     <div class="spl-wrap">
       <div class="spl-ft-grid">
         <div class="spl-ft-about">
-          <a class="spl-logo" href="index.html" aria-label="Soccer Performance Lab"><img src="https://wilk1990.github.io/spl-free-session/assets/img/logo-nav.png" alt="Soccer Performance Lab" width="560" height="169" loading="lazy" decoding="async"></a>
-          <p>Professional coaching, elite training frameworks and advanced sports technology. Building complete players ages 5 to 18 in a safe, structured, motivating environment on Long Island, New York.</p>
+          <a class="spl-logo" href="/preview" aria-label="Soccer Performance Lab"><img src="https://wilk1990.github.io/spl-free-session/assets/img/logo-nav.png" alt="Soccer Performance Lab" width="560" height="169" loading="lazy" decoding="async"></a>
+          <p>Professional coaching, elite training frameworks and advanced sports technology. Building complete players ages 6 to 18 in a safe, structured, motivating environment on Long Island, New York.</p>
           <div class="spl-ft-social">
             <a href="https://www.instagram.com/soccerperformancelabinc" target="_blank" rel="noopener" aria-label="Instagram"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="2" y="2" width="20" height="20" rx="5"/><circle cx="12" cy="12" r="4"/><circle cx="17.5" cy="6.5" r="1" fill="currentColor"/></svg></a>
             <a href="https://www.facebook.com/profile.php?id=61587502930338" target="_blank" rel="noopener" aria-label="Facebook"><svg viewBox="0 0 24 24" fill="currentColor"><path d="M18 2h-3a5 5 0 0 0-5 5v3H7v4h3v8h4v-8h3l1-4h-4V7a1 1 0 0 1 1-1h3z"/></svg></a>
@@ -1114,12 +1215,13 @@ body:has(.spl-breakout){background:#0A0A0A}
         </div>
         <div class="spl-ft-col">
           <h5>Explore</h5>
-          <a href="index.html#why">Why SPL</a><a href="#spl-top">Facility Rental</a><a href="index.html#lab">The Lab</a><a href="index.html#coaches">Coaches</a><a href="index.html#results">Results</a><a href="index.html#faq">FAQ</a>
+          <a href="/preview#why">Why SPL</a><a href="#spl-top">Facility Rental</a><a href="/preview#lab">The Lab</a><a href="/preview#coaches">Coaches</a><a href="/preview#results">Results</a><a href="/preview#faq">FAQ</a>
         </div>
         <div class="spl-ft-col">
           <h5>Programs</h5>
           <a href="https://bondsports.co/activity/programs/CO_ED-youth-SOCCER/17220">Free Trial Session</a>
           <a href="https://bondsports.co/activity/programs/CO_ED-youth-SOCCER/17135">Soccer IQ Lab</a>
+          <a href="https://bondsports.co/./activity/programs/CO_ED-youth-SOCCER/17135/season/Athletic%20Performance%202012-2015/152190">Athletic Performance</a>
           <a href="https://bondsports.co/activity/programs/CO_ED-youth-SOCCER/17212">Little Ballers</a>
           <a href="https://bondsports.co/online-rentals/organization/659/portal/678?duration=60&amp;productId=181468&amp;view=list">Private Training</a>
         </div>
@@ -1412,8 +1514,23 @@ body:has(.spl-breakout){background:#0A0A0A}
   (function () {
     var form = document.getElementById('splRentalForm');
     if (!form) return;
+    /* option buttons on the club page preselect the option in the form */
+    var picks = root.querySelectorAll('[data-pick]');
+    for (var p = 0; p < picks.length; p++) {
+      picks[p].addEventListener('click', function () {
+        var sel = form.querySelector('select[name="option"]'), n = parseInt(this.getAttribute('data-pick'), 10);
+        if (sel && n && sel.options[n - 1]) sel.selectedIndex = n - 1;
+      });
+    }
     form.addEventListener('submit', function (e) {
       e.preventDefault();
+      var req = form.querySelectorAll('[required]'), bad = null;
+      for (var q = 0; q < req.length; q++) {
+        var miss = !req[q].value || (req[q].type === 'email' && !/^[^@\s]+@[^@\s]+\.[^@\s]+$/.test(req[q].value));
+        req[q].classList.toggle('is-bad', miss);
+        if (miss && !bad) bad = req[q];
+      }
+      if (bad) { bad.focus(); return; }
       var lines = [], els = form.querySelectorAll('[name]');
       for (var i = 0; i < els.length; i++) {
         var el = els[i]; if (!el.value) continue;

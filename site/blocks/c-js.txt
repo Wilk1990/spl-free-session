@@ -266,8 +266,23 @@
   (function () {
     var form = document.getElementById('splRentalForm');
     if (!form) return;
+    /* option buttons on the club page preselect the option in the form */
+    var picks = root.querySelectorAll('[data-pick]');
+    for (var p = 0; p < picks.length; p++) {
+      picks[p].addEventListener('click', function () {
+        var sel = form.querySelector('select[name="option"]'), n = parseInt(this.getAttribute('data-pick'), 10);
+        if (sel && n && sel.options[n - 1]) sel.selectedIndex = n - 1;
+      });
+    }
     form.addEventListener('submit', function (e) {
       e.preventDefault();
+      var req = form.querySelectorAll('[required]'), bad = null;
+      for (var q = 0; q < req.length; q++) {
+        var miss = !req[q].value || (req[q].type === 'email' && !/^[^@\s]+@[^@\s]+\.[^@\s]+$/.test(req[q].value));
+        req[q].classList.toggle('is-bad', miss);
+        if (miss && !bad) bad = req[q];
+      }
+      if (bad) { bad.focus(); return; }
       var lines = [], els = form.querySelectorAll('[name]');
       for (var i = 0; i < els.length; i++) {
         var el = els[i]; if (!el.value) continue;
