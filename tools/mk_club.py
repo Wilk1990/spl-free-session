@@ -134,6 +134,10 @@ body = '''  <!-- ===== CLUB HERO ===== -->
         <h2 class="spl-display">See The Space<br> Before You <span class="spl-o">Book It.</span></h2>
         <p>Designated turf, shooting, and technology areas for club development sessions.</p>
       </div>
+      <div class="spl-facvid-frame spl-rvid spl-reveal">
+        <video class="spl-autovid" muted playsinline loop preload="none" poster="''' + BASE + '''site/video/facility2-poster.jpg" data-src="''' + BASE + '''site/video/facility2.mp4" aria-label="Video tour of the empty Soccer Performance Lab facility"></video>
+        <span class="spl-reel-chip"><i></i>Facility tour · 1 Shore Rd, Glenwood Landing</span>
+      </div>
       <div class="spl-cgal spl-reveal">
         <figure class="big">''' + img('empty-wide', 'Empty indoor turf with the goal, the Cognicage and training equipment', 1920, 1280) + '''</figure>
         <figure class="wide">''' + img('empty-shooting', 'Shooting station with the numbered target wall', 1600, 1066) + '''</figure>

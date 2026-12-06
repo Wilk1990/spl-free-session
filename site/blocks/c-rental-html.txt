@@ -1,7 +1,7 @@
 <!-- ==========================================================================
      SOCCER PERFORMANCE LAB / FACILITY RENTAL PAGE (HTML BLOCK)
-     Links: Free Trial → /book · Soccer IQ Lab → /iq · Little Ballers → /littleballers
-     Private Training → https://bondsports.co/online-rentals/organization/659/portal/678?duration=60&amp;productId=181468&amp;view=list (replace once)
+     Links: Free Trial → /book · Soccer IQ Lab → /iq · Mini Ballers → /littleballers
+     Private Training → https://bondsports.co/activity/programs/CO_ED-adult-SOCCER/18434
      ========================================================================== -->
 <div class="spl spl-breakout no-js" id="spl-top">
 
@@ -198,8 +198,8 @@
           <a href="https://bondsports.co/activity/programs/CO_ED-youth-SOCCER/17220">Free Trial Session</a>
           <a href="https://bondsports.co/activity/programs/CO_ED-youth-SOCCER/17135">Soccer IQ Lab</a>
           <a href="https://bondsports.co/./activity/programs/CO_ED-youth-SOCCER/17135/season/Athletic%20Performance%202012-2015/152190">Athletic Performance</a>
-          <a href="https://bondsports.co/activity/programs/CO_ED-youth-SOCCER/17212">Little Ballers</a>
-          <a href="https://bondsports.co/online-rentals/organization/659/portal/678?duration=60&amp;productId=181468&amp;view=list">Private Training</a>
+          <a href="https://bondsports.co/activity/programs/CO_ED-youth-SOCCER/17212">Mini Ballers</a>
+          <a href="https://bondsports.co/activity/programs/CO_ED-adult-SOCCER/18434">Private Training</a>
         </div>
         <div class="spl-ft-col">
           <h5>Visit Us</h5>

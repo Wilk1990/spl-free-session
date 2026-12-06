@@ -1,7 +1,7 @@
 <!-- ==========================================================================
      SOCCER PERFORMANCE LAB / CLUB RENTAL PAGE /clubrental (HTML BLOCK)
-     Links: Free Trial → /book · Soccer IQ Lab → /iq · Little Ballers → /littleballers
-     Private Training → https://bondsports.co/online-rentals/organization/659/portal/678?duration=60&amp;productId=181468&amp;view=list (replace once)
+     Links: Free Trial → /book · Soccer IQ Lab → /iq · Mini Ballers → /littleballers
+     Private Training → https://bondsports.co/activity/programs/CO_ED-adult-SOCCER/18434
      ========================================================================== -->
 <div class="spl spl-breakout no-js" id="spl-top">
 
@@ -184,6 +184,10 @@
         <h2 class="spl-display">See The Space<br> Before You <span class="spl-o">Book It.</span></h2>
         <p>Designated turf, shooting, and technology areas for club development sessions.</p>
       </div>
+      <div class="spl-facvid-frame spl-rvid spl-reveal">
+        <video class="spl-autovid" muted playsinline loop preload="none" poster="https://wilk1990.github.io/spl-free-session/site/video/facility2-poster.jpg" data-src="https://wilk1990.github.io/spl-free-session/site/video/facility2.mp4" aria-label="Video tour of the empty Soccer Performance Lab facility"></video>
+        <span class="spl-reel-chip"><i></i>Facility tour · 1 Shore Rd, Glenwood Landing</span>
+      </div>
       <div class="spl-cgal spl-reveal">
         <figure class="big"><img src="https://wilk1990.github.io/spl-free-session/site/img/club/empty-wide.webp" alt="Empty indoor turf with the goal, the Cognicage and training equipment" loading="lazy" decoding="async" width="1920" height="1280"></figure>
         <figure class="wide"><img src="https://wilk1990.github.io/spl-free-session/site/img/club/empty-shooting.webp" alt="Shooting station with the numbered target wall" loading="lazy" decoding="async" width="1600" height="1066"></figure>
@@ -313,8 +317,8 @@
           <a href="https://bondsports.co/activity/programs/CO_ED-youth-SOCCER/17220">Free Trial Session</a>
           <a href="https://bondsports.co/activity/programs/CO_ED-youth-SOCCER/17135">Soccer IQ Lab</a>
           <a href="https://bondsports.co/./activity/programs/CO_ED-youth-SOCCER/17135/season/Athletic%20Performance%202012-2015/152190">Athletic Performance</a>
-          <a href="https://bondsports.co/activity/programs/CO_ED-youth-SOCCER/17212">Little Ballers</a>
-          <a href="https://bondsports.co/online-rentals/organization/659/portal/678?duration=60&amp;productId=181468&amp;view=list">Private Training</a>
+          <a href="https://bondsports.co/activity/programs/CO_ED-youth-SOCCER/17212">Mini Ballers</a>
+          <a href="https://bondsports.co/activity/programs/CO_ED-adult-SOCCER/18434">Private Training</a>
         </div>
         <div class="spl-ft-col">
           <h5>Visit Us</h5>
