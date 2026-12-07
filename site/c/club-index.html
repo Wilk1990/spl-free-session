@@ -1036,7 +1036,7 @@ body:has(.spl-breakout){background:#0A0A0A}
 }
 
 /* v9 (Dec 7): the Onepage form that feeds Leads sits below the footer and stays hidden, our own form hands the data to it */
-.con-kit-row:has(.one-kit-form-element){display:none!important}
+section.con-kit-section:has(.one-kit-form-element){display:none!important}
 .spl .spl-rform-msg{padding:16px 18px;border:1px solid rgba(158,233,229,.45);background:rgba(158,233,229,.07)}
 .spl .spl-rform-msg b{display:block;font-family:var(--font-head);font-weight:900;font-size:15px;line-height:1.3;letter-spacing:.04em;text-transform:uppercase;color:#fff}
 .spl .spl-rform-msg span{display:block;margin-top:6px;font-family:var(--font-body);font-size:14.5px;line-height:1.5;color:var(--text)}
@@ -1674,8 +1674,9 @@ body:has(.spl-breakout){background:#0A0A0A}
     }
 
     function nativeRow() {
+      /* the whole Onepage section that holds the form: fields and submit button sit in different rows of it */
       var el = document.querySelector('.one-kit-form-element');
-      while (el && !(el.classList && el.classList.contains('con-kit-row'))) el = el.parentElement;
+      while (el && el.tagName !== 'SECTION') el = el.parentElement;
       return el;
     }
     function hideNative() { var row = nativeRow(); if (row) row.style.setProperty('display', 'none', 'important'); }
@@ -1705,7 +1706,7 @@ body:has(.spl-breakout){background:#0A0A0A}
       if (!row) return end(false);
       var n = row.querySelector('input[type="text"]'), m = row.querySelector('input[type="email"]'), t = row.querySelector('textarea');
       var all = row.querySelectorAll('button'), send = null;
-      for (var b = 0; b < all.length; b++) if (!/verification/.test(all[b].className)) send = all[b];
+      for (var b = 0; b < all.length; b++) if (/con-kit-component-button/.test(all[b].className)) send = all[b];
       if (!n || !m || !t || !send) return end(false);
       try {
         /* watch the one request Onepage sends for this lead, so the visitor only sees "sent" when it really was */
