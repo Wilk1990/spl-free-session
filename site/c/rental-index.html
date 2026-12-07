@@ -1035,8 +1035,8 @@ body:has(.spl-breakout){background:#0A0A0A}
   .spl .spl-rbtns .spl-btn{width:100%}
 }
 
-/* v9 (Dec 7): the Onepage form that feeds Leads sits below the footer and stays hidden, our own form hands the data to it */
-section.con-kit-section:has(.one-kit-form-element){display:none!important}
+/* v9 (Dec 7): the Onepage form that feeds Leads is parked as an invisible strip (not display:none, Onepage only activates rendered forms), our own form hands the data to it */
+section.con-kit-section:has(.one-kit-form-element){position:fixed!important;top:0!important;left:0!important;width:320px!important;height:2px!important;min-height:0!important;margin:0!important;padding:0!important;overflow:hidden!important;opacity:0!important;pointer-events:none!important;z-index:-1!important}
 .spl .spl-rform-msg{padding:16px 18px;border:1px solid rgba(158,233,229,.45);background:rgba(158,233,229,.07)}
 .spl .spl-rform-msg b{display:block;font-family:var(--font-head);font-weight:900;font-size:15px;line-height:1.3;letter-spacing:.04em;text-transform:uppercase;color:#fff}
 .spl .spl-rform-msg span{display:block;margin-top:6px;font-family:var(--font-body);font-size:14.5px;line-height:1.5;color:var(--text)}
@@ -1563,10 +1563,20 @@ section.con-kit-section:has(.one-kit-form-element){display:none!important}
       while (el && el.tagName !== 'SECTION') el = el.parentElement;
       return el;
     }
-    function hideNative() { var row = nativeRow(); if (row) row.style.setProperty('display', 'none', 'important'); }
+    /* Onepage only activates a form once its section is rendered, so the section must not be display:none.
+       It is parked as an invisible 2px strip instead and taken out of keyboard and screen reader reach. */
+    function hideNative() {
+      var sec = nativeRow(); if (!sec) return;
+      var st = { position: 'fixed', top: '0', left: '0', width: '320px', height: '2px', 'min-height': '0', margin: '0', padding: '0', overflow: 'hidden', opacity: '0', 'pointer-events': 'none', 'z-index': '-1' };
+      for (var k in st) sec.style.setProperty(k, st[k], 'important');
+      sec.setAttribute('aria-hidden', 'true');
+      var f = sec.querySelectorAll('input,textarea,button,select,a');
+      for (var i = 0; i < f.length; i++) f[i].setAttribute('tabindex', '-1');
+    }
+    function active(el) { var ks = Object.keys(el); for (var i = 0; i < ks.length; i++) if (ks[i].indexOf('__react') === 0) return true; return false; }
     hideNative();
     document.addEventListener('DOMContentLoaded', hideNative);
-    window.addEventListener('load', hideNative);
+    window.addEventListener('load', function () { hideNative(); setTimeout(hideNative, 2500); });
 
     /* Onepage inputs are React controlled, so the value has to go in through the native setter */
     function setVal(el, v) {
@@ -1588,31 +1598,38 @@ section.con-kit-section:has(.one-kit-form-element){display:none!important}
         cb(ok);
       }
       if (!row) return end(false);
-      var n = row.querySelector('input[type="text"]'), m = row.querySelector('input[type="email"]'), t = row.querySelector('textarea');
-      var all = row.querySelectorAll('button'), send = null;
-      for (var b = 0; b < all.length; b++) if (/con-kit-component-button/.test(all[b].className)) send = all[b];
-      if (!n || !m || !t || !send) return end(false);
-      try {
-        /* watch the one request Onepage sends for this lead, so the visitor only sees "sent" when it really was */
-        wrapped = function (u, o) {
-          var pr = original.apply(this, arguments);
-          try {
-            var url = String((u && u.url) || u);
-            if (/crm-service/.test(url) && o && typeof o.body === 'string' && o.body.indexOf('leadV2.create') > -1) {
-              pr.then(function (res) {
-                res.clone().json().then(function (data) { end(res.ok && !(data && data.error)); }, function () { end(res.ok); });
-              }, function () { end(false); });
-            }
-          } catch (err) {}
-          return pr;
-        };
-        window.fetch = wrapped;
-        setVal(n, name); setVal(m, email); setVal(t, details);
-        setTimeout(function () { try { send.click(); } catch (err) { end(false); } }, 80);
-        /* second signal: after a successful send Onepage swaps its form for a thank you block */
-        poll = setInterval(function () { if (!row.querySelector('textarea')) end(true); }, 300);
-        timer = setTimeout(function () { end(false); }, 12000);
-      } catch (err) { end(false); }
+      hideNative();
+      timer = setTimeout(function () { end(false); }, 14000);
+      var tries = 0;
+      (function go() {
+        if (finished) return;
+        var n = row.querySelector('input[type="text"]'), m = row.querySelector('input[type="email"]'), t = row.querySelector('textarea');
+        var all = row.querySelectorAll('button'), send = null;
+        for (var b = 0; b < all.length; b++) if (/con-kit-component-button/.test(all[b].className)) send = all[b];
+        if (!n || !m || !t || !send) return end(false);
+        /* wait until Onepage has activated the form (up to about 4 seconds) */
+        if (!active(n) && tries++ < 20) return setTimeout(go, 200);
+        try {
+          /* watch the one request Onepage sends for this lead, so the visitor only sees "sent" when it really was */
+          wrapped = function (u, o) {
+            var pr = original.apply(this, arguments);
+            try {
+              var url = String((u && u.url) || u);
+              if (/crm-service/.test(url) && o && typeof o.body === 'string' && o.body.indexOf('leadV2.create') > -1) {
+                pr.then(function (res) {
+                  res.clone().json().then(function (data) { end(res.ok && !(data && data.error)); }, function () { end(res.ok); });
+                }, function () { end(false); });
+              }
+            } catch (err) {}
+            return pr;
+          };
+          window.fetch = wrapped;
+          setVal(n, name); setVal(m, email); setVal(t, details);
+          setTimeout(function () { try { send.click(); } catch (err) { end(false); } }, 120);
+          /* second signal: after a successful send Onepage swaps its form for a thank you block */
+          poll = setInterval(function () { if (!row.querySelector('textarea')) end(true); }, 300);
+        } catch (err) { end(false); }
+      })();
     }
 
     function show(ok, mailto) {
