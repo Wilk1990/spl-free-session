@@ -277,7 +277,7 @@
           <ul class="spl-rlist"><li>Option 1: Club Led Training + Tech Lab Support</li><li>Option 2: Full Service SPL Led Training</li><li>Up to 16 players per session</li><li>Price on request</li></ul>
           <p class="spl-cmail">Prefer email? Write to <a href="mailto:info@soccerperformancelabinc.com">info@soccerperformancelabinc.com</a></p>
         </div>
-        <form class="spl-rform spl-reveal-r" id="splRentalForm" novalidate>
+        <form class="spl-rform spl-reveal-r" id="splRentalForm" data-kind="Club Rental Inquiry (page /clubrental)" novalidate>
           <label>Full name<input name="name" data-label="Full name" autocomplete="name" required></label>
           <label>Club / organization name<input name="club" data-label="Club / organization" autocomplete="organization"></label>
           <label>Email address<input name="email" data-label="Email" type="email" autocomplete="email" required></label>
@@ -289,7 +289,7 @@
           <label>How often?<select name="frequency" data-label="Frequency"><option>One time</option><option>Weekly</option><option>Seasonal</option><option>Other</option></select></label>
           <label class="full">Your message<textarea name="info" data-label="Message" placeholder="Goals, questions, anything we should know"></textarea></label>
           <button type="submit" class="spl-btn spl-btn-primary full"><span class="spl-btn-in">Send Club Inquiry <span class="spl-arr">→</span></span></button>
-          <p class="spl-rform-note full" id="splRentalOk" hidden>Your email app should open with the inquiry filled in. If it does not, write to info@soccerperformancelabinc.com.</p>
+          <div class="spl-rform-msg full" id="splRentalOk" role="status" aria-live="polite" hidden></div>
         </form>
       </div>
     </div>

@@ -161,7 +161,7 @@
             <a href="https://bondsports.co/online-rentals/organization/659/portal/804?duration=60&amp;view=list&amp;productId=191369" class="spl-btn spl-btn-dark" data-cta="rental_form_book"><span class="spl-btn-in">Book Field Rental Online <span class="spl-arr">→</span></span></a>
           </div>
         </div>
-        <form class="spl-rform spl-reveal-r" id="splRentalForm" novalidate>
+        <form class="spl-rform spl-reveal-r" id="splRentalForm" data-kind="Facility Rental Inquiry (page /facility-rental)" novalidate>
           <label>Full name<input name="name" data-label="Full name" autocomplete="name" required></label>
           <label>Club / organization name<input name="club" data-label="Club / organization" autocomplete="organization"></label>
           <label>Email address<input name="email" data-label="Email" type="email" autocomplete="email" required></label>
@@ -173,7 +173,7 @@
           <label>Rental frequency<select name="frequency" data-label="Rental frequency"><option>One time</option><option>Weekly</option><option>Other</option></select></label>
           <label class="full">Additional information<textarea name="info" data-label="Additional information"></textarea></label>
           <button type="submit" class="spl-btn spl-btn-primary full"><span class="spl-btn-in">Submit Rental Inquiry <span class="spl-arr">→</span></span></button>
-          <p class="spl-rform-note full" id="splRentalOk" hidden>Your email app should open with the inquiry filled in. If it does not, write to info@soccerperformancelabinc.com.</p>
+          <div class="spl-rform-msg full" id="splRentalOk" role="status" aria-live="polite" hidden></div>
         </form>
       </div>
     </div>
