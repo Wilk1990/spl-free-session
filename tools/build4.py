@@ -22,6 +22,6 @@ for k,(name,title,desc) in pages.items():
     body=io.open('c/%s.html'%k,encoding='utf-8').read()
     full=HEAD%(title,desc,css)+body+TAIL%js
     io.open('dist/%s.html'%name,'w',encoding='utf-8').write(full)
-    loc=full.replace(REMOTE,LOCAL).replace('href="/preview','href="/spl4/dist/index.html').replace('href="/facility-rental"','href="/spl4/dist/rental-index.html"').replace('href="/clubrental"','href="/spl4/dist/club-index.html"')
+    loc=full.replace(REMOTE,LOCAL).replace('href="/#','href="/spl4/dist/local-main.html#').replace('href="/"','href="/spl4/dist/local-main.html"').replace('href="/facility-rental"','href="/spl4/dist/rental-index.html"').replace('href="/clubrental"','href="/spl4/dist/club-index.html"')
     io.open('dist/local-%s.html'%k,'w',encoding='utf-8').write(loc)
     print(k,len(body),'em dashes',body.count('—'))
