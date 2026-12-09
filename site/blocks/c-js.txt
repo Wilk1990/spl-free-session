@@ -262,6 +262,28 @@
     }
   })();
 
+  /* ---------- v10: booking walkthrough (Loom) only loads once the visitor presses play ---------- */
+  (function () {
+    var looms = root.querySelectorAll('.spl-loom[data-loom]');
+    function play(el) {
+      if (el.getAttribute('data-on')) return;
+      el.setAttribute('data-on', '1');
+      var f = document.createElement('iframe');
+      f.src = 'https://www.loom.com/embed/' + el.getAttribute('data-loom') + '?autoplay=1&hide_owner=true&hide_share=true&hide_title=true&hideEmbedTopBar=true';
+      f.title = 'How to book at Soccer Performance Lab';
+      f.setAttribute('allow', 'autoplay; fullscreen');
+      f.setAttribute('allowfullscreen', '');
+      el.appendChild(f);
+      el.classList.add('is-on');
+      el.removeAttribute('role'); el.removeAttribute('tabindex');
+      track('spl_booking_video', '');
+    }
+    for (var i = 0; i < looms.length; i++) {
+      looms[i].addEventListener('click', function () { play(this); });
+      looms[i].addEventListener('keydown', function (e) { if (e.key === 'Enter' || e.key === ' ') { e.preventDefault(); play(this); } });
+    }
+  })();
+
   /* ---------- v9: inquiry forms hand the request to the hidden Onepage form on the same page.
      That form is a normal Onepage form element placed below the footer, so every request lands in
      Onepage Leads and is forwarded by the email integration set up there. ---------- */

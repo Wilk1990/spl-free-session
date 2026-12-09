@@ -619,6 +619,28 @@
     </div>
   </section>
 
+  <!-- ===== SCHEDULE + HOW TO BOOK ===== -->
+  <section class="spl-sec spl-how" id="how-to-book">
+    <div class="spl-wrap">
+      <!-- SCHEDULE STRIP -->
+      <div class="spl-how-grid">
+        <div class="spl-reveal-l">
+          <span class="spl-eyebrow">Booking Help</span>
+          <h2 class="spl-display">Booking,<br> <span class="spl-o">Step By Step.</span></h2>
+          <p>New to Bond Sports, our booking system? This short video shows you how to register for group training and how class passes work.</p>
+          <div class="spl-facvid-chips"><span>90 second walkthrough</span><span>Group training registration</span><span>Class passes</span></div>
+        </div>
+        <div class="spl-reveal-r">
+          <div class="spl-loom" data-loom="741be368493c4c998be3d4404faef8ec" role="button" tabindex="0" aria-label="Play the booking walkthrough video">
+            <img src="https://cdn.loom.com/sessions/thumbnails/741be368493c4c998be3d4404faef8ec-7cabc0c4c37b7f94.jpg" alt="" loading="lazy" decoding="async" width="1040" height="780" onerror="this.style.display='none'">
+            <span class="spl-loom-play" aria-hidden="true"></span>
+            <span class="spl-loom-chip"><i></i>Watch how to book · 1:31</span>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
   <!-- ===== FINAL CTA ===== -->
   <section class="spl-sec spl-cta" id="book">
     <div class="spl-cta-bg"><img src="https://wilk1990.github.io/spl-free-session/assets/img/facility-wide-1400.webp" alt="" loading="lazy" decoding="async" width="1400" height="933"></div>
