@@ -31,7 +31,7 @@ body = '''  <!-- ===== CLUB HERO ===== -->
   <section class="spl-rhero spl-chero" id="hero">
     <div class="spl-rhero-bg">''' + img('empty-wide', 'The empty indoor turf at Soccer Performance Lab with the goal, the Cognicage and training equipment', 1920, 1280, True).replace('decoding', 'fetchpriority="high" decoding') + '''</div>
     <div class="spl-wrap">
-      <h1 class="spl-display"><span class="spl-h1-kw"><span>Club And Team Soccer Training <i>· Long Island, NY</i></span></span>Your Club.<br> <span class="spl-o">Our Lab.</span></h1>
+      <h1 class="spl-display"><span class="spl-h1-kw"><span>Club And Team Soccer Training <i>· Long Island, NY</i></span></span> Your Club.<br> <span class="spl-o">Our Lab.</span></h1>
       <p>A dedicated indoor soccer training facility for clubs, teams and organizations in Glenwood Landing, Nassau County. 60 minute sessions with Tech Lab stations and SPL coaching support.</p>
       <div class="spl-hero-cta">
         <a href="#inquiry" class="spl-btn spl-btn-primary" data-cta="club_hero_inquiry"><span class="spl-btn-in">Request Club Rental <span class="spl-arr">→</span></span></a>

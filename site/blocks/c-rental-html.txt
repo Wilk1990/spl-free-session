@@ -41,7 +41,7 @@
   <section class="spl-rhero" id="hero">
     <div class="spl-rhero-bg"><img src="https://wilk1990.github.io/spl-free-session/site/img/rental/empty-2.webp" alt="The empty indoor turf at Soccer Performance Lab with balls, mannequins and the Cognicage" decoding="async" width="1920" height="1080" fetchpriority="high"></div>
     <div class="spl-wrap">
-      <h1 class="spl-display"><span class="spl-h1-kw"><span>Indoor Soccer Field Rental <i>· Long Island, NY</i></span></span>Rent <span class="spl-o">The Lab.</span></h1>
+      <h1 class="spl-display"><span class="spl-h1-kw"><span>Indoor Soccer Field Rental <i>· Long Island, NY</i></span></span> Rent <span class="spl-o">The Lab.</span></h1>
       <p>Rent our indoor soccer facility for independent training, small sided games, team practices, or recurring club training sessions. Indoor turf field rental by the hour in Glenwood Landing, Nassau County, a few miles past the Queens border.</p>
       <div class="spl-hero-cta">
         <a href="https://bondsports.co/online-rentals/organization/659/portal/804?duration=60&amp;view=list&amp;productId=191369" class="spl-btn spl-btn-primary" data-cta="rental_hero_book"><span class="spl-btn-in">Book Field Rental <span class="spl-arr">→</span></span></a>
