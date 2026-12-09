@@ -22,7 +22,7 @@ head = rep(head, '<a href="https://bondsports.co/activity/programs/CO_ED-youth-S
 head = rep(head, '<a href="https://bondsports.co/activity/programs/CO_ED-youth-SOCCER/17220" class="spl-btn spl-btn-primary"><span class="spl-btn-in">Book Free Session</span></a>',
            '<a href="#inquiry" class="spl-btn spl-btn-primary"><span class="spl-btn-in">Club Inquiry</span></a>')
 # ---- footer ----
-footer = rep(footer, '<a href="#spl-top">Facility Rental</a>', '<a href="/facility-rental">Facility Rental</a><a href="#spl-top">Club Rental</a>')
+footer = rep(footer, '<a href="#spl-top">Facility Rental</a><a href="/clubrental">Club Rental</a>', '<a href="/facility-rental">Facility Rental</a><a href="#spl-top">Club Rental</a>')
 
 def img(name, alt, w, h, eager=False):
     return '<img src="%ssite/img/club/%s.webp" alt="%s" %sdecoding="async" width="%d" height="%d">' % (BASE, name, alt, '' if eager else 'loading="lazy" ', w, h)
@@ -31,9 +31,8 @@ body = '''  <!-- ===== CLUB HERO ===== -->
   <section class="spl-rhero spl-chero" id="hero">
     <div class="spl-rhero-bg">''' + img('empty-wide', 'The empty indoor turf at Soccer Performance Lab with the goal, the Cognicage and training equipment', 1920, 1280, True).replace('decoding', 'fetchpriority="high" decoding') + '''</div>
     <div class="spl-wrap">
-      <span class="spl-eyebrow">Club Rental · Glenwood Landing, Long Island</span>
-      <h1 class="spl-display">Your Club.<br> <span class="spl-o">Our Lab.</span></h1>
-      <p>A dedicated indoor training environment for soccer clubs, teams and organizations. 60 minute sessions with Tech Lab stations and SPL coaching support.</p>
+      <h1 class="spl-display"><span class="spl-h1-kw"><span>Club And Team Soccer Training <i>· Long Island, NY</i></span></span>Your Club.<br> <span class="spl-o">Our Lab.</span></h1>
+      <p>A dedicated indoor soccer training facility for clubs, teams and organizations in Glenwood Landing, Nassau County. 60 minute sessions with Tech Lab stations and SPL coaching support.</p>
       <div class="spl-hero-cta">
         <a href="#inquiry" class="spl-btn spl-btn-primary" data-cta="club_hero_inquiry"><span class="spl-btn-in">Request Club Rental <span class="spl-arr">→</span></span></a>
         <a href="#options" class="spl-btn spl-btn-dark"><span class="spl-btn-in">See Both Options</span></a>

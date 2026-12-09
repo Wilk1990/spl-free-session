@@ -53,8 +53,8 @@
             <span class="spl-stars" aria-label="4.9 out of 5 stars"><svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 2l2.9 6.3 6.9.6-5.2 4.6 1.5 6.8L12 17.3 5.9 20.9l1.5-6.8L2.2 8.9l6.9-.6z"/></svg><svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 2l2.9 6.3 6.9.6-5.2 4.6 1.5 6.8L12 17.3 5.9 20.9l1.5-6.8L2.2 8.9l6.9-.6z"/></svg><svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 2l2.9 6.3 6.9.6-5.2 4.6 1.5 6.8L12 17.3 5.9 20.9l1.5-6.8L2.2 8.9l6.9-.6z"/></svg><svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 2l2.9 6.3 6.9.6-5.2 4.6 1.5 6.8L12 17.3 5.9 20.9l1.5-6.8L2.2 8.9l6.9-.6z"/></svg><svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 2l2.9 6.3 6.9.6-5.2 4.6 1.5 6.8L12 17.3 5.9 20.9l1.5-6.8L2.2 8.9l6.9-.6z"/></svg></span>
             <span><b>4.9</b> from 40 Google reviews</span>
           </div>
-          <h1 class="spl-display">Developing<br> The Modern <span class="spl-o">Player.</span></h1>
-          <p class="spl-hero-sub"><b>Youth soccer training for ages 6 to 18 on Long Island, New York.</b> 5 players per coach, 1,500+ touches per session, and numbers you see after every single one.</p>
+          <h1 class="spl-display"><span class="spl-h1-kw"><span>Youth Soccer Training <i>· Long Island, NY</i></span></span>Developing<br> The Modern <span class="spl-o">Player.</span></h1>
+          <p class="spl-hero-sub"><b>Indoor soccer training for kids and teens ages 6 to 18 on Long Island, New York.</b> 5 players per coach, 1,500+ touches per session, and numbers you see after every single one.</p>
           <div class="spl-hero-cta">
             <a href="https://bondsports.co/activity/programs/CO_ED-youth-SOCCER/17220" class="spl-btn spl-btn-primary" data-cta="hero_free"><span class="spl-btn-in">Book A Free Trial Session <span class="spl-arr">→</span></span></a>
             <a href="#programs" class="spl-btn spl-btn-dark"><span class="spl-btn-in">See Programs &amp; Prices</span></a>
@@ -90,7 +90,7 @@
       <div class="spl-sec-head spl-reveal">
         <span class="spl-eyebrow">Programs</span>
         <h2 class="spl-display">Pick Your Program.<br> Ages <span class="spl-o">6 To 18.</span></h2>
-        <p>Five ways to train at SPL. Prices are right here, booking takes a few taps. New to us? Start with the free trial.</p>
+        <p>Five ways to train at SPL: group soccer training, soccer classes for kids, athletic performance and private 1 on 1 sessions. Prices are right here, booking takes a few taps. New to us? Start with the free trial.</p>
       </div>
       <div class="spl-prog-grid spl-reveal spl-stagger">
 
@@ -182,7 +182,7 @@
         <article class="spl-prog">
           <div class="spl-prog-img">
             <img src="https://wilk1990.github.io/spl-free-session/site/img/little-ballers.webp" alt="A Mini Ballers group with their coach in front of the goal at Soccer Performance Lab" loading="lazy" decoding="async" width="1600" height="1000">
-            <span class="spl-prog-tag white">Mini Ballers</span>
+            <span class="spl-prog-tag white">Soccer For Kids · Ages 6 To 8</span>
           </div>
           <div class="spl-prog-body">
             <h3>Mini Ballers</h3>
@@ -191,7 +191,7 @@
               <span><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round"><circle cx="12" cy="8" r="4"/><path d="M4 21c0-4 4-6 8-6s8 2 8 6"/></svg>Ages 6 to 8</span>
               <span><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round"><rect x="3" y="5" width="18" height="16" rx="2"/><path d="M3 10h18M8 3v4M16 3v4"/></svg>Sat 9 AM</span>
             </div>
-            <p>Not babysitting with a ball. Coordination, comfort on the ball and confidence, taught by professional coaches in a safe indoor space. The foundation that makes the first travel tryout at 8 or 9 a lot less scary.</p>
+            <p>Not babysitting with a ball. Indoor soccer classes for 6, 7 and 8 year olds: coordination, comfort on the ball and confidence, taught by professional coaches in a safe indoor space. The foundation that makes the first travel tryout at 8 or 9 a lot less scary.</p>
             <ul>
               <li>Positive, structured coaching for the youngest players</li>
               <li>Climate controlled, weather proof indoor turf</li>
@@ -210,7 +210,7 @@
             <span class="spl-prog-tag">1 On 1</span>
           </div>
           <div class="spl-prog-body">
-            <h3>Private Training</h3>
+            <h3>Private Soccer Training</h3>
             <div class="spl-prog-meta">
               <span><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 2"/></svg>60 min</span>
               <span><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round"><circle cx="12" cy="8" r="4"/><path d="M4 21c0-4 4-6 8-6s8 2 8 6"/></svg>Ages 8 to 18</span>
@@ -489,7 +489,7 @@
         <div class="spl-reveal-l">
           <span class="spl-eyebrow">Inside The Facility</span>
           <h2 class="spl-display">4,700 Square Feet.<br> Built For <span class="spl-o">One Job.</span></h2>
-          <p>A tech lab and a full indoor turf field under one roof at 1 Shore Rd, Glenwood Landing. Five training stations on one side, a 4v4 field on the other, and a seating area where parents can watch every minute.</p>
+          <p>An indoor soccer facility with a tech lab and a turf field under one roof at 1 Shore Rd, Glenwood Landing, NY. Five training stations on one side, a 4v4 field on the other, and a seating area where parents can watch every minute.</p>
           <div class="spl-facvid-chips"><span>Multiskill Station</span><span>Shooting Station</span><span>Scanning Station</span><span>Cognicage</span><span>Speed · Agility · Quickness</span><span>4v4 Turf Field</span></div>
           <div class="spl-facvid-cta">
             <a href="https://bondsports.co/activity/programs/CO_ED-youth-SOCCER/17220" class="spl-btn spl-btn-primary"><span class="spl-btn-in">Book A Free Trial Session <span class="spl-arr">→</span></span></a>
@@ -574,7 +574,7 @@
         <div class="spl-map-copy">
           <span class="spl-eyebrow mint">Closer Than You Think</span>
           <h3>Queens. Brooklyn. Long Island.</h3>
-          <p>We are on the North Shore of Long Island in Glenwood Landing, a few miles past the Queens border. Free parking right at the door.</p>
+          <p>We are on the North Shore of Long Island in Glenwood Landing, Nassau County, a few miles past the Queens border. Glen Head, Sea Cliff, Glen Cove, Roslyn and Port Washington are close by. Free parking right at the door.</p>
           <ul class="spl-map-dist"><li><b>4 mi</b><span>Manhasset</span></li><li><b>5 mi</b><span>Great Neck</span></li><li><b>7 mi</b><span>Garden City</span></li><li><b>11 mi</b><span>Flushing, Queens</span></li><li><b>12 mi</b><span>Huntington</span></li><li><b>18 mi</b><span>Midtown Manhattan</span></li><li><b>20 mi</b><span>Downtown Brooklyn</span></li></ul>
           <small>Straight line distance to 1 Shore Rd, Glenwood Landing, NY 11547.</small>
           <a href="https://www.google.com/maps/place/1+Shore+Rd,+Glenwood+Landing,+NY+11547" target="_blank" rel="noopener" class="spl-btn spl-btn-dark spl-btn-sm"><span class="spl-btn-in">Get Directions <span class="spl-arr">→</span></span></a>
@@ -614,6 +614,12 @@
           <div class="spl-faq-item"><button class="spl-faq-q" type="button" aria-expanded="false">How does the free trial session work?<span class="spl-faq-ico" aria-hidden="true"></span></button><div class="spl-faq-a"><p>The free trial is for players who have never trained at SPL. There are 2 slots every Saturday: <b>10:00 AM for birth years 2015 to 2018</b> and <b>11:00 AM for players born in 2014 or earlier</b>. Book through our Bond Sports page, create a parent account, pick a date and enter the code <b>FREESESSION</b> at checkout so the session is free. One free session per player. Afterwards a coach recommends the right program.</p></div></div>
           <div class="spl-faq-item"><button class="spl-faq-q" type="button" aria-expanded="false">What should my child bring?<span class="spl-faq-ico" aria-hidden="true"></span></button><div class="spl-faq-a"><p>Indoor soccer shoes or turf cleats (no outdoor cleats), comfortable training clothes and a water bottle. Shin guards are optional. Please arrive 5 minutes early so the coach can get your player set up.</p></div></div>
           <div class="spl-faq-item"><button class="spl-faq-q" type="button" aria-expanded="false">Can I watch the session?<span class="spl-faq-ico" aria-hidden="true"></span></button><div class="spl-faq-a"><p>Yes. Parents are welcome to watch from the lounge. We are at 1 Shore Rd, Glenwood Landing, NY 11547, with free parking on site.</p></div></div>
+          <div class="spl-faq-item"><button class="spl-faq-q" type="button" aria-expanded="false">Do you have soccer classes for kids ages 6 to 8?<span class="spl-faq-ico" aria-hidden="true"></span></button><div class="spl-faq-a"><p>Yes. <b>Mini Ballers</b> is our soccer program for kids ages 6 to 8. 60 minutes every Saturday at 9 AM on indoor turf, built around coordination, comfort on the ball and confidence. $50 per session or $200 for a 4 pack.</p></div></div>
+          <div class="spl-faq-item"><button class="spl-faq-q" type="button" aria-expanded="false">Do you offer private 1 on 1 soccer training?<span class="spl-faq-ico" aria-hidden="true"></span></button><div class="spl-faq-a"><p>Yes. Private soccer training is 60 minutes with one coach and the full lab, by appointment, for ages 8 to 18. <b>$150 per session</b>, booked online through our Bond Sports page.</p></div></div>
+          <div class="spl-faq-item"><button class="spl-faq-q" type="button" aria-expanded="false">How much does soccer training at SPL cost?<span class="spl-faq-ico" aria-hidden="true"></span></button><div class="spl-faq-a"><p>Soccer IQ Lab group training starts at <b>$50 per session</b> (4 pack $220, 8 pack $400). Mini Ballers is $50 per session or $200 for a 4 pack. Athletic Performance is $300 for 5 sessions, $550 for 10 and $1,000 for 20. Private training is $150 for 60 minutes. The first session is free for new players with the code FREESESSION, and a second child trains for 15% less on every session pack.</p></div></div>
+          <div class="spl-faq-item"><button class="spl-faq-q" type="button" aria-expanded="false">Is the training indoors, also in winter?<span class="spl-faq-ico" aria-hidden="true"></span></button><div class="spl-faq-a"><p>Yes. Everything happens indoors on climate controlled turf at our facility in Glenwood Landing, so winter and bad weather are not a problem.</p></div></div>
+          <div class="spl-faq-item"><button class="spl-faq-q" type="button" aria-expanded="false">Where on Long Island is Soccer Performance Lab?<span class="spl-faq-ico" aria-hidden="true"></span></button><div class="spl-faq-a"><p>At <b>1 Shore Rd, Glenwood Landing, NY 11547</b>, on the North Shore of Nassau County. Glen Head, Sea Cliff, Glen Cove, Roslyn and Port Washington are close by, and the Queens border is a few miles away. Free parking on site.</p></div></div>
+          <div class="spl-faq-item"><button class="spl-faq-q" type="button" aria-expanded="false">Can teams or private groups rent the indoor soccer field?<span class="spl-faq-ico" aria-hidden="true"></span></button><div class="spl-faq-a"><p>Yes. The indoor turf field rents for $150 per hour and can be booked online. Clubs and teams can also book 60 minute sessions with our Tech Lab. See <a href="/facility-rental">Facility Rental</a> and <a href="/clubrental">Club Rental</a>.</p></div></div>
         </div>
       </div>
     </div>
@@ -641,6 +647,7 @@
     </div>
   </section>
 
+  <script type="application/ld+json">{"@context": "https://schema.org", "@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "What makes SPL different from club practice or a private trainer?", "acceptedAnswer": {"@type": "Answer", "text": "Team practice develops the team. A cone trainer develops technique with no pressure. The Soccer IQ Lab does both at once: 1,500+ quality touches per session, 30 minutes in the lab and 30 minutes on the open field in real game scenarios, with every key metric tracked. Five players per coach, no lines."}}, {"@type": "Question", "name": "Does lab training actually transfer to the real 11v11 game?", "acceptedAnswer": {"@type": "Answer", "text": "That is the whole point of the design. Every session connects high frequency technical work directly to game like situations with constant decision making. Players learn to scan before the ball arrives, not after. That habit is exactly what shows up on Saturday."}}, {"@type": "Question", "name": "My child already trains 3 times a week with their club. How often should they come?", "acceptedAnswer": {"@type": "Answer", "text": "Most players train with us 1 to 3 times per week. Even once a week doubles the quality touches your child gets. Many competitive and club players use SPL as individual development next to team training. Sessions run weekday evenings and Saturday mornings so they fit around the club schedule."}}, {"@type": "Question", "name": "Does my child need to be an elite player? Do you group by level?", "acceptedAnswer": {"@type": "Answer", "text": "No. We train boys and girls from beginners to academy level players. Groups are sorted by age and level, so nobody is thrown in over their head. Some soccer experience is recommended for the Soccer IQ Lab. Mini Ballers is built for ages 6 to 8."}}, {"@type": "Question", "name": "How do you measure progress, and do parents get to see it?", "acceptedAnswer": {"@type": "Answer", "text": "Professional sports technology tracks speed, agility, reaction time, scanning, first touch and both foot passing during sessions. We do not wait weeks for a test day. Coaches go through the numbers with your player during training and again after every session, and explain what they mean and what comes next."}}, {"@type": "Question", "name": "How does the free trial session work?", "acceptedAnswer": {"@type": "Answer", "text": "The free trial is for players who have never trained at SPL. There are 2 slots every Saturday: 10:00 AM for birth years 2015 to 2018 and 11:00 AM for players born in 2014 or earlier. Book through our Bond Sports page, create a parent account, pick a date and enter the code FREESESSION at checkout so the session is free. One free session per player. Afterwards a coach recommends the right program."}}, {"@type": "Question", "name": "What should my child bring?", "acceptedAnswer": {"@type": "Answer", "text": "Indoor soccer shoes or turf cleats (no outdoor cleats), comfortable training clothes and a water bottle. Shin guards are optional. Please arrive 5 minutes early so the coach can get your player set up."}}, {"@type": "Question", "name": "Can I watch the session?", "acceptedAnswer": {"@type": "Answer", "text": "Yes. Parents are welcome to watch from the lounge. We are at 1 Shore Rd, Glenwood Landing, NY 11547, with free parking on site."}}, {"@type": "Question", "name": "Do you have soccer classes for kids ages 6 to 8?", "acceptedAnswer": {"@type": "Answer", "text": "Yes. Mini Ballers is our soccer program for kids ages 6 to 8. 60 minutes every Saturday at 9 AM on indoor turf, built around coordination, comfort on the ball and confidence. $50 per session or $200 for a 4 pack."}}, {"@type": "Question", "name": "Do you offer private 1 on 1 soccer training?", "acceptedAnswer": {"@type": "Answer", "text": "Yes. Private soccer training is 60 minutes with one coach and the full lab, by appointment, for ages 8 to 18. $150 per session, booked online through our Bond Sports page."}}, {"@type": "Question", "name": "How much does soccer training at SPL cost?", "acceptedAnswer": {"@type": "Answer", "text": "Soccer IQ Lab group training starts at $50 per session (4 pack $220, 8 pack $400). Mini Ballers is $50 per session or $200 for a 4 pack. Athletic Performance is $300 for 5 sessions, $550 for 10 and $1,000 for 20. Private training is $150 for 60 minutes. The first session is free for new players with the code FREESESSION, and a second child trains for 15% less on every session pack."}}, {"@type": "Question", "name": "Is the training indoors, also in winter?", "acceptedAnswer": {"@type": "Answer", "text": "Yes. Everything happens indoors on climate controlled turf at our facility in Glenwood Landing, so winter and bad weather are not a problem."}}, {"@type": "Question", "name": "Where on Long Island is Soccer Performance Lab?", "acceptedAnswer": {"@type": "Answer", "text": "At 1 Shore Rd, Glenwood Landing, NY 11547, on the North Shore of Nassau County. Glen Head, Sea Cliff, Glen Cove, Roslyn and Port Washington are close by, and the Queens border is a few miles away. Free parking on site."}}, {"@type": "Question", "name": "Can teams or private groups rent the indoor soccer field?", "acceptedAnswer": {"@type": "Answer", "text": "Yes. The indoor turf field rents for $150 per hour and can be booked online. Clubs and teams can also book 60 minute sessions with our Tech Lab. See Facility Rental and Club Rental."}}]}</script>
   <!-- ===== FINAL CTA ===== -->
   <section class="spl-sec spl-cta" id="book">
     <div class="spl-cta-bg"><img src="https://wilk1990.github.io/spl-free-session/assets/img/facility-wide-1400.webp" alt="" loading="lazy" decoding="async" width="1400" height="933"></div>
@@ -667,6 +674,7 @@
         <div class="spl-ft-about">
           <a class="spl-logo" href="#spl-top" aria-label="Soccer Performance Lab"><img src="https://wilk1990.github.io/spl-free-session/assets/img/logo-nav.png" alt="Soccer Performance Lab" width="560" height="169" loading="lazy" decoding="async"></a>
           <p>Professional coaching, elite training frameworks and advanced sports technology. Building complete players ages 6 to 18 in a safe, structured, motivating environment on Long Island, New York.</p>
+          <p class="spl-ft-loc">Indoor youth soccer training and field rental at 1 Shore Rd, Glenwood Landing, Nassau County, NY.</p>
           <div class="spl-ft-social">
             <a href="https://www.instagram.com/soccerperformancelabinc" target="_blank" rel="noopener" aria-label="Instagram"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="2" y="2" width="20" height="20" rx="5"/><circle cx="12" cy="12" r="4"/><circle cx="17.5" cy="6.5" r="1" fill="currentColor"/></svg></a>
             <a href="https://www.facebook.com/profile.php?id=61587502930338" target="_blank" rel="noopener" aria-label="Facebook"><svg viewBox="0 0 24 24" fill="currentColor"><path d="M18 2h-3a5 5 0 0 0-5 5v3H7v4h3v8h4v-8h3l1-4h-4V7a1 1 0 0 1 1-1h3z"/></svg></a>
@@ -675,7 +683,7 @@
         </div>
         <div class="spl-ft-col">
           <h5>Explore</h5>
-          <a href="#why">Why SPL</a><a href="/facility-rental">Facility Rental</a><a href="#lab">The Lab</a><a href="#coaches">Coaches</a><a href="#results">Results</a><a href="#faq">FAQ</a>
+          <a href="#why">Why SPL</a><a href="/facility-rental">Facility Rental</a><a href="/clubrental">Club Rental</a><a href="#lab">The Lab</a><a href="#coaches">Coaches</a><a href="#results">Results</a><a href="#faq">FAQ</a>
         </div>
         <div class="spl-ft-col">
           <h5>Programs</h5>

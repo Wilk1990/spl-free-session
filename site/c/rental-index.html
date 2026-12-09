@@ -1067,6 +1067,15 @@ section.con-kit-section:has(.one-kit-form-element){position:fixed!important;top:
   .spl .spl-loom-play{width:72px;height:72px;margin:-36px 0 0 -36px}
 }
 
+/* ---------- v11: keyword line inside the H1, footer location line, links inside FAQ answers ---------- */
+.spl .spl-h1-kw{display:flex;align-items:center;gap:12px;font-family:var(--font-head);font-weight:800;font-size:12px;line-height:1.5;letter-spacing:.24em;text-transform:uppercase;color:var(--orange);margin:0 0 18px}
+.spl .spl-h1-kw::before{content:"";flex:0 0 30px;width:30px;height:3px;background:currentColor;display:block;-webkit-transform:skewX(-18deg);transform:skewX(-18deg)}
+.spl .spl-h1-kw i{font-style:normal;white-space:nowrap}
+.spl-rhero h1{margin-top:0}
+.spl-ft-about p.spl-ft-loc{margin-top:10px;font-size:13px;opacity:.75}
+.spl-faq-a p a{color:var(--orange);text-decoration:underline;text-underline-offset:3px}
+@media (max-width:640px){.spl .spl-h1-kw{font-size:11px;letter-spacing:.18em;gap:10px;margin-bottom:14px}.spl .spl-h1-kw::before{flex-basis:22px;width:22px}}
+
 </style></head><body>
 <!-- ==========================================================================
      SOCCER PERFORMANCE LAB / FACILITY RENTAL PAGE (HTML BLOCK)
@@ -1111,9 +1120,8 @@ section.con-kit-section:has(.one-kit-form-element){position:fixed!important;top:
   <section class="spl-rhero" id="hero">
     <div class="spl-rhero-bg"><img src="https://wilk1990.github.io/spl-free-session/site/img/rental/empty-2.webp" alt="The empty indoor turf at Soccer Performance Lab with balls, mannequins and the Cognicage" decoding="async" width="1920" height="1080" fetchpriority="high"></div>
     <div class="spl-wrap">
-      <span class="spl-eyebrow">Facility Rental · Glenwood Landing, Long Island</span>
-      <h1 class="spl-display">Rent <span class="spl-o">The Lab.</span></h1>
-      <p>Rent our indoor soccer facility for independent training, small sided games, team practices, or recurring club training sessions.</p>
+      <h1 class="spl-display"><span class="spl-h1-kw"><span>Indoor Soccer Field Rental <i>· Long Island, NY</i></span></span>Rent <span class="spl-o">The Lab.</span></h1>
+      <p>Rent our indoor soccer facility for independent training, small sided games, team practices, or recurring club training sessions. Indoor turf field rental by the hour in Glenwood Landing, Nassau County, a few miles past the Queens border.</p>
       <div class="spl-hero-cta">
         <a href="https://bondsports.co/online-rentals/organization/659/portal/804?duration=60&amp;view=list&amp;productId=191369" class="spl-btn spl-btn-primary" data-cta="rental_hero_book"><span class="spl-btn-in">Book Field Rental <span class="spl-arr">→</span></span></a>
         <a href="#inquiry" class="spl-btn spl-btn-dark"><span class="spl-btn-in">Request A Club Rental</span></a>
@@ -1179,7 +1187,7 @@ section.con-kit-section:has(.one-kit-form-element){position:fixed!important;top:
             </svg>
         </div>
         <div class="spl-reveal-r">
-          <span class="spl-eyebrow mint">Facility Overview</span>
+          <span class="spl-eyebrow mint">Indoor Soccer Facility Overview</span>
           <h2 class="spl-display" style="font-size:clamp(34px,4vw,54px);color:#fff;margin-top:18px">About 4,700 <span class="spl-m">Square Feet.</span></h2>
           <div class="spl-rtable" style="margin-top:26px">
             <div><b>Location</b><span>1 Shore Road, Glenwood Landing, NY</span></div>
@@ -1249,6 +1257,31 @@ section.con-kit-section:has(.one-kit-form-element){position:fixed!important;top:
     </div>
   </section>
 
+  <!-- ===== RENTAL FAQ ===== -->
+  <section class="spl-sec spl-faq" id="faq">
+    <div class="spl-wrap">
+      <div class="spl-faq-grid">
+        <div class="spl-faq-side spl-reveal-l">
+          <div class="spl-sec-head">
+            <span class="spl-eyebrow mint">Rental Questions</span>
+            <h2 class="spl-display">Before You <span class="spl-m">Rent.</span></h2>
+            <p>Prices, field size and how booking works. Anything else? Email us at info@soccerperformancelabinc.com.</p>
+          </div>
+          <a href="https://bondsports.co/online-rentals/organization/659/portal/804?duration=60&amp;view=list&amp;productId=191369" class="spl-btn spl-btn-primary" data-cta="rental_faq_book"><span class="spl-btn-in">Book Field Rental <span class="spl-arr">→</span></span></a>
+        </div>
+        <div class="spl-faq-list spl-reveal-r" id="splFaq">
+          <div class="spl-faq-item"><button class="spl-faq-q" type="button" aria-expanded="false">How much does it cost to rent the indoor soccer field?<span class="spl-faq-ico" aria-hidden="true"></span></button><div class="spl-faq-a"><p><b>$150 per hour</b> for the open field, booked directly online. The full facility, open field plus Tech Lab with an SPL coach running the stations, is <b>$450 per hour</b>.</p></div></div>
+          <div class="spl-faq-item"><button class="spl-faq-q" type="button" aria-expanded="false">How big is the field?<span class="spl-faq-ico" aria-hidden="true"></span></button><div class="spl-faq-a"><p>The turf field is 40 x 55 ft and set up for 4v4. The training area is about 102 ft 10 in x 49 ft 6 in, and the whole facility is about 4,700 sq ft.</p></div></div>
+          <div class="spl-faq-item"><button class="spl-faq-q" type="button" aria-expanded="false">What is included in an open field rental?<span class="spl-faq-ico" aria-hidden="true"></span></button><div class="spl-faq-a"><p>Private use of the indoor 4v4 turf field and the soccer goals. Balls, cones, a coach and the Tech Lab stations are not part of the open field rental, so bring your own equipment.</p></div></div>
+          <div class="spl-faq-item"><button class="spl-faq-q" type="button" aria-expanded="false">How do I book a field rental?<span class="spl-faq-ico" aria-hidden="true"></span></button><div class="spl-faq-a"><p>Open field rentals are booked online through Bond Sports. Pick a free time slot and check out. For the full facility or a team rental, send the inquiry form on this page.</p></div></div>
+          <div class="spl-faq-item"><button class="spl-faq-q" type="button" aria-expanded="false">Can clubs and teams rent on a regular basis?<span class="spl-faq-ico" aria-hidden="true"></span></button><div class="spl-faq-a"><p>Yes. One time, weekly and seasonal rentals are possible. Clubs and teams can also book 60 minute sessions with Tech Lab support or a fully SPL led training. See <a href="/clubrental">Club Rental</a>.</p></div></div>
+          <div class="spl-faq-item"><button class="spl-faq-q" type="button" aria-expanded="false">Where is the facility?<span class="spl-faq-ico" aria-hidden="true"></span></button><div class="spl-faq-a"><p>At <b>1 Shore Rd, Glenwood Landing, NY 11547</b>, on the North Shore of Nassau County, Long Island, a few miles past the Queens border. The facility is on the 3rd floor and there is free parking on site.</p></div></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <script type="application/ld+json">{"@context": "https://schema.org", "@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "How much does it cost to rent the indoor soccer field?", "acceptedAnswer": {"@type": "Answer", "text": "$150 per hour for the open field, booked directly online. The full facility, open field plus Tech Lab with an SPL coach running the stations, is $450 per hour."}}, {"@type": "Question", "name": "How big is the field?", "acceptedAnswer": {"@type": "Answer", "text": "The turf field is 40 x 55 ft and set up for 4v4. The training area is about 102 ft 10 in x 49 ft 6 in, and the whole facility is about 4,700 sq ft."}}, {"@type": "Question", "name": "What is included in an open field rental?", "acceptedAnswer": {"@type": "Answer", "text": "Private use of the indoor 4v4 turf field and the soccer goals. Balls, cones, a coach and the Tech Lab stations are not part of the open field rental, so bring your own equipment."}}, {"@type": "Question", "name": "How do I book a field rental?", "acceptedAnswer": {"@type": "Answer", "text": "Open field rentals are booked online through Bond Sports. Pick a free time slot and check out. For the full facility or a team rental, send the inquiry form on this page."}}, {"@type": "Question", "name": "Can clubs and teams rent on a regular basis?", "acceptedAnswer": {"@type": "Answer", "text": "Yes. One time, weekly and seasonal rentals are possible. Clubs and teams can also book 60 minute sessions with Tech Lab support or a fully SPL led training. See Club Rental."}}, {"@type": "Question", "name": "Where is the facility?", "acceptedAnswer": {"@type": "Answer", "text": "At 1 Shore Rd, Glenwood Landing, NY 11547, on the North Shore of Nassau County, Long Island, a few miles past the Queens border. The facility is on the 3rd floor and there is free parking on site."}}]}</script>
   <!-- ===== FOOTER ===== -->
   <footer class="spl-footer spl-ft">
     <div class="spl-wrap">
@@ -1256,6 +1289,7 @@ section.con-kit-section:has(.one-kit-form-element){position:fixed!important;top:
         <div class="spl-ft-about">
           <a class="spl-logo" href="/" aria-label="Soccer Performance Lab"><img src="https://wilk1990.github.io/spl-free-session/assets/img/logo-nav.png" alt="Soccer Performance Lab" width="560" height="169" loading="lazy" decoding="async"></a>
           <p>Professional coaching, elite training frameworks and advanced sports technology. Building complete players ages 6 to 18 in a safe, structured, motivating environment on Long Island, New York.</p>
+          <p class="spl-ft-loc">Indoor youth soccer training and field rental at 1 Shore Rd, Glenwood Landing, Nassau County, NY.</p>
           <div class="spl-ft-social">
             <a href="https://www.instagram.com/soccerperformancelabinc" target="_blank" rel="noopener" aria-label="Instagram"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="2" y="2" width="20" height="20" rx="5"/><circle cx="12" cy="12" r="4"/><circle cx="17.5" cy="6.5" r="1" fill="currentColor"/></svg></a>
             <a href="https://www.facebook.com/profile.php?id=61587502930338" target="_blank" rel="noopener" aria-label="Facebook"><svg viewBox="0 0 24 24" fill="currentColor"><path d="M18 2h-3a5 5 0 0 0-5 5v3H7v4h3v8h4v-8h3l1-4h-4V7a1 1 0 0 1 1-1h3z"/></svg></a>
@@ -1264,7 +1298,7 @@ section.con-kit-section:has(.one-kit-form-element){position:fixed!important;top:
         </div>
         <div class="spl-ft-col">
           <h5>Explore</h5>
-          <a href="/#why">Why SPL</a><a href="#spl-top">Facility Rental</a><a href="/#lab">The Lab</a><a href="/#coaches">Coaches</a><a href="/#results">Results</a><a href="/#faq">FAQ</a>
+          <a href="/#why">Why SPL</a><a href="#spl-top">Facility Rental</a><a href="/clubrental">Club Rental</a><a href="/#lab">The Lab</a><a href="/#coaches">Coaches</a><a href="/#results">Results</a><a href="/#faq">FAQ</a>
         </div>
         <div class="spl-ft-col">
           <h5>Programs</h5>

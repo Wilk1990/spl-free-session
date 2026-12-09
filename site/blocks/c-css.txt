@@ -1057,3 +1057,12 @@ section.con-kit-section:has(.one-kit-form-element){position:fixed!important;top:
   .spl .spl-how-grid{grid-template-columns:1fr;gap:34px}
   .spl .spl-loom-play{width:72px;height:72px;margin:-36px 0 0 -36px}
 }
+
+/* ---------- v11: keyword line inside the H1, footer location line, links inside FAQ answers ---------- */
+.spl .spl-h1-kw{display:flex;align-items:center;gap:12px;font-family:var(--font-head);font-weight:800;font-size:12px;line-height:1.5;letter-spacing:.24em;text-transform:uppercase;color:var(--orange);margin:0 0 18px}
+.spl .spl-h1-kw::before{content:"";flex:0 0 30px;width:30px;height:3px;background:currentColor;display:block;-webkit-transform:skewX(-18deg);transform:skewX(-18deg)}
+.spl .spl-h1-kw i{font-style:normal;white-space:nowrap}
+.spl-rhero h1{margin-top:0}
+.spl-ft-about p.spl-ft-loc{margin-top:10px;font-size:13px;opacity:.75}
+.spl-faq-a p a{color:var(--orange);text-decoration:underline;text-underline-offset:3px}
+@media (max-width:640px){.spl .spl-h1-kw{font-size:11px;letter-spacing:.18em;gap:10px;margin-bottom:14px}.spl .spl-h1-kw::before{flex-basis:22px;width:22px}}

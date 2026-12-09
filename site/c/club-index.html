@@ -1067,6 +1067,15 @@ section.con-kit-section:has(.one-kit-form-element){position:fixed!important;top:
   .spl .spl-loom-play{width:72px;height:72px;margin:-36px 0 0 -36px}
 }
 
+/* ---------- v11: keyword line inside the H1, footer location line, links inside FAQ answers ---------- */
+.spl .spl-h1-kw{display:flex;align-items:center;gap:12px;font-family:var(--font-head);font-weight:800;font-size:12px;line-height:1.5;letter-spacing:.24em;text-transform:uppercase;color:var(--orange);margin:0 0 18px}
+.spl .spl-h1-kw::before{content:"";flex:0 0 30px;width:30px;height:3px;background:currentColor;display:block;-webkit-transform:skewX(-18deg);transform:skewX(-18deg)}
+.spl .spl-h1-kw i{font-style:normal;white-space:nowrap}
+.spl-rhero h1{margin-top:0}
+.spl-ft-about p.spl-ft-loc{margin-top:10px;font-size:13px;opacity:.75}
+.spl-faq-a p a{color:var(--orange);text-decoration:underline;text-underline-offset:3px}
+@media (max-width:640px){.spl .spl-h1-kw{font-size:11px;letter-spacing:.18em;gap:10px;margin-bottom:14px}.spl .spl-h1-kw::before{flex-basis:22px;width:22px}}
+
 </style></head><body>
 <!-- ==========================================================================
      SOCCER PERFORMANCE LAB / CLUB RENTAL PAGE /clubrental (HTML BLOCK)
@@ -1111,9 +1120,8 @@ section.con-kit-section:has(.one-kit-form-element){position:fixed!important;top:
   <section class="spl-rhero spl-chero" id="hero">
     <div class="spl-rhero-bg"><img src="https://wilk1990.github.io/spl-free-session/site/img/club/empty-wide.webp" alt="The empty indoor turf at Soccer Performance Lab with the goal, the Cognicage and training equipment" fetchpriority="high" decoding="async" width="1920" height="1280"></div>
     <div class="spl-wrap">
-      <span class="spl-eyebrow">Club Rental · Glenwood Landing, Long Island</span>
-      <h1 class="spl-display">Your Club.<br> <span class="spl-o">Our Lab.</span></h1>
-      <p>A dedicated indoor training environment for soccer clubs, teams and organizations. 60 minute sessions with Tech Lab stations and SPL coaching support.</p>
+      <h1 class="spl-display"><span class="spl-h1-kw"><span>Club And Team Soccer Training <i>· Long Island, NY</i></span></span>Your Club.<br> <span class="spl-o">Our Lab.</span></h1>
+      <p>A dedicated indoor soccer training facility for clubs, teams and organizations in Glenwood Landing, Nassau County. 60 minute sessions with Tech Lab stations and SPL coaching support.</p>
       <div class="spl-hero-cta">
         <a href="#inquiry" class="spl-btn spl-btn-primary" data-cta="club_hero_inquiry"><span class="spl-btn-in">Request Club Rental <span class="spl-arr">→</span></span></a>
         <a href="#options" class="spl-btn spl-btn-dark"><span class="spl-btn-in">See Both Options</span></a>
@@ -1230,7 +1238,7 @@ section.con-kit-section:has(.one-kit-form-element){position:fixed!important;top:
             </svg>
         </div>
         <div class="spl-reveal-r">
-          <span class="spl-eyebrow mint">Facility Overview</span>
+          <span class="spl-eyebrow mint">Indoor Soccer Facility Overview</span>
           <h2 class="spl-display" style="font-size:clamp(34px,4vw,54px);color:#fff;margin-top:18px">About 4,700 <span class="spl-m">Square Feet.</span></h2>
           <div class="spl-rtable" style="margin-top:26px">
             <div><b>Location</b><span>1 Shore Road, Glenwood Landing, NY</span></div>
@@ -1372,6 +1380,7 @@ section.con-kit-section:has(.one-kit-form-element){position:fixed!important;top:
         <div class="spl-ft-about">
           <a class="spl-logo" href="/" aria-label="Soccer Performance Lab"><img src="https://wilk1990.github.io/spl-free-session/assets/img/logo-nav.png" alt="Soccer Performance Lab" width="560" height="169" loading="lazy" decoding="async"></a>
           <p>Professional coaching, elite training frameworks and advanced sports technology. Building complete players ages 6 to 18 in a safe, structured, motivating environment on Long Island, New York.</p>
+          <p class="spl-ft-loc">Indoor youth soccer training and field rental at 1 Shore Rd, Glenwood Landing, Nassau County, NY.</p>
           <div class="spl-ft-social">
             <a href="https://www.instagram.com/soccerperformancelabinc" target="_blank" rel="noopener" aria-label="Instagram"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="2" y="2" width="20" height="20" rx="5"/><circle cx="12" cy="12" r="4"/><circle cx="17.5" cy="6.5" r="1" fill="currentColor"/></svg></a>
             <a href="https://www.facebook.com/profile.php?id=61587502930338" target="_blank" rel="noopener" aria-label="Facebook"><svg viewBox="0 0 24 24" fill="currentColor"><path d="M18 2h-3a5 5 0 0 0-5 5v3H7v4h3v8h4v-8h3l1-4h-4V7a1 1 0 0 1 1-1h3z"/></svg></a>
